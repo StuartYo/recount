@@ -51,7 +51,7 @@ function cells(r) {
   if (r.kind === "mean") {
     const lo = Math.floor(r.mean * r.n) / r.n, hi = Math.ceil(r.mean * r.n) / r.n;
     const d = (r.mean_text || "").split(".")[1]?.length || 2;
-    const rec = r.status === "grim_error" ? `${lo.toFixed(d)} or ${hi.toFixed(d)}<span class="range">closest possible with n&nbsp;=&nbsp;${r.n}</span>` : "—";
+    const rec = r.status === "grim_error" ? `${lo.toFixed(d)} or ${hi.toFixed(d)}<span class="range">possible with n = ${r.n}</span>` : "—";
     return [`M ${esc(r.mean_text)}<span class="range">n = ${r.n}</span>`, rec];
   }
   if (r.p_text == null) return ["", ""];

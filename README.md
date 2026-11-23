@@ -6,7 +6,7 @@ All documents in this repository are **synthetic**: short invented reports with 
 
 ## The problem
 
-Nuijten and colleagues checked about 258,000 p-values from eight psychology journals. Roughly half of the papers that used significance tests had at least one p-value that did not match its own test statistic and degrees of freedom, and about one paper in eight had an error large enough to change a conclusion ([Behavior Research Methods, 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5101263/)). Student reports have the same slips, and nobody rechecks them.
+Nuijten and colleagues checked about 258,000 p-values from eight psychology journals. Roughly half of the papers that used significance tests had at least one p-value that did not match its own test statistic and degrees of freedom, and about one paper in eight had an error large enough to change a conclusion ([Behavior Research Methods, 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5101263/)).
 
 statcheck, an R package from the same group, already finds these errors. It reads results written in one fixed APA form in plain text (`t(28) = 2.10, p = .045`). Results written another way, or placed in a table, are skipped. Recount is my attempt at that gap.
 
@@ -38,6 +38,8 @@ Two synthetic sets, each document with an answer key (`*.truth.json`):
 
 - **dev**: 10 reports, 80 results, 20 planted errors. Used while building.
 - **holdout**: 8 reports, 77 results, 14 planted errors. Different seed, new sentence shapes (two results in one sentence, a table with M, SD, n, t and p where df must come from the caption). The code was committed before this set was run, and it was run once. Its numbers below are from that run.
+
+One change after the freeze: 5 lines were added to `eval/run_eval.py` so that the answer-key row ("Checker alone") passes the table's df rule the same way the model does. Before that fix the answer-key row showed recall 0.79 on the holdout set because its own input was malformed. Recount's extraction and checking code was not changed after the freeze.
 
 Four systems are compared. The first three share the same recomputation code.
 
@@ -99,6 +101,8 @@ python eval/record.py holdout       # re-run the model (needs RECOUNT_LLM_URL)
 ## What was built during the event, and AI assistance
 
 Everything in this repository was written during the AI OpenBuild window (from November 2026). Existing components: scipy, pdfplumber, PyMuPDF (only to draw the synthetic PDFs), llama.cpp, the Qwen2.5-3B-Instruct weights, IBM Plex fonts (SIL Open Font License).
+
+Licences of the parts that are not mine: Qwen2.5-3B-Instruct is released under the Qwen Research License (non-commercial, research and evaluation only; checked on its Hugging Face model card, 2026-11-24). The weights are not included in this repository; you download them yourself. "Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved." The demo video narration uses Kokoro-82M (Apache-2.0) through kokoro-onnx (MIT).
 
 AI assistance: Claude (Anthropic) was used as a coding assistant to draft code, tests and this README. I chose the problem, the design (model copies, code computes), the evaluation and the holdout rule, and checked the results. The language model inside the product is Qwen2.5-3B-Instruct, as described above.
 

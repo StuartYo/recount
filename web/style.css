@@ -95,7 +95,7 @@ table.results { width: 100%; border-collapse: collapse; }
 .quote mark { background: none; font-family: var(--mono); font-size: 14px; font-weight: 500; border-bottom: 2px solid var(--ink-2); padding: 0 1px; }
 tr.flag .quote mark { border-bottom-color: var(--red); }
 .readas { display: block; font-family: var(--mono); font-size: 13px; color: var(--muted); margin-top: 4px; }
-.range { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); white-space: normal; max-width: 160px; margin-left: auto; }
+.range { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); white-space: nowrap; }
 .v { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; font-size: 15px; }
 .v::before { font-family: var(--mono); font-size: 13px; }
 .v.bad { color: var(--red); } .v.bad::before { content: "✕"; }
