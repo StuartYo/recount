@@ -84,6 +84,8 @@ set RECOUNT_LLM_URL=http://127.0.0.1:8091/v1/chat/completions      (Windows; exp
 python app.py
 ```
 
+A static copy for any static host (saved sample runs only, no server code): `python tools/build_static.py` writes `dist/`.
+
 Any OpenAI-compatible endpoint works (`RECOUNT_LLM_URL`, optional `RECOUNT_LLM_KEY`, `RECOUNT_LLM_MODEL`).
 
 Reproduce the numbers:

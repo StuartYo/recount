@@ -89,7 +89,7 @@ def check_sample(doc_id):
         r["answer_key"] = labels.get(k, "not_in_key")
     return {"source": "sample", "doc": s, "pages": pages, "results": res, "summary": an.summary(res),
             "reader": f"Saved output of {rp['extract']['meta'].get('model', 'the model')} (replay)",
-            "pure": pure, "synthetic": True, "pdf": f"/samples/{s['set']}/{doc_id}.pdf"}
+            "pure": pure, "synthetic": True, "pdf": f"samples/{s['set']}/{doc_id}.pdf"}
 
 
 def check_own(pages, name):

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<style>
+@font-face { font-family: "Plex Sans"; src: url(../web/fonts/ibm-plex-sans-latin-400-normal.woff2); font-weight: 400; }
+@font-face { font-family: "Plex Sans"; src: url(../web/fonts/ibm-plex-sans-latin-600-normal.woff2); font-weight: 600; }
+@font-face { font-family: "Plex Mono"; src: url(../web/fonts/ibm-plex-mono-latin-400-normal.woff2); font-weight: 400; }
+@font-face { font-family: "Plex Mono"; src: url(../web/fonts/ibm-plex-mono-latin-500-normal.woff2); font-weight: 500; }
+html, body { margin: 0; width: 1536px; height: 768px; background: #F4F2EC; color: #1B1F2A; font: 400 24px/1.45 "Plex Sans", sans-serif; }
+.card { display: none; box-sizing: border-box; width: 1536px; height: 768px; padding: 72px 96px; }
+.card.on { display: flex; flex-direction: column; justify-content: center; }
+h1 { font-size: 44px; font-weight: 600; margin: 0 0 24px; line-height: 1.2; max-width: 1150px; }
+.src { font-size: 20px; color: #6B6F7A; margin-top: 24px; }
+.big { font-family: "Plex Mono"; font-weight: 500; color: #B3261E; }
+.flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.step { background: #fff; border: 1px solid #DAD6CC; border-radius: 8px; padding: 24px; }
+.step .who { font-size: 18px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: #6B6F7A; }
+.step.model .who { color: #B3261E; }
+.step p { margin: 8px 0 0; font-size: 22px; }
+.step code { font-family: "Plex Mono"; font-size: 18px; background: #F4F2EC; padding: 1px 4px; border-radius: 4px; }
+table { border-collapse: collapse; margin-top: 32px; font-size: 24px; background: #fff; border: 1px solid #DAD6CC; }
+th, td { padding: 14px 22px; border-bottom: 1px solid #ECE9E1; text-align: left; }
+th { font-size: 18px; color: #6B6F7A; font-weight: 400; }
+td.n { font-family: "Plex Mono"; text-align: right; }
+tr.us td { font-weight: 600; background: #FBEDEB; }
+.note { font-size: 20px; color: #4A4F5C; margin-top: 20px; }
+.end { display: none; background: #1B1F2A; color: #F4F2EC; }
+.end.on { display: flex; flex-direction: column; justify-content: center; }
+.end h1 { font-size: 64px; }
+.end p { font-size: 28px; color: #C9C6BD; margin: 0 0 12px; }
+</style></head>
+<body>
+<section class="card" id="problem">
+  <h1>About half of the psychology papers that used significance tests had at least one p-value that did not match its own test statistic.</h1>
+  <p>About <span class="big">1 in 8</span> had an error large enough to change a conclusion.</p>
+  <p class="src">Nuijten et al., 2016, Behavior Research Methods: about 258,000 p-values from 8 journals.<br>ncbi.nlm.nih.gov/pmc/articles/PMC5101263</p>
+</section>
+
+<section class="card" id="how">
+  <h1>The model copies. Code does the arithmetic.</h1>
+  <div class="flow">
+    <div class="step"><div class="who">Code</div><p>Cuts each page into sentences and table rows that may hold a result.</p></div>
+    <div class="step model"><div class="who">Language model</div><p>Copies the numbers as printed into JSON. Never computes.</p><p><code>"stat":"2.58","df1":"38"</code></p></div>
+    <div class="step"><div class="who">Code</div><p>Drops any number that is not really in the snippet.</p></div>
+    <div class="step"><div class="who">Code</div><p>Recomputes p with scipy, allowing for rounding. GRIM test for means.</p></div>
+  </div>
+  <p class="note">Model: Qwen2.5-3B-Instruct, open weights, running locally through llama.cpp on a laptop GPU. No paid service.</p>
+</section>
+
+<section class="card" id="results">
+  <h1>Held-out set, run once after the code was frozen</h1>
+  <p class="note" style="margin-top:0">8 synthetic reports, 77 results, 14 planted errors.</p>
+  <table>
+    <tr><th>System</th><th>Errors caught</th><th>False alarms</th><th>Precision</th><th>Recall</th></tr>
+    <tr class="us"><td>Recount: model copies, code recomputes</td><td class="n">12 / 14</td><td class="n">1</td><td class="n">0.92</td><td class="n">0.86</td></tr>
+    <tr><td>Same model, asked to find the errors itself</td><td class="n">4 / 14</td><td class="n">7</td><td class="n">0.36</td><td class="n">0.29</td></tr>
+    <tr><td>APA-only regex, same checker (statcheck-like)</td><td class="n">3 / 14</td><td class="n">0</td><td class="n">1.00</td><td class="n">0.21</td></tr>
+  </table>
+  <p class="note">Numbers from results.json in the repository.</p>
+</section>
+
+<section class="card end" id="end">
+  <h1>Recount</h1>
+  <p>Recomputes the statistics in a report.</p>
+  <p>Open source, MIT licence. Runs locally. Sample reports are synthetic.</p>
+</section>
+<script>document.getElementById(location.hash.slice(1)).classList.add("on");</script>
+</body></html>

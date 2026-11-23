@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "still": "02_h07_row",
+  "start": 0.0,
+  "end": 11.1,
+  "sub": "This synthetic report says t(38) = 2.58, p = .006. Recomputed, that p is .014.",
+  "say": "This synthetic report says t, thirty-eight, equals 2.58, p equals point zero zero six. Recomputed, that p is point zero one four."
+ },
+ {
+  "i": 1,
+  "still": "01_h07",
+  "start": 11.1,
+  "end": 15.2,
+  "sub": "Recount also found a mean that is impossible with 20 people.",
+  "say": "Recount also found a mean that is impossible with twenty people."
+ },
+ {
+  "i": 2,
+  "still": "03_h07_side",
+  "start": 15.2,
+  "end": 18.77,
+  "sub": "We asked the same model to find the errors by itself.",
+  "say": "We asked the same model to find the errors by itself."
+ },
+ {
+  "i": 3,
+  "still": "03_h07_side",
+  "start": 18.77,
+  "end": 22.98,
+  "sub": "It called a correct mean impossible, and missed both real errors.",
+  "say": "It called a correct mean impossible, and missed both real errors."
+ },
+ {
+  "i": 4,
+  "still": "card_problem",
+  "start": 22.98,
+  "end": 30.76,
+  "sub": "In eight psychology journals, about half of the papers with significance tests had a p-value that did not match its own numbers.",
+  "say": "In eight psychology journals, about half of the papers with significance tests had a p-value that did not match its own numbers."
+ },
+ {
+  "i": 5,
+  "still": "card_how",
+  "start": 30.76,
+  "end": 37.12,
+  "sub": "In Recount, a small open model only copies the numbers out of each sentence or table row.",
+  "say": "In Recount, a small open model only copies the numbers out of each sentence or table row."
+ },
+ {
+  "i": 6,
+  "still": "card_how",
+  "start": 37.12,
+  "end": 42.4,
+  "sub": "Code checks that every number is really in the text, then recomputes each p-value.",
+  "say": "Code checks that every number is really in the text, then recomputes each p-value."
+ },
+ {
+  "i": 7,
+  "still": "06_h07_detail",
+  "start": 42.4,
+  "end": 47.1,
+  "sub": "Click a row to see the arithmetic, including the range allowed by rounding.",
+  "say": "Click a row to see the arithmetic, including the range allowed by rounding."
+ },
+ {
+  "i": 8,
+  "still": "card_results",
+  "start": 47.1,
+  "end": 53.7,
+  "sub": "On a held-out set, run once, Recount caught 12 of 14 planted errors, with one false alarm.",
+  "say": "On a held-out set, run once, Recount caught twelve of fourteen planted errors, with one false alarm."
+ },
+ {
+  "i": 9,
+  "still": "card_results",
+  "start": 53.7,
+  "end": 57.94,
+  "sub": "The same model on its own caught 4, with 7 false alarms.",
+  "say": "The same model on its own caught four, with seven false alarms."
+ },
+ {
+  "i": 10,
+  "still": "08_h04_fail",
+  "start": 57.94,
+  "end": 62.58,
+  "sub": "It still makes mistakes. Here the model read a correlation as a t test.",
+  "say": "It still makes mistakes. Here the model read a correlation as a t test."
+ },
+ {
+  "i": 11,
+  "still": "08_h04_fail",
+  "start": 62.58,
+  "end": 65.83,
+  "sub": "The page shows what it read, so you can catch it.",
+  "say": "The page shows what it read, so you can catch it."
+ },
+ {
+  "i": 12,
+  "still": "09_h08_clean",
+  "start": 65.83,
+  "end": 69.87,
+  "sub": "On a report with no planted errors, there is nothing to fix.",
+  "say": "On a report with no planted errors, there is nothing to fix."
+ },
+ {
+  "i": 13,
+  "still": "10_own",
+  "start": 69.87,
+  "end": 73.78,
+  "sub": "You can also paste your own results or upload a PDF.",
+  "say": "You can also paste your own results, or upload a PDF."
+ },
+ {
+  "i": 14,
+  "still": "card_end",
+  "start": 73.78,
+  "end": 77.48,
+  "sub": "Recount is open source and runs on your own computer.",
+  "say": "Recount is open source, and runs on your own computer."
+ }
+]

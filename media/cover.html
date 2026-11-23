@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<style>
+@font-face { font-family: "Plex Sans"; src: url(../web/fonts/ibm-plex-sans-latin-400-normal.woff2); font-weight: 400; }
+@font-face { font-family: "Plex Sans"; src: url(../web/fonts/ibm-plex-sans-latin-600-normal.woff2); font-weight: 600; }
+@font-face { font-family: "Plex Mono"; src: url(../web/fonts/ibm-plex-mono-latin-500-normal.woff2); font-weight: 500; }
+html, body { margin: 0; width: 1500px; height: 1000px; }
+body { background: #1B1F2A; color: #F4F2EC; font: 400 28px/1.4 "Plex Sans", sans-serif; box-sizing: border-box; padding: 110px 120px; display: flex; flex-direction: column; justify-content: space-between; }
+h1 { font-size: 112px; font-weight: 600; margin: 0; letter-spacing: -.01em; line-height: 1; }
+.tag { font-size: 36px; color: #C9C6BD; margin: 24px 0 0; max-width: 1000px; }
+.row { background: #F4F2EC; color: #1B1F2A; border-radius: 10px; padding: 32px 40px; display: grid; grid-template-columns: 1fr auto; gap: 8px 40px; align-items: baseline; }
+.q { font-size: 30px; }
+.q b { font-family: "Plex Mono"; font-weight: 500; border-bottom: 4px solid #B3261E; }
+.v { font-size: 30px; font-weight: 600; color: #B3261E; text-align: right; }
+.n { font-family: "Plex Mono"; font-size: 26px; color: #4A4F5C; }
+.syn { font-size: 22px; color: #9C998F; }
+</style></head>
+<body>
+<div>
+  <h1>Recount</h1>
+  <p class="tag">Recomputes every p-value and mean in a report and marks the ones that do not add up.</p>
+</div>
+<div>
+  <div class="row">
+    <div class="q">t statistic of <b>2.58</b> on <b>38</b> degrees of freedom (p = <b>.006</b>)</div>
+    <div class="v">Does not add up</div>
+    <div class="n">reported .006 · recomputed .0139</div>
+    <div></div>
+  </div>
+  <p class="syn">Example from a synthetic test report, not a real study.</p>
+</div>
+</body></html>

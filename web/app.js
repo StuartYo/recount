@@ -2,6 +2,8 @@
 const $ = (s) => document.querySelector(s);
 const FLAGS = new Set(["inconsistent", "decision_error", "grim_error"]);
 const FEATURED = "h07";
+// Static build (no Python server): saved results are read from api/*.json and own documents are off.
+const STATIC = document.documentElement.dataset.static === "1";
 let state = { data: null, tab: "prob", open: new Set() };
 
 const fmtP = (p) => {
@@ -162,7 +164,9 @@ async function check(body, label) {
   $("#rows").innerHTML = `<tr><td colspan="5" class="empty">Reading the document and recomputing…</td></tr>`;
   btn.disabled = true;
   try {
-    const r = await fetch("/api/check", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    if (STATIC && !body.sample) throw new Error("This hosted copy only shows the saved sample runs. To check your own report, run Recount on your computer (see the README).");
+    const r = STATIC ? await fetch(`api/check/${body.sample}.json`)
+      : await fetch("api/check", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
     const data = await r.json();
     if (!r.ok) throw new Error(data.error || "Something went wrong.");
     state = { data, tab: data.summary.flagged ? "prob" : "all", open: new Set() };
@@ -189,7 +193,7 @@ function selectSample(id) {
 }
 
 async function init() {
-  const r = await fetch("/api/samples");
+  const r = await fetch(STATIC ? "api/samples.json" : "api/samples");
   const { samples } = await r.json();
   const groups = { holdout: "Held-out set (run once)", dev: "Development set" };
   let html = "", opts = "";
@@ -244,6 +248,7 @@ async function init() {
     const id = location.hash.slice(1);
     if (samples.some((s) => s.id === id)) selectSample(id);
   });
+  if (STATIC) $("#ownnote").textContent = "Hosted copy: saved sample runs only. Run Recount locally to check your own report.";
   const start = location.hash.slice(1);
   selectSample(samples.some((s) => s.id === start) ? start : FEATURED);
 }
