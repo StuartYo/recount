@@ -1,0 +1,101 @@
+[
+ {
+  "test": "F",
+  "stat": 5.23,
+  "df1": 3,
+  "df2": 57,
+  "p_reported": 0.003,
+  "p_true": 0.0029,
+  "label": "ok",
+  "style": 2,
+  "p_rel": "=",
+  "quote": "F(3,57) = 5.23 (p = .003)"
+ },
+ {
+  "test": "t",
+  "stat": 2.38,
+  "df1": 18,
+  "df2": null,
+  "p_reported": 0.049,
+  "p_true": 0.0286,
+  "label": "inconsistent",
+  "style": 0,
+  "p_rel": "=",
+  "quote": "t(18) = 2.38, p = .049"
+ },
+ {
+  "test": "r",
+  "stat": 0.36,
+  "df1": 48,
+  "df2": null,
+  "p_reported": 0.01,
+  "p_true": 0.0102,
+  "label": "ok",
+  "style": 2,
+  "p_rel": "=",
+  "quote": "a correlation of r = .36 (df = 48, p = .010)"
+ },
+ {
+  "test": "t",
+  "stat": 2.36,
+  "df1": 48,
+  "df2": null,
+  "p_reported": 0.022,
+  "p_true": 0.0224,
+  "label": "ok",
+  "style": "table_mt",
+  "row": "Recall",
+  "quote": "Recall       3.38   1.08   25    2.36    .022",
+  "note": "df = 2n - 2 = 48, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 3.38,
+  "n": 25,
+  "label": "grim_error",
+  "style": "table_mt",
+  "quote": "Recall       3.38   1.08   25    2.36    .022"
+ },
+ {
+  "test": "t",
+  "stat": 2.13,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.037,
+  "p_true": 0.0374,
+  "label": "ok",
+  "style": "table_mt",
+  "row": "Speed",
+  "quote": "Speed        3.37   0.96   30    2.13    .037",
+  "note": "df = 2n - 2 = 58, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 3.37,
+  "n": 30,
+  "label": "ok",
+  "style": "table_mt",
+  "quote": "Speed        3.37   0.96   30    2.13    .037"
+ },
+ {
+  "test": "t",
+  "stat": 2.07,
+  "df1": 48,
+  "df2": null,
+  "p_reported": 0.044,
+  "p_true": 0.0439,
+  "label": "ok",
+  "style": "table_mt",
+  "row": "Accuracy",
+  "quote": "Accuracy     4.44   1.29   25    2.07    .044",
+  "note": "df = 2n - 2 = 48, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 4.44,
+  "n": 25,
+  "label": "ok",
+  "style": "table_mt",
+  "quote": "Accuracy     4.44   1.29   25    2.07    .044"
+ }
+]

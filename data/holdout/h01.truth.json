@@ -1,0 +1,120 @@
+[
+ {
+  "test": "t",
+  "stat": 3.13,
+  "df1": 78,
+  "df2": null,
+  "p_reported": 0.002,
+  "p_true": 0.0025,
+  "label": "ok",
+  "style": 1,
+  "p_rel": "=",
+  "quote": "t = 3.13, df = 78, p = .002"
+ },
+ {
+  "test": "F",
+  "stat": 6.0,
+  "df1": 1,
+  "df2": 116,
+  "p_reported": 0.059,
+  "p_true": 0.0158,
+  "label": "decision_error",
+  "style": 0,
+  "p_rel": "=",
+  "quote": "F(1, 116) = 6.00, p = .059"
+ },
+ {
+  "test": "chi2",
+  "stat": 8.52,
+  "df1": 3,
+  "df2": null,
+  "p_reported": 0.036,
+  "p_true": 0.0364,
+  "label": "ok",
+  "style": 2,
+  "p_rel": "=",
+  "quote": "a chi-square of 8.52 with 3 df (p = .036)"
+ },
+ {
+  "test": "z",
+  "stat": 1.54,
+  "df1": null,
+  "df2": null,
+  "p_reported": 0.124,
+  "p_true": 0.1236,
+  "label": "ok",
+  "style": 3,
+  "p_rel": "=",
+  "quote": "Z = 1.54, p = .124"
+ },
+ {
+  "test": "t",
+  "stat": 2.37,
+  "df1": 38,
+  "df2": null,
+  "p_reported": 0.023,
+  "p_true": 0.023,
+  "label": "ok",
+  "style": "table_mt",
+  "row": "Recall",
+  "quote": "Recall       4.35   1.24   20    2.37    .023",
+  "note": "df = 2n - 2 = 38, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 4.35,
+  "n": 20,
+  "label": "ok",
+  "style": "table_mt",
+  "quote": "Recall       4.35   1.24   20    2.37    .023"
+ },
+ {
+  "test": "t",
+  "stat": 1.61,
+  "df1": 38,
+  "df2": null,
+  "p_reported": 0.046,
+  "p_true": 0.1157,
+  "label": "decision_error",
+  "style": "table_mt",
+  "row": "Speed",
+  "quote": "Speed        3.15   0.70   20    1.61    .046",
+  "note": "df = 2n - 2 = 38, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 3.15,
+  "n": 20,
+  "label": "ok",
+  "style": "table_mt",
+  "quote": "Speed        3.15   0.70   20    1.61    .046"
+ },
+ {
+  "test": "t",
+  "stat": 1.71,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.093,
+  "p_true": 0.0926,
+  "label": "ok",
+  "style": "table_mt",
+  "row": "Accuracy",
+  "quote": "Accuracy     2.50   0.62   30    1.71    .093",
+  "note": "df = 2n - 2 = 58, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 2.5,
+  "n": 30,
+  "label": "ok",
+  "style": "table_mt",
+  "quote": "Accuracy     2.50   0.62   30    1.71    .093"
+ },
+ {
+  "test": "grim",
+  "mean": 2.88,
+  "n": 25,
+  "label": "ok",
+  "quote": "The mean rating on the 5-point scale was M = 2.88 (n = 25)"
+ }
+]

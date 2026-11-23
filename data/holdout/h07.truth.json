@@ -1,0 +1,87 @@
+[
+ {
+  "test": "r",
+  "stat": 0.36,
+  "df1": 48,
+  "df2": null,
+  "p_reported": 0.01,
+  "p_true": 0.0102,
+  "label": "ok",
+  "style": 1,
+  "p_rel": "=",
+  "quote": "r = .36, df = 48, p = .010"
+ },
+ {
+  "test": "t",
+  "stat": 2.58,
+  "df1": 38,
+  "df2": null,
+  "p_reported": 0.006,
+  "p_true": 0.0139,
+  "label": "inconsistent",
+  "style": 2,
+  "p_rel": "=",
+  "quote": "a t statistic of 2.58 on 38 degrees of freedom (p = .006)"
+ },
+ {
+  "test": "F",
+  "stat": 3.64,
+  "df1": 1,
+  "df2": 57,
+  "p_reported": 0.061,
+  "p_true": 0.0614,
+  "label": "ok",
+  "style": 2,
+  "p_rel": "=",
+  "quote": "F(1,57) = 3.64 (p = .061)"
+ },
+ {
+  "test": "t",
+  "stat": 1.57,
+  "df1": 38,
+  "df2": null,
+  "p_reported": 0.125,
+  "p_true": 0.1247,
+  "label": "ok",
+  "style": "table_mt",
+  "row": "Recall",
+  "quote": "Recall       3.74   1.23   20    1.57    .125",
+  "note": "df = 2n - 2 = 38, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 3.74,
+  "n": 20,
+  "label": "grim_error",
+  "style": "table_mt",
+  "quote": "Recall       3.74   1.23   20    1.57    .125"
+ },
+ {
+  "test": "t",
+  "stat": 1.5,
+  "df1": 48,
+  "df2": null,
+  "p_reported": 0.14,
+  "p_true": 0.1402,
+  "label": "ok",
+  "style": "table_mt",
+  "row": "Speed",
+  "quote": "Speed        3.00   0.75   25    1.50    .140",
+  "note": "df = 2n - 2 = 48, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 3.0,
+  "n": 25,
+  "label": "ok",
+  "style": "table_mt",
+  "quote": "Speed        3.00   0.75   25    1.50    .140"
+ },
+ {
+  "test": "grim",
+  "mean": 4.12,
+  "n": 25,
+  "label": "ok",
+  "quote": "The mean rating on the 5-point scale was M = 4.12 (n = 25)"
+ }
+]

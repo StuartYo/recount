@@ -1,0 +1,93 @@
+[
+ {
+  "test": "t",
+  "stat": 2.59,
+  "df1": 78,
+  "df2": null,
+  "p_reported": 0.005,
+  "p_true": 0.0114,
+  "label": "inconsistent",
+  "style": 1,
+  "p_rel": "=",
+  "quote": "t = 2.59, df = 78, p = .005"
+ },
+ {
+  "test": "F",
+  "stat": 6.52,
+  "df1": 1,
+  "df2": 96,
+  "p_reported": 0.012,
+  "p_true": 0.0122,
+  "label": "ok",
+  "style": 1,
+  "p_rel": "=",
+  "quote": "F = 6.52 with 1 and 96 degrees of freedom, p = .012"
+ },
+ {
+  "test": "z",
+  "stat": 1.73,
+  "df1": null,
+  "df2": null,
+  "p_reported": 0.084,
+  "p_true": 0.0836,
+  "label": "ok",
+  "style": 2,
+  "p_rel": "=",
+  "quote": "a z score of 1.73 (p = .084)"
+ },
+ {
+  "test": "t",
+  "stat": 3.03,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.004,
+  "p_true": 0.0036,
+  "label": "ok",
+  "style": 2,
+  "p_rel": "=",
+  "quote": "a t statistic of 3.03 on 58 degrees of freedom (p = .004)"
+ },
+ {
+  "test": "t",
+  "stat": 3.0,
+  "df1": 28,
+  "df2": null,
+  "p_reported": 0.006,
+  "p_true": 0.0056,
+  "label": "ok",
+  "style": "table",
+  "row": "Outcome A",
+  "quote": "Outcome A       28     3.00    .006"
+ },
+ {
+  "test": "t",
+  "stat": 2.78,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.007,
+  "p_true": 0.0073,
+  "label": "ok",
+  "style": "table",
+  "row": "Outcome B",
+  "quote": "Outcome B       58     2.78    .007"
+ },
+ {
+  "test": "t",
+  "stat": 2.19,
+  "df1": 38,
+  "df2": null,
+  "p_reported": 0.035,
+  "p_true": 0.0347,
+  "label": "ok",
+  "style": "table",
+  "row": "Outcome C",
+  "quote": "Outcome C       38     2.19    .035"
+ },
+ {
+  "test": "grim",
+  "mean": 3.03,
+  "n": 32,
+  "label": "ok",
+  "quote": "The mean rating on the 5-point scale was M = 3.03 (n = 32)"
+ }
+]

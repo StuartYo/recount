@@ -1,0 +1,99 @@
+[
+ {
+  "test": "t",
+  "stat": 2.54,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.014,
+  "p_true": 0.0138,
+  "label": "ok",
+  "style": 3,
+  "p_rel": "=",
+  "quote": "t(58) = 2.54 (p = 0.014)"
+ },
+ {
+  "test": "t",
+  "stat": 2.62,
+  "df1": 38,
+  "df2": null,
+  "p_reported": 0.013,
+  "p_true": 0.0126,
+  "label": "ok",
+  "style": 1,
+  "p_rel": "=",
+  "quote": "t = 2.62, df = 38, p = .013"
+ },
+ {
+  "test": "chi2",
+  "stat": 8.11,
+  "df1": 4,
+  "df2": null,
+  "p_reported": 0.027,
+  "p_true": 0.0876,
+  "label": "decision_error",
+  "style": 1,
+  "p_rel": "=",
+  "quote": "chi-square = 8.11, df = 4, p = .027"
+ },
+ {
+  "test": "F",
+  "stat": 3.35,
+  "df1": 1,
+  "df2": 27,
+  "p_reported": 0.078,
+  "p_true": 0.0783,
+  "label": "ok",
+  "style": 3,
+  "p_rel": "=",
+  "quote": "an F ratio of 3.35 (1, 27 df; p = .078)"
+ },
+ {
+  "test": "t",
+  "stat": 3.03,
+  "df1": 48,
+  "df2": null,
+  "p_reported": 0.004,
+  "p_true": 0.0039,
+  "label": "ok",
+  "style": "table_mt",
+  "row": "Recall",
+  "quote": "Recall       4.32   1.14   25    3.03    .004",
+  "note": "df = 2n - 2 = 48, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 4.32,
+  "n": 25,
+  "label": "ok",
+  "style": "table_mt",
+  "quote": "Recall       4.32   1.14   25    3.03    .004"
+ },
+ {
+  "test": "t",
+  "stat": 3.17,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.002,
+  "p_true": 0.0024,
+  "label": "ok",
+  "style": "table_mt",
+  "row": "Speed",
+  "quote": "Speed        4.43   1.17   30    3.17    .002",
+  "note": "df = 2n - 2 = 58, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 4.43,
+  "n": 30,
+  "label": "ok",
+  "style": "table_mt",
+  "quote": "Speed        4.43   1.17   30    3.17    .002"
+ },
+ {
+  "test": "grim",
+  "mean": 3.06,
+  "n": 25,
+  "label": "grim_error",
+  "quote": "The mean rating on the 5-point scale was M = 3.06 (n = 25)"
+ }
+]

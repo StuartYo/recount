@@ -1,0 +1,68 @@
+{
+ "note": "All documents are SYNTHETIC reports written for testing, with known injected errors.",
+ "sets": {
+  "dev": {
+   "documents": 10,
+   "results": 80,
+   "injected_errors": 20,
+   "model": {
+    "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+    "endpoint": "llama.cpp llama-server (local)",
+    "temperature": 0,
+    "seed": 7,
+    "recorded": "2026-11-24 03:01",
+    "seconds": 73.1
+   },
+   "systems": [
+    {
+     "system": "oracle",
+     "name": "Checker alone, perfect extraction (upper bound)",
+     "true_positive": 20,
+     "false_positive": 0,
+     "false_negative": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "results_read": "80/80",
+     "decision_errors_caught": "7/7",
+     "dropped_as_unverified": 0
+    },
+    {
+     "system": "recount",
+     "name": "Recount: model copies numbers, code recomputes",
+     "true_positive": 20,
+     "false_positive": 0,
+     "false_negative": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "results_read": "80/80",
+     "decision_errors_caught": "7/7",
+     "dropped_as_unverified": 0
+    },
+    {
+     "system": "rules",
+     "name": "APA-only regex + same checker (statcheck-like)",
+     "true_positive": 4,
+     "false_positive": 0,
+     "false_negative": 16,
+     "precision": 1.0,
+     "recall": 0.2,
+     "results_read": "17/80",
+     "decision_errors_caught": "4/7",
+     "dropped_as_unverified": 0
+    },
+    {
+     "system": "pure",
+     "name": "Same model asked to find the errors itself",
+     "true_positive": 1,
+     "false_positive": 21,
+     "false_negative": 19,
+     "precision": 0.045,
+     "recall": 0.05,
+     "results_read": null,
+     "decision_errors_caught": "0/7",
+     "dropped_as_unverified": 0
+    }
+   ]
+  }
+ }
+}

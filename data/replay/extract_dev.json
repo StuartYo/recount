@@ -1,0 +1,799 @@
+{
+ "meta": {
+  "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "endpoint": "llama.cpp llama-server (local)",
+  "temperature": 0,
+  "seed": 7,
+  "recorded": "2026-11-24 03:01",
+  "seconds": 73.1
+ },
+ "docs": {
+  "d01": [
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.97",
+    "df1": "58",
+    "df2": null,
+    "p": "= .054",
+    "quote": "Outcome A 58 1.97 .054",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.50",
+    "df1": "58",
+    "df2": null,
+    "p": "= .063",
+    "quote": "Outcome B 58 1.50 .063",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.71",
+    "df1": "28",
+    "df2": null,
+    "p": "= .011",
+    "quote": "Outcome C 28 2.71 .011",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.89",
+    "df1": "24",
+    "df2": null,
+    "p": "= .008",
+    "quote": "The main comparison was significant: t(24) = 2.89, p = .008",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "5.63",
+    "df1": "1",
+    "df2": "27",
+    "p": "= .058",
+    "quote": "The second comparison gave: F(1, 27) = 5.63, p = .058",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "10.54",
+    "df1": "4",
+    "df2": null,
+    "p": "= .032",
+    "quote": "We also found: X\u00b2(4, N = 200) = 10.54, p = .032",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": ".47",
+    "df1": "98",
+    "df2": null,
+    "p": "< .001",
+    "quote": "A further check showed: r(98) = .47, p < .001",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "4.01",
+    "n": "25",
+    "quote": "The mean rating on the 5-point scale was M = 4.01 (n = 25).",
+    "page_hint": 1
+   }
+  ],
+  "d02": [
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.00",
+    "df1": "28",
+    "df2": null,
+    "p": "= .006",
+    "quote": "Outcome A 28 3.00 .006",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.78",
+    "df1": "58",
+    "df2": null,
+    "p": "= .007",
+    "quote": "Outcome B 58 2.78 .007",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.19",
+    "df1": "38",
+    "df2": null,
+    "p": "= .035",
+    "quote": "Outcome C 38 2.19 .035",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.59",
+    "df1": "78",
+    "df2": null,
+    "p": "= .005",
+    "quote": "The main comparison was significant: t = 2.59, df = 78, p = .005",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "6.52",
+    "df1": "1",
+    "df2": "96",
+    "p": "= .012",
+    "quote": "The second comparison gave: F = 6.52 with 1 and 96 degrees of freedom, p = .012",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "1.73",
+    "df1": null,
+    "df2": null,
+    "p": "= .084",
+    "quote": "We also found: a z score of 1.73 (p = .084)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.03",
+    "df1": "58",
+    "df2": null,
+    "p": "= .004",
+    "quote": "A further check showed: a t statistic of 3.03 on 58 degrees of freedom (p = .004)",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.03",
+    "n": "32",
+    "quote": "The mean rating on the 5-point scale was M = 3.03 (n = 32).",
+    "page_hint": 1
+   }
+  ],
+  "d03": [
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.73",
+    "df1": "28",
+    "df2": null,
+    "p": "= .208",
+    "quote": "Outcome A 28 1.73 .208",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.25",
+    "df1": "58",
+    "df2": null,
+    "p": "= .028",
+    "quote": "Outcome B 58 2.25 .028",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.16",
+    "df1": "58",
+    "df2": null,
+    "p": "= .003",
+    "quote": "Outcome C 58 3.16 .003",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.14",
+    "df1": "58",
+    "df2": null,
+    "p": "= .037",
+    "quote": "The main comparison was significant: t(58) = 2.14, p = .037",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.50",
+    "df1": "28",
+    "df2": null,
+    "p": "= .333",
+    "quote": "The second comparison gave: t(28) = 1.50 (p = 0.333)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "6.83",
+    "df1": "4",
+    "df2": null,
+    "p": "= .334",
+    "quote": "We also found: chi-square = 6.83, df = 4, p = .334",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "6.34",
+    "df1": "2",
+    "df2": "57",
+    "p": "= .003",
+    "quote": "A further check showed: F(2,57) = 6.34 (p = .003).",
+    "page_hint": 1
+   }
+  ],
+  "d04": [
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.56",
+    "df1": "28",
+    "df2": null,
+    "p": "= .130",
+    "quote": "Outcome A 28 1.56 .130",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.91",
+    "df1": "38",
+    "df2": null,
+    "p": "= .064",
+    "quote": "Outcome B 38 1.91 .064",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "6.90",
+    "df1": "2",
+    "df2": "57",
+    "p": "= .002",
+    "quote": "The main comparison was significant: an F ratio of 6.90 (2, 57 df; p = .002)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "6.11",
+    "df1": "4",
+    "df2": null,
+    "p": "= .191",
+    "quote": "The second comparison gave: a chi-square of 6.11 with 4 df (p = .191)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.47",
+    "df1": "38",
+    "df2": null,
+    "p": "= .150",
+    "quote": "We also found: t = 1.47, df = 38, p = .150",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "2.91",
+    "df1": null,
+    "df2": null,
+    "p": "= .081",
+    "quote": "A further check showed: z = 2.91, p = .081",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.72",
+    "n": "25",
+    "quote": "The mean rating on the 5-point scale was M = 3.72 (n = 25)",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.97",
+    "n": "24",
+    "quote": "The mean rating on the 5-point scale was M = 3.97 (n = 24).",
+    "page_hint": 1
+   }
+  ],
+  "d05": [
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.89",
+    "df1": "28",
+    "df2": null,
+    "p": "= .069",
+    "quote": "Outcome A 28 1.89 .069",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.19",
+    "df1": "38",
+    "df2": null,
+    "p": "= .018",
+    "quote": "Outcome B 38 3.19 .018",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.39",
+    "df1": "38",
+    "df2": null,
+    "p": "= .022",
+    "quote": "Outcome C 38 2.39 .022",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.40",
+    "df1": "58",
+    "df2": null,
+    "p": "= .020",
+    "quote": "Outcome D 58 2.40 .020",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": ".21",
+    "df1": "58",
+    "df2": null,
+    "p": "= .046",
+    "quote": "The main comparison was significant: r = .21, df = 58, p = .046",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.12",
+    "df1": "78",
+    "df2": null,
+    "p": "= .037",
+    "quote": "The second comparison gave: t(78) = 2.12, p = .037",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "2.31",
+    "df1": "1",
+    "df2": "27",
+    "p": "= .140",
+    "quote": "We also found: F = 2.31 with 1 and 27 degrees of freedom, p = .140",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.00",
+    "df1": "58",
+    "df2": null,
+    "p": "= .030",
+    "quote": "A further check showed: a t statistic of 2.00 on 58 degrees of freedom (p = .030)",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.54",
+    "n": "24",
+    "quote": "The mean rating on the 5-point scale was M = 3.54 (n = 24).",
+    "page_hint": 1
+   }
+  ],
+  "d06": [
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.05",
+    "df1": "38",
+    "df2": null,
+    "p": "= .004",
+    "quote": "Outcome A 38 3.05 .004",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.44",
+    "df1": "58",
+    "df2": null,
+    "p": "= .018",
+    "quote": "Outcome B 58 2.44 .018",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.24",
+    "df1": "58",
+    "df2": null,
+    "p": "= .029",
+    "quote": "Outcome C 58 2.24 .029",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "8.87",
+    "df1": "2",
+    "df2": null,
+    "p": "= .012",
+    "quote": "The main comparison was significant: X\u00b2(2) = 8.87, p = .012",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.11",
+    "df1": "38",
+    "df2": null,
+    "p": "= .004",
+    "quote": "The second comparison gave: a t statistic of 3.11 on 38 degrees of freedom (p = .004)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": ".27",
+    "df1": "58",
+    "df2": null,
+    "p": "= .037",
+    "quote": "We also found: a correlation of r = .27 (df = 58, p = .037)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "7.49",
+    "df1": "2",
+    "df2": "96",
+    "p": "= .001",
+    "quote": "A further check showed: F(2, 96) = 7.49, p = .001",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "2.90",
+    "n": "20",
+    "quote": "The mean rating on the 5-point scale was M = 2.90 (n = 20).",
+    "page_hint": 1
+   }
+  ],
+  "d07": [
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.15",
+    "df1": "58",
+    "df2": null,
+    "p": "= .006",
+    "quote": "Outcome A 58 3.15 .006",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.00",
+    "df1": "28",
+    "df2": null,
+    "p": "= .006",
+    "quote": "Outcome B 28 3.00 .006",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.83",
+    "df1": "78",
+    "df2": null,
+    "p": "= .071",
+    "quote": "The main comparison was significant: t = 1.83, df = 78, p = .071",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.87",
+    "df1": "24",
+    "df2": null,
+    "p": "= .035",
+    "quote": "The second comparison gave: t(24) = 1.87, p = .035",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "5.94",
+    "df1": "3",
+    "df2": "57",
+    "p": "= .013",
+    "quote": "We also found: an F ratio of 5.94 (3, 57 df; p = .013)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "2.37",
+    "df1": null,
+    "df2": null,
+    "p": "= .018",
+    "quote": "A further check showed: z = 2.37 (p = .018)",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.56",
+    "n": "20",
+    "quote": "The mean rating on the 5-point scale was M = 3.56 (n = 20).",
+    "page_hint": 1
+   }
+  ],
+  "d08": [
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.01",
+    "df1": "58",
+    "df2": null,
+    "p": "= .049",
+    "quote": "Outcome A 58 2.01 .049",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.99",
+    "df1": "38",
+    "df2": null,
+    "p": "= .005",
+    "quote": "Outcome B 38 2.99 .005",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.94",
+    "df1": "58",
+    "df2": null,
+    "p": "= .026",
+    "quote": "Outcome C 58 1.94 .026",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": ".27",
+    "df1": "58",
+    "df2": null,
+    "p": "= .037",
+    "quote": "The main comparison was significant: r(58) = .27 (p = .037)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "3.63",
+    "df1": "1",
+    "df2": "57",
+    "p": "= .062",
+    "quote": "The second comparison gave: F(1,57) = 3.63 (p = .062)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "3.13",
+    "df1": "2",
+    "df2": null,
+    "p": "= .028",
+    "quote": "We also found: X\u00b2(2, N = 150) = 3.13, p = .028",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.69",
+    "df1": "58",
+    "df2": null,
+    "p": "= .096",
+    "quote": "A further check showed: t(58) = 1.69 (p = 0.096)",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "2.96",
+    "n": "24",
+    "quote": "The mean rating on the 5-point scale was M = 2.96 (n = 24).",
+    "page_hint": 1
+   }
+  ],
+  "d09": [
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.84",
+    "df1": "38",
+    "df2": null,
+    "p": "= .007",
+    "quote": "Outcome A 38 2.84 .007",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.15",
+    "df1": "38",
+    "df2": null,
+    "p": "= .038",
+    "quote": "Outcome B 38 2.15 .038",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.91",
+    "df1": "58",
+    "df2": null,
+    "p": "= .005",
+    "quote": "Outcome C 58 2.91 .005",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.31",
+    "df1": "38",
+    "df2": null,
+    "p": "= .002",
+    "quote": "The main comparison was significant: t(38) = 3.31, p = .002",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "6.00",
+    "df1": "3",
+    "df2": "57",
+    "p": "= .001",
+    "quote": "The second comparison gave: F(3, 57) = 6.00, p = .001",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "5.66",
+    "df1": "3",
+    "df2": null,
+    "p": "= .129",
+    "quote": "We also found: X\u00b2(3, N = 120) = 5.66, p = .129",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": ".28",
+    "df1": "58",
+    "df2": null,
+    "p": "= .030",
+    "quote": "A further check showed: r(58) = .28, p = .030",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "2.57",
+    "df1": null,
+    "df2": null,
+    "p": "= .010",
+    "quote": "The last model reported: z = 2.57, p = .010",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.72",
+    "n": "25",
+    "quote": "The mean rating on the 5-point scale was M = 3.72 (n = 25)",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "4.10",
+    "n": "20",
+    "quote": "The mean rating on the 5-point scale was M = 4.10 (n = 20).",
+    "page_hint": 1
+   }
+  ],
+  "d10": [
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.04",
+    "df1": "38",
+    "df2": null,
+    "p": "= .048",
+    "quote": "Outcome A 38 2.04 .048",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.02",
+    "df1": "38",
+    "df2": null,
+    "p": "= .005",
+    "quote": "Outcome B 38 3.02 .005",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.06",
+    "df1": "58",
+    "df2": null,
+    "p": "= .044",
+    "quote": "The main comparison was significant: a t statistic of 2.06 on 58 degrees of freedom (p = .044)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "6.91",
+    "df1": "3",
+    "df2": "27",
+    "p": "= .013",
+    "quote": "The second comparison gave: F = 6.91 with 3 and 27 degrees of freedom, p = .013",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.80",
+    "df1": "78",
+    "df2": null,
+    "p": "= .006",
+    "quote": "We also found: t(78) = 2.80, p = .006",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": ".36",
+    "df1": "28",
+    "df2": null,
+    "p": "= .051",
+    "quote": "A further check showed: r = .36, df = 28, p = .051",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.35",
+    "n": "24",
+    "quote": "The mean rating on the 5-point scale was M = 3.35 (n = 24).",
+    "page_hint": 1
+   }
+  ]
+ }
+}

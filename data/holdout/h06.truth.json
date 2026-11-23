@@ -1,0 +1,87 @@
+[
+ {
+  "test": "t",
+  "stat": 2.07,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.099,
+  "p_true": 0.0429,
+  "label": "decision_error",
+  "style": 0,
+  "p_rel": "=",
+  "quote": "t(58) = 2.07, p = .099"
+ },
+ {
+  "test": "chi2",
+  "stat": 8.42,
+  "df1": 4,
+  "df2": null,
+  "p_reported": 0.077,
+  "p_true": 0.0773,
+  "label": "ok",
+  "style": 3,
+  "p_rel": "=",
+  "quote": "X²(4) = 8.42, p = .077"
+ },
+ {
+  "test": "z",
+  "stat": 3.16,
+  "df1": null,
+  "df2": null,
+  "p_reported": 0.002,
+  "p_true": 0.0016,
+  "label": "ok",
+  "style": 2,
+  "p_rel": "=",
+  "quote": "a z score of 3.16 (p = .002)"
+ },
+ {
+  "test": "t",
+  "stat": 2.26,
+  "df1": 38,
+  "df2": null,
+  "p_reported": 0.03,
+  "p_true": 0.0296,
+  "label": "ok",
+  "style": "table_mt",
+  "row": "Recall",
+  "quote": "Recall       2.45   0.77   20    2.26    .030",
+  "note": "df = 2n - 2 = 38, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 2.45,
+  "n": 20,
+  "label": "ok",
+  "style": "table_mt",
+  "quote": "Recall       2.45   0.77   20    2.26    .030"
+ },
+ {
+  "test": "t",
+  "stat": 1.57,
+  "df1": 48,
+  "df2": null,
+  "p_reported": 0.295,
+  "p_true": 0.123,
+  "label": "inconsistent",
+  "style": "table_mt",
+  "row": "Speed",
+  "quote": "Speed        3.32   0.62   25    1.57    .295",
+  "note": "df = 2n - 2 = 48, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 3.32,
+  "n": 25,
+  "label": "ok",
+  "style": "table_mt",
+  "quote": "Speed        3.32   0.62   25    1.57    .295"
+ },
+ {
+  "test": "grim",
+  "mean": 3.92,
+  "n": 20,
+  "label": "grim_error",
+  "quote": "The mean rating on the 5-point scale was M = 3.92 (n = 20)"
+ }
+]

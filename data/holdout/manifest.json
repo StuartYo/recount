@@ -1,0 +1,50 @@
+[
+ {
+  "id": "h01",
+  "title": "Background music and essay length",
+  "results": 11,
+  "errors": 2
+ },
+ {
+  "id": "h02",
+  "title": "Lab reminder e-mails and attendance",
+  "results": 9,
+  "errors": 2
+ },
+ {
+  "id": "h03",
+  "title": "Desk lamp colour and alertness",
+  "results": 9,
+  "errors": 2
+ },
+ {
+  "id": "h04",
+  "title": "Peer review rounds and grades",
+  "results": 10,
+  "errors": 3
+ },
+ {
+  "id": "h05",
+  "title": "Step goals and sleep quality",
+  "results": 11,
+  "errors": 0
+ },
+ {
+  "id": "h06",
+  "title": "Flash-card spacing and vocabulary",
+  "results": 8,
+  "errors": 3
+ },
+ {
+  "id": "h07",
+  "title": "Seat position and participation",
+  "results": 8,
+  "errors": 2
+ },
+ {
+  "id": "h08",
+  "title": "Break length and puzzle errors",
+  "results": 11,
+  "errors": 0
+ }
+]

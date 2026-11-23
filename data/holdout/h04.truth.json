@@ -1,0 +1,108 @@
+[
+ {
+  "test": "z",
+  "stat": 1.98,
+  "df1": null,
+  "df2": null,
+  "p_reported": 0.026,
+  "p_true": 0.0477,
+  "label": "inconsistent",
+  "style": 1,
+  "p_rel": "=",
+  "quote": "z = 1.98 (p = .026)"
+ },
+ {
+  "test": "r",
+  "stat": 0.37,
+  "df1": 28,
+  "df2": null,
+  "p_reported": 0.044,
+  "p_true": 0.0442,
+  "label": "ok",
+  "style": 0,
+  "p_rel": "=",
+  "quote": "r(28) = .37, p = .044"
+ },
+ {
+  "test": "t",
+  "stat": 1.44,
+  "df1": 24,
+  "df2": null,
+  "p_reported": 0.163,
+  "p_true": 0.1628,
+  "label": "ok",
+  "style": 2,
+  "p_rel": "=",
+  "quote": "a t statistic of 1.44 on 24 degrees of freedom (p = .163)"
+ },
+ {
+  "test": "t",
+  "stat": 3.5,
+  "df1": 48,
+  "df2": null,
+  "p_reported": 0.016,
+  "p_true": 0.001,
+  "label": "inconsistent",
+  "style": "table_mt",
+  "row": "Recall",
+  "quote": "Recall       4.32   0.97   25    3.50    .016",
+  "note": "df = 2n - 2 = 48, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 4.32,
+  "n": 25,
+  "label": "ok",
+  "style": "table_mt",
+  "quote": "Recall       4.32   0.97   25    3.50    .016"
+ },
+ {
+  "test": "t",
+  "stat": 2.42,
+  "df1": 38,
+  "df2": null,
+  "p_reported": 0.02,
+  "p_true": 0.0204,
+  "label": "ok",
+  "style": "table_mt",
+  "row": "Speed",
+  "quote": "Speed        3.05   1.06   20    2.42    .020",
+  "note": "df = 2n - 2 = 38, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 3.05,
+  "n": 20,
+  "label": "ok",
+  "style": "table_mt",
+  "quote": "Speed        3.05   1.06   20    2.42    .020"
+ },
+ {
+  "test": "t",
+  "stat": 2.43,
+  "df1": 38,
+  "df2": null,
+  "p_reported": 0.02,
+  "p_true": 0.0199,
+  "label": "ok",
+  "style": "table_mt",
+  "row": "Accuracy",
+  "quote": "Accuracy     4.14   1.12   20    2.43    .020",
+  "note": "df = 2n - 2 = 38, stated in the table caption"
+ },
+ {
+  "test": "grim",
+  "mean": 4.14,
+  "n": 20,
+  "label": "grim_error",
+  "style": "table_mt",
+  "quote": "Accuracy     4.14   1.12   20    2.43    .020"
+ },
+ {
+  "test": "grim",
+  "mean": 3.3,
+  "n": 20,
+  "label": "ok",
+  "quote": "The mean rating on the 5-point scale was M = 3.30 (n = 20)"
+ }
+]

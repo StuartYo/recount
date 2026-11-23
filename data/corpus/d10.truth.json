@@ -1,0 +1,81 @@
+[
+ {
+  "test": "t",
+  "stat": 2.06,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.044,
+  "p_true": 0.0439,
+  "label": "ok",
+  "style": 2,
+  "p_rel": "=",
+  "quote": "a t statistic of 2.06 on 58 degrees of freedom (p = .044)"
+ },
+ {
+  "test": "F",
+  "stat": 6.91,
+  "df1": 3,
+  "df2": 27,
+  "p_reported": 0.013,
+  "p_true": 0.0013,
+  "label": "inconsistent",
+  "style": 1,
+  "p_rel": "=",
+  "quote": "F = 6.91 with 3 and 27 degrees of freedom, p = .013"
+ },
+ {
+  "test": "t",
+  "stat": 2.8,
+  "df1": 78,
+  "df2": null,
+  "p_reported": 0.006,
+  "p_true": 0.0064,
+  "label": "ok",
+  "style": 0,
+  "p_rel": "=",
+  "quote": "t(78) = 2.80, p = .006"
+ },
+ {
+  "test": "r",
+  "stat": 0.36,
+  "df1": 28,
+  "df2": null,
+  "p_reported": 0.051,
+  "p_true": 0.0507,
+  "label": "ok",
+  "style": 1,
+  "p_rel": "=",
+  "quote": "r = .36, df = 28, p = .051"
+ },
+ {
+  "test": "t",
+  "stat": 2.04,
+  "df1": 38,
+  "df2": null,
+  "p_reported": 0.048,
+  "p_true": 0.0483,
+  "label": "ok",
+  "style": "table",
+  "row": "Outcome A",
+  "quote": "Outcome A       38     2.04    .048"
+ },
+ {
+  "test": "t",
+  "stat": 3.02,
+  "df1": 38,
+  "df2": null,
+  "p_reported": 0.005,
+  "p_true": 0.0045,
+  "label": "ok",
+  "style": "table",
+  "row": "Outcome B",
+  "quote": "Outcome B       38     3.02    .005"
+ },
+ {
+  "test": "grim",
+  "mean": 3.35,
+  "n": 24,
+  "label": "grim_error",
+  "quote": "The mean rating on the 5-point scale was M = 3.35 (n = 24)"
+ }
+]

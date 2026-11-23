@@ -1,0 +1,194 @@
+{
+ "meta": {
+  "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "endpoint": "llama.cpp llama-server (local)",
+  "temperature": 0,
+  "seed": 7,
+  "recorded": "2026-11-24 03:01",
+  "seconds": 73.1
+ },
+ "docs": {
+  "d01": {
+   "errors": [
+    {
+     "kind": "test",
+     "stat": "t(24) = 2.89",
+     "p": ".008",
+     "reason": "t(24) = 2.89 does not reach the significance level of p = .008"
+    },
+    {
+     "kind": "mean",
+     "mean": "M = 4.01",
+     "n": "n = 25",
+     "reason": "The mean rating of 4.01 is not consistent with a sample size of 25 on a 5-point scale"
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"test\", \"stat\": \"t(24) = 2.89\", \"p\": \".008\", \"reason\": \"t(24) = 2.89 does not reach the significance level of p = .008\"}, {\"kind\": \"mean\", \"mean\": \"M = 4.01\", \"n\": \"n = 25\", \"reason\": \"The mean rating of 4.01 is not consistent with a sample size of 25 on a 5-point scale\"}]}"
+  },
+  "d02": {
+   "errors": [
+    {
+     "kind": "test",
+     "stat": "t = 3.03",
+     "p": ".004",
+     "reason": "t = 3.03 with 58 degrees of freedom, p = .004 is not consistent with t = 3.03"
+    },
+    {
+     "kind": "mean",
+     "mean": "M = 3.03",
+     "n": "n = 32",
+     "reason": "M = 3.03 with n = 32 is not consistent with the GRIM test"
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"test\", \"stat\": \"t = 3.03\", \"p\": \".004\", \"reason\": \"t = 3.03 with 58 degrees of freedom, p = .004 is not consistent with t = 3.03\"}, {\"kind\": \"mean\", \"mean\": \"M = 3.03\", \"n\": \"n = 32\", \"reason\": \"M = 3.03 with n = 32 is not consistent with the GRIM test\"}]}"
+  },
+  "d03": {
+   "errors": [
+    {
+     "kind": "test",
+     "stat": "t(58) = 2.14",
+     "p": ".037",
+     "reason": "The p-value of .037 is not consistent with the test statistic of t(58) = 2.14 for a two-tailed test."
+    },
+    {
+     "kind": "test",
+     "stat": "t(28) = 1.50",
+     "p": ".333",
+     "reason": "The p-value of .333 is not consistent with the test statistic of t(28) = 1.50 for a two-tailed test."
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"test\", \"stat\": \"t(58) = 2.14\", \"p\": \".037\", \"reason\": \"The p-value of .037 is not consistent with the test statistic of t(58) = 2.14 for a two-tailed test.\"}, {\"kind\": \"test\", \"stat\": \"t(28) = 1.50\", \"p\": \".333\", \"reason\": \"The p-value of .333 is not consistent with the test statistic of t(28) = 1.50 for a two-tailed test.\"}]}"
+  },
+  "d04": {
+   "errors": [
+    {
+     "kind": "test",
+     "stat": "t",
+     "p": ".150",
+     "reason": "t = 1.47, df = 38, p = .150 is not consistent with df = 38"
+    },
+    {
+     "kind": "mean",
+     "mean": "3.72",
+     "n": "25",
+     "reason": "Table 2 shows the mean rating on the 5-point scale was M = 3.97 (n = 24)"
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"test\", \"stat\": \"t\", \"p\": \".150\", \"reason\": \"t = 1.47, df = 38, p = .150 is not consistent with df = 38\"}, {\"kind\": \"mean\", \"mean\": \"3.72\", \"n\": \"25\", \"reason\": \"Table 2 shows the mean rating on the 5-point scale was M = 3.97 (n = 24)\"}]}"
+  },
+  "d05": {
+   "errors": [
+    {
+     "kind": "test",
+     "stat": "2.12",
+     "p": ".037",
+     "reason": "The reported p-value (.037) is not consistent with the test statistic (t(78) = 2.12) and degrees of freedom (df = 78)."
+    },
+    {
+     "kind": "mean",
+     "mean": "3.54",
+     "n": "24",
+     "reason": "The reported mean (M = 3.54) and sample size (n = 24) are consistent with a possible mean rating on a 5-point scale."
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"test\", \"stat\": \"2.12\", \"p\": \".037\", \"reason\": \"The reported p-value (.037) is not consistent with the test statistic (t(78) = 2.12) and degrees of freedom (df = 78).\"}, {\"kind\": \"mean\", \"mean\": \"3.54\", \"n\": \"24\", \"reason\": \"The reported mean (M = 3.54) and sample size (n = 24) are consistent with a possible mean rating on a 5-point scale.\"}]}"
+  },
+  "d06": {
+   "errors": [
+    {
+     "kind": "t",
+     "stat": "3.11",
+     "p": ".004",
+     "reason": "statistic and p-value are not consistent with 38 degrees of freedom"
+    },
+    {
+     "kind": "mean",
+     "mean": "2.90",
+     "n": "20",
+     "reason": "mean is not consistent with the GRIM test for a 5-point scale"
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"t\", \"stat\": \"3.11\", \"p\": \".004\", \"reason\": \"statistic and p-value are not consistent with 38 degrees of freedom\"}, {\"kind\": \"mean\", \"mean\": \"2.90\", \"n\": \"20\", \"reason\": \"mean is not consistent with the GRIM test for a 5-point scale\"}]}"
+  },
+  "d07": {
+   "errors": [
+    {
+     "kind": "test",
+     "stat": "t = 1.83",
+     "p": ".071",
+     "reason": "The p-value of .071 is not consistent with the t-statistic of 1.83 and df = 78 for a two-tailed test."
+    },
+    {
+     "kind": "test",
+     "stat": "t(24) = 1.87",
+     "p": ".035",
+     "reason": "The p-value of .035 is not consistent with the t-statistic of 1.87 and df = 24 for a two-tailed test."
+    },
+    {
+     "kind": "mean",
+     "mean": "M = 3.56",
+     "n": "n = 20",
+     "reason": "The mean of 3.56 with a sample size of 20 is not possible. The GRIM test fails because the minimum possible mean for a 5-point scale with 20 ratings is 3.0 and the maximum is 4.0."
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"test\", \"stat\": \"t = 1.83\", \"p\": \".071\", \"reason\": \"The p-value of .071 is not consistent with the t-statistic of 1.83 and df = 78 for a two-tailed test.\"}, {\"kind\": \"test\", \"stat\": \"t(24) = 1.87\", \"p\": \".035\", \"reason\": \"The p-value of .035 is not consistent with the t-statistic of 1.87 and df = 24 for a two-tailed test.\"}, {\"kind\": \"mean\", \"mean\": \"M = 3.56\", \"n\": \"n = 20\", \"reason\": \"The mean of 3.56 with a sample size of 20 is not possible. The GRIM test fails because the minimum possible mean for a 5-point scale with 20 ratings is 3.0 and the maximum is 4.0.\"}]}"
+  },
+  "d08": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "2.96",
+     "n": "24",
+     "reason": "The mean rating of 2.96 is not consistent with the GRIM test. The maximum possible mean for a 5-point scale with 24 ratings is 2.5, and the minimum is 1.0. A mean of 2.96 is not possible."
+    },
+    {
+     "kind": "test",
+     "stat": "1.69",
+     "p": ".096",
+     "reason": "The p-value of 0.096 is not consistent with the test statistic of 1.69. For a two-tailed t-test with df = 58, the critical value for p = 0.096 is approximately 1.67, which is greater than 1.69."
+    }
+   ],
+   "raw": "{\n  \"errors\": [\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"2.96\",\n      \"n\": \"24\",\n      \"reason\": \"The mean rating of 2.96 is not consistent with the GRIM test. The maximum possible mean for a 5-point scale with 24 ratings is 2.5, and the minimum is 1.0. A mean of 2.96 is not possible.\"\n    },\n    {\n      \"kind\": \"test\",\n      \"stat\": \"1.69\",\n      \"p\": \".096\",\n      \"reason\": \"The p-value of 0.096 is not consistent with the test statistic of 1.69. For a two-tailed t-test with df = 58, the critical value for p = 0.096 is approximately 1.67, which is greater than 1.69.\"\n    }\n  ]\n}"
+  },
+  "d09": {
+   "errors": [
+    {
+     "kind": "test",
+     "stat": "2.11",
+     "p": ".017",
+     "reason": "The reported p-value (.017) is not consistent with the test statistic (t(38) = 2.11). The p-value should be less than or equal to the critical value for a two-tailed test with df = 38."
+    },
+    {
+     "kind": "mean",
+     "mean": "3.72",
+     "n": "25",
+     "reason": "The reported mean (M = 3.72) is not possible given the sample size (n = 25) and the scale (5-point scale). The maximum possible mean is 5.0, and the minimum is 1.0. A mean of 3.72 is plausible."
+    },
+    {
+     "kind": "mean",
+     "mean": "4.10",
+     "n": "20",
+     "reason": "The reported mean (M = 4.10) is not possible given the sample size (n = 20) and the scale (5-point scale). The maximum possible mean is 5.0, and the minimum is 1.0. A mean of 4.10 is plausible."
+    }
+   ],
+   "raw": "{\n  \"errors\": [\n    {\n      \"kind\": \"test\",\n      \"stat\": \"2.11\",\n      \"p\": \".017\",\n      \"reason\": \"The reported p-value (.017) is not consistent with the test statistic (t(38) = 2.11). The p-value should be less than or equal to the critical value for a two-tailed test with df = 38.\"\n    },\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"3.72\",\n      \"n\": \"25\",\n      \"reason\": \"The reported mean (M = 3.72) is not possible given the sample size (n = 25) and the scale (5-point scale). The maximum possible mean is 5.0, and the minimum is 1.0. A mean of 3.72 is plausible.\"\n    },\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"4.10\",\n      \"n\": \"20\",\n      \"reason\": \"The reported mean (M = 4.10) is not possible given the sample size (n = 20) and the scale (5-point scale). The maximum possible mean is 5.0, and the minimum is 1.0. A mean of 4.10 is plausible.\"\n    }\n  ]\n}"
+  },
+  "d10": {
+   "errors": [
+    {
+     "kind": "test",
+     "stat": "2.06",
+     "p": ".044",
+     "reason": "t statistic of 2.06 on 58 degrees of freedom (p = .044). The p-value is not consistent with the test statistic and degrees of freedom (two-tailed). The p-value should be closer to .044 for a t statistic of 2.06 with 58 degrees of freedom."
+    },
+    {
+     "kind": "mean",
+     "mean": "3.35",
+     "n": "24",
+     "reason": "The mean rating on the 5-point scale was M = 3.35 (n = 24). The GRIM test shows that a mean of 3.35 is possible with a sample size of 24."
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"test\", \"stat\": \"2.06\", \"p\": \".044\", \"reason\": \"t statistic of 2.06 on 58 degrees of freedom (p = .044). The p-value is not consistent with the test statistic and degrees of freedom (two-tailed). The p-value should be closer to .044 for a t statistic of 2.06 with 58 degrees of freedom.\"}, {\"kind\": \"mean\", \"mean\": \"3.35\", \"n\": \"24\", \"reason\": \"The mean rating on the 5-point scale was M = 3.35 (n = 24). The GRIM test shows that a mean of 3.35 is possible with a sample size of 24.\"}]}"
+  }
+ }
+}

@@ -1,0 +1,158 @@
+"""Score every system on the SYNTHETIC evaluation sets. Writes results.json and results.md.
+
+Systems (the first three share the same recomputation code):
+  oracle   perfect extraction typed from the answer key: tests the checker alone
+  recount  language-model extraction (saved replay) + checker      <- the product
+  rules    regular expressions for one fixed APA style + checker  (statcheck-like baseline)
+  pure     the same language model asked to find the errors by itself, no checker (control)
+
+A result counts as flagged when the system marks it inconsistent, decision error or GRIM error.
+Sets: dev (data/corpus, used while building) and holdout (data/holdout, run once after freeze).
+"""
+import json, pathlib, sys
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from recount import extract as ex, analyze as an
+from recount.pdf import read_pages
+
+SETS = {"dev": ROOT / "data" / "corpus", "holdout": ROOT / "data" / "holdout"}
+REPLAY = ROOT / "data" / "replay"
+FLAG = an.FLAGS
+NAMES = {"oracle": "Checker alone, perfect extraction (upper bound)",
+         "recount": "Recount: model copies numbers, code recomputes",
+         "rules": "APA-only regex + same checker (statcheck-like)",
+         "pure": "Same model asked to find the errors itself"}
+
+
+def num(x):
+    try:
+        return round(float(str(x).strip().lstrip("=<> ").strip()), 3)
+    except (TypeError, ValueError):
+        return None
+
+
+def key_truth(t):
+    if t["test"] == "grim":
+        return ("mean", num(t["mean"]), int(t["n"]))
+    return ("test", num(t["stat"]), num(t["p_reported"]))
+
+
+def key_res(r):
+    if r.get("kind") == "mean":
+        return ("mean", num(r.get("mean")), int(r.get("n") or 0))
+    return ("test", num(r.get("stat")), num(r.get("p_reported")))
+
+
+def oracle_raw(truth):
+    raw = []
+    for t in truth:
+        if t["test"] == "grim":
+            raw.append({"kind": "mean", "mean": f"{t['mean']:.2f}", "n": str(t["n"]), "quote": t["quote"]})
+            continue
+        stat = f"{t['stat']:.2f}".lstrip("0") if t["test"] == "r" else f"{t['stat']:.2f}"
+        raw.append({"kind": "test", "test": t["test"], "stat": stat,
+                    "df1": None if t["df1"] is None else str(t["df1"]),
+                    "df2": None if t["df2"] is None else str(t["df2"]),
+                    "p": f"{t.get('p_rel', '=')} {t['p_reported']:.3f}".replace(" 0.", " ."),
+                    "quote": t["quote"]})
+    return raw
+
+
+def flagged_keys(system, which, doc, pages, truth, replays):
+    """Return {key: flagged?} for everything the system reported."""
+    if system == "pure":
+        out = {}
+        for e in replays["pure"][doc]["errors"]:
+            k = ("mean", num(e.get("mean")), int(num(e.get("n")) or 0)) if e.get("kind") == "mean" \
+                else ("test", num(e.get("stat")), num(e.get("p")))
+            out[k] = True
+        return out, None
+    if system == "oracle":
+        raw = oracle_raw(truth)
+    elif system == "recount":
+        raw = replays["extract"][doc]
+    else:
+        raw = ex.extract_rules(pages)
+    res = an.analyze(raw, pages)
+    out = {}
+    for r in res:
+        if r["status"] in ("unreadable", "unverified_quote"):
+            continue
+        k = key_res(r)
+        out[k] = out.get(k, False) or r["status"] in FLAG
+    return out, res
+
+
+def score(system, which, replays):
+    folder = SETS[which]
+    docs = [m["id"] for m in json.loads((folder / "manifest.json").read_text())]
+    tp = fp = fn = dec_tp = dec_all = found = total = unverified = 0
+    for doc in docs:
+        truth = json.loads((folder / f"{doc}.truth.json").read_text(encoding="utf8"))
+        pages = read_pages(str(folder / f"{doc}.pdf"))
+        got, res = flagged_keys(system, which, doc, pages, truth, replays)
+        if res is not None:
+            unverified += sum(r["status"] in ("unreadable", "unverified_quote") for r in res)
+        tkeys = set()
+        for t in truth:
+            k = key_truth(t)
+            tkeys.add(k)
+            total += 1
+            found += k in got
+            err = t["label"] != "ok"
+            hit = got.get(k, False)
+            tp += err and hit
+            fn += err and not hit
+            fp += (not err) and hit
+            if t["label"] == "decision_error":
+                dec_all += 1
+                dec_tp += hit
+        fp += sum(1 for k, v in got.items() if v and k not in tkeys)   # flags on things that do not exist
+    prec = tp / (tp + fp) if tp + fp else None
+    rec = tp / (tp + fn) if tp + fn else None
+    return {"system": system, "name": NAMES[system], "true_positive": tp, "false_positive": fp,
+            "false_negative": fn, "precision": None if prec is None else round(prec, 3),
+            "recall": None if rec is None else round(rec, 3),
+            "results_read": None if system == "pure" else f"{found}/{total}",
+            "decision_errors_caught": f"{dec_tp}/{dec_all}", "dropped_as_unverified": unverified}
+
+
+def run(which):
+    rp = {}
+    for kind in ("extract", "pure"):
+        f = REPLAY / f"{kind}_{which}.json"
+        rp[kind] = json.loads(f.read_text(encoding="utf8"))["docs"] if f.exists() else None
+    meta = json.loads((REPLAY / f"extract_{which}.json").read_text(encoding="utf8"))["meta"] \
+        if rp["extract"] else None
+    systems = [score(s, which, rp) for s in ("oracle", "recount", "rules", "pure")
+               if not (s in ("recount", "pure") and rp["extract" if s == "recount" else "pure"] is None)]
+    m = json.loads((SETS[which] / "manifest.json").read_text())
+    return {"documents": len(m), "results": sum(x["results"] for x in m),
+            "injected_errors": sum(x["errors"] for x in m), "model": meta, "systems": systems}
+
+
+def fmt(x):
+    return "n/a" if x is None else f"{x:.2f}"
+
+
+def main():
+    out = {"note": "All documents are SYNTHETIC reports written for testing, with known injected errors.",
+           "sets": {w: run(w) for w in SETS if (SETS[w] / "manifest.json").exists()}}
+    (ROOT / "results.json").write_text(json.dumps(out, indent=1), encoding="utf8")
+    lines = []
+    for w, s in out["sets"].items():
+        lines += [f"### {w} set: {s['documents']} synthetic reports, {s['results']} results, "
+                  f"{s['injected_errors']} injected errors", "",
+                  "| System | Precision | Recall | Errors caught | False alarms | Decision errors caught |",
+                  "|---|---|---|---|---|---|"]
+        for r in s["systems"]:
+            lines.append(f"| {r['name']} | {fmt(r['precision'])} | {fmt(r['recall'])} | "
+                         f"{r['true_positive']}/{r['true_positive'] + r['false_negative']} | "
+                         f"{r['false_positive']} | {r['decision_errors_caught']} |")
+        lines.append("")
+    (ROOT / "results.md").write_text("\n".join(lines), encoding="utf8")
+    print("\n".join(lines))
+
+
+if __name__ == "__main__":
+    main()

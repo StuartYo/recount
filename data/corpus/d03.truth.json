@@ -1,0 +1,86 @@
+[
+ {
+  "test": "t",
+  "stat": 2.14,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.037,
+  "p_true": 0.0366,
+  "label": "ok",
+  "style": 0,
+  "p_rel": "=",
+  "quote": "t(58) = 2.14, p = .037"
+ },
+ {
+  "test": "t",
+  "stat": 1.5,
+  "df1": 28,
+  "df2": null,
+  "p_reported": 0.333,
+  "p_true": 0.1448,
+  "label": "inconsistent",
+  "style": 3,
+  "p_rel": "=",
+  "quote": "t(28) = 1.50 (p = 0.333)"
+ },
+ {
+  "test": "chi2",
+  "stat": 6.83,
+  "df1": 4,
+  "df2": null,
+  "p_reported": 0.334,
+  "p_true": 0.1451,
+  "label": "inconsistent",
+  "style": 1,
+  "p_rel": "=",
+  "quote": "chi-square = 6.83, df = 4, p = .334"
+ },
+ {
+  "test": "F",
+  "stat": 6.34,
+  "df1": 2,
+  "df2": 57,
+  "p_reported": 0.003,
+  "p_true": 0.0033,
+  "label": "ok",
+  "style": 2,
+  "p_rel": "=",
+  "quote": "F(2,57) = 6.34 (p = .003)"
+ },
+ {
+  "test": "t",
+  "stat": 1.73,
+  "df1": 28,
+  "df2": null,
+  "p_reported": 0.208,
+  "p_true": 0.0946,
+  "label": "inconsistent",
+  "style": "table",
+  "row": "Outcome A",
+  "quote": "Outcome A       28     1.73    .208"
+ },
+ {
+  "test": "t",
+  "stat": 2.25,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.028,
+  "p_true": 0.0283,
+  "label": "ok",
+  "style": "table",
+  "row": "Outcome B",
+  "quote": "Outcome B       58     2.25    .028"
+ },
+ {
+  "test": "t",
+  "stat": 3.16,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.003,
+  "p_true": 0.0025,
+  "label": "ok",
+  "style": "table",
+  "row": "Outcome C",
+  "quote": "Outcome C       58     3.16    .003"
+ }
+]

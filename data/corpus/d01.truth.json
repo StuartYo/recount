@@ -1,0 +1,93 @@
+[
+ {
+  "test": "t",
+  "stat": 2.89,
+  "df1": 24,
+  "df2": null,
+  "p_reported": 0.008,
+  "p_true": 0.008,
+  "label": "ok",
+  "style": 0,
+  "p_rel": "=",
+  "quote": "t(24) = 2.89, p = .008"
+ },
+ {
+  "test": "F",
+  "stat": 5.63,
+  "df1": 1,
+  "df2": 27,
+  "p_reported": 0.058,
+  "p_true": 0.025,
+  "label": "decision_error",
+  "style": 0,
+  "p_rel": "=",
+  "quote": "F(1, 27) = 5.63, p = .058"
+ },
+ {
+  "test": "chi2",
+  "stat": 10.54,
+  "df1": 4,
+  "df2": null,
+  "p_reported": 0.032,
+  "p_true": 0.0323,
+  "label": "ok",
+  "style": 0,
+  "p_rel": "=",
+  "quote": "X²(4, N = 200) = 10.54, p = .032"
+ },
+ {
+  "test": "r",
+  "stat": 0.47,
+  "df1": 98,
+  "df2": null,
+  "p_reported": 0.001,
+  "p_true": 0.0,
+  "label": "ok",
+  "style": 0,
+  "p_rel": "<",
+  "quote": "r(98) = .47, p < .001"
+ },
+ {
+  "test": "t",
+  "stat": 1.97,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.054,
+  "p_true": 0.0536,
+  "label": "ok",
+  "style": "table",
+  "row": "Outcome A",
+  "quote": "Outcome A       58     1.97    .054"
+ },
+ {
+  "test": "t",
+  "stat": 1.5,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.063,
+  "p_true": 0.139,
+  "label": "inconsistent",
+  "style": "table",
+  "row": "Outcome B",
+  "quote": "Outcome B       58     1.50    .063"
+ },
+ {
+  "test": "t",
+  "stat": 2.71,
+  "df1": 28,
+  "df2": null,
+  "p_reported": 0.011,
+  "p_true": 0.0114,
+  "label": "ok",
+  "style": "table",
+  "row": "Outcome C",
+  "quote": "Outcome C       28     2.71    .011"
+ },
+ {
+  "test": "grim",
+  "mean": 4.01,
+  "n": 25,
+  "label": "grim_error",
+  "quote": "The mean rating on the 5-point scale was M = 4.01 (n = 25)"
+ }
+]

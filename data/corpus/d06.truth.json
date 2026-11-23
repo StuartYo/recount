@@ -1,0 +1,93 @@
+[
+ {
+  "test": "chi2",
+  "stat": 8.87,
+  "df1": 2,
+  "df2": null,
+  "p_reported": 0.012,
+  "p_true": 0.0119,
+  "label": "ok",
+  "style": 3,
+  "p_rel": "=",
+  "quote": "X²(2) = 8.87, p = .012"
+ },
+ {
+  "test": "t",
+  "stat": 3.11,
+  "df1": 38,
+  "df2": null,
+  "p_reported": 0.004,
+  "p_true": 0.0035,
+  "label": "ok",
+  "style": 2,
+  "p_rel": "=",
+  "quote": "a t statistic of 3.11 on 38 degrees of freedom (p = .004)"
+ },
+ {
+  "test": "r",
+  "stat": 0.27,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.037,
+  "p_true": 0.0369,
+  "label": "ok",
+  "style": 2,
+  "p_rel": "=",
+  "quote": "a correlation of r = .27 (df = 58, p = .037)"
+ },
+ {
+  "test": "F",
+  "stat": 7.49,
+  "df1": 2,
+  "df2": 96,
+  "p_reported": 0.001,
+  "p_true": 0.0009,
+  "label": "ok",
+  "style": 0,
+  "p_rel": "=",
+  "quote": "F(2, 96) = 7.49, p = .001"
+ },
+ {
+  "test": "t",
+  "stat": 3.05,
+  "df1": 38,
+  "df2": null,
+  "p_reported": 0.004,
+  "p_true": 0.0042,
+  "label": "ok",
+  "style": "table",
+  "row": "Outcome A",
+  "quote": "Outcome A       38     3.05    .004"
+ },
+ {
+  "test": "t",
+  "stat": 2.44,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.018,
+  "p_true": 0.0178,
+  "label": "ok",
+  "style": "table",
+  "row": "Outcome B",
+  "quote": "Outcome B       58     2.44    .018"
+ },
+ {
+  "test": "t",
+  "stat": 2.24,
+  "df1": 58,
+  "df2": null,
+  "p_reported": 0.029,
+  "p_true": 0.0289,
+  "label": "ok",
+  "style": "table",
+  "row": "Outcome C",
+  "quote": "Outcome C       58     2.24    .029"
+ },
+ {
+  "test": "grim",
+  "mean": 2.9,
+  "n": 20,
+  "label": "ok",
+  "quote": "The mean rating on the 5-point scale was M = 2.90 (n = 20)"
+ }
+]
