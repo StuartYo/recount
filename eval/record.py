@@ -8,6 +8,8 @@ the model to reproduce the numbers. Needs RECOUNT_LLM_URL (see README).
 
   python eval/record.py dev        -> data/replay/extract_dev.json, pure_dev.json
   python eval/record.py holdout    -> data/replay/extract_holdout.json, pure_holdout.json
+  python eval/record.py real       -> the 8 open-access papers (data/real)
+  python eval/record.py holdout2   -> the second synthetic holdout set (data/holdout2)
 """
 import json, os, pathlib, sys, time, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -15,7 +17,8 @@ sys.path.insert(0, str(ROOT))
 from recount import extract as ex
 from recount.pdf import read_pages
 
-SETS = {"dev": ROOT / "data" / "corpus", "holdout": ROOT / "data" / "holdout"}
+SETS = {"dev": ROOT / "data" / "corpus", "holdout": ROOT / "data" / "holdout",
+        "real": ROOT / "data" / "real", "holdout2": ROOT / "data" / "holdout2"}
 OUT = ROOT / "data" / "replay"
 
 PURE_PROMPT = """You are checking the statistics in a research report. For every reported test
