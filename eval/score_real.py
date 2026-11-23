@@ -28,41 +28,63 @@ REPLAY = ROOT / "data" / "replay"
 
 
 def _dec(s):
-    s = str(s).strip().lstrip("-−")
+    s = str(s).strip().lstrip("-−").lower().split("e")[0]
     return len(s.split(".")[1]) if "." in s else 0
 
 
-def _p(test, x, d1, d2):
+def _half_unit(s):
+    """Half of the last printed digit: 0.005 for "0.21", 0.0005e-112 for "9.977e-112"."""
+    s = str(s).strip().lower()
+    exp = int(s.split("e")[1]) if "e" in s else 0
+    return 0.5 * 10 ** (-_dec(s) + exp)
+
+
+def _p(test, x, d1, d2, tail="two"):
     x = abs(x)
+    if test == "r":   # r with df = N - 2, tested as t
+        test, x = "t", x * math.sqrt(d1 / max(1e-12, 1 - x * x))
     if test == "t":
-        return 2 * sp.t.sf(x, d1)
-    if test == "F":
-        return sp.f.sf(x, d1, d2)
-    if test == "chi2":
-        return sp.chi2.sf(x, d1)
-    if test == "z":
-        return 2 * sp.norm.sf(x)
-    raise ValueError(test)
+        p = 2 * sp.t.sf(x, d1)
+    elif test == "F":
+        p = sp.f.sf(x, d1, d2)
+    elif test == "chi2":
+        p = sp.chi2.sf(x, d1)
+    elif test == "z":
+        p = 2 * sp.norm.sf(x)
+    else:
+        raise ValueError(test)
+    return p / 2 if tail == "one" and test in ("t", "z") else p
+
+
+def _fits(k, ps):
+    lo, hi = min(ps), max(ps)
+    pr = float(k["p"])
+    if k["p_rel"] == "<":
+        return lo < pr
+    u = _half_unit(k["p"])
+    return pr - u <= hi and pr + u >= lo
 
 
 def label(k):
-    """ok / inconsistent / decision_error for one key entry, by hand rule with scipy."""
+    """ok / inconsistent / decision_error for one key entry, by hand rule with scipy.
+    Honours a key entry's `tail` ("one" only where the paper says the test is one-sided; the
+    printed p may be for either direction, so p and 1 - p are both accepted) and p printed in
+    scientific notation (the rounding unit is the mantissa's last digit)."""
     x = float(k["stat"].replace("−", "-"))
     d1 = float(k["df1"]) if k["df1"] else None
     d2 = float(k["df2"]) if k["df2"] else None
-    h = 0.5 * 10 ** -_dec(k["stat"])
-    ps = [_p(k["test"], abs(x) + e, d1, d2) for e in (-h, 0, h)]
-    lo, hi, pc = min(ps), max(ps), ps[1]
+    tail = k.get("tail", "two")
+    h = _half_unit(k["stat"])
+    ps = [_p(k["test"], abs(x) + e, d1, d2, tail) for e in (-h, 0, h)]
+    cands = [ps]
+    if tail == "one" and k["test"] in ("t", "z", "r"):
+        cands.append([1 - p for p in ps])
     pr = float(k["p"])
-    if k["p_rel"] == "<":
-        ok = lo < pr
-        sig_rep = pr <= 0.05
-    else:
-        u = 0.5 * 10 ** -_dec(k["p"])
-        ok = pr - u <= hi and pr + u >= lo
-        sig_rep = pr <= 0.05 if pr != 0.05 else True
-    if ok:
-        return "ok", pc
+    sig_rep = pr <= 0.05
+    for c in cands:
+        if _fits(k, c):
+            return "ok", c[1]
+    pc = min((c[1] for c in cands), key=lambda v: abs(v - pr))
     return ("decision_error" if sig_rep != (pc < 0.05) else "inconsistent"), pc
 
 
