@@ -1,0 +1,525 @@
+{
+ "note": "All documents are SYNTHETIC reports written for testing, with known injected errors.",
+ "sets": {
+  "dev": {
+   "documents": 10,
+   "results": 80,
+   "injected_errors": 20,
+   "model": {
+    "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+    "endpoint": "llama.cpp llama-server (local)",
+    "temperature": 0,
+    "seed": 7,
+    "recorded": "2026-11-24 03:01",
+    "seconds": 73.1
+   },
+   "systems": [
+    {
+     "system": "oracle",
+     "name": "Checker alone, perfect extraction (upper bound)",
+     "true_positive": 20,
+     "false_positive": 0,
+     "false_negative": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "results_read": "80/80",
+     "decision_errors_caught": "7/7",
+     "dropped_as_unverified": 0
+    },
+    {
+     "system": "recount",
+     "name": "Recount: model copies numbers, code recomputes",
+     "true_positive": 20,
+     "false_positive": 0,
+     "false_negative": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "results_read": "80/80",
+     "decision_errors_caught": "7/7",
+     "dropped_as_unverified": 0
+    },
+    {
+     "system": "rules",
+     "name": "APA-only regex + same checker (statcheck-like)",
+     "true_positive": 4,
+     "false_positive": 0,
+     "false_negative": 16,
+     "precision": 1.0,
+     "recall": 0.2,
+     "results_read": "17/80",
+     "decision_errors_caught": "4/7",
+     "dropped_as_unverified": 0
+    },
+    {
+     "system": "pure",
+     "name": "Same model asked to find the errors itself",
+     "true_positive": 1,
+     "false_positive": 21,
+     "false_negative": 19,
+     "precision": 0.045,
+     "recall": 0.05,
+     "results_read": null,
+     "decision_errors_caught": "0/7",
+     "dropped_as_unverified": 0
+    }
+   ]
+  },
+  "holdout": {
+   "documents": 8,
+   "results": 77,
+   "injected_errors": 14,
+   "model": {
+    "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+    "endpoint": "llama.cpp llama-server (local)",
+    "temperature": 0,
+    "seed": 7,
+    "recorded": "2026-11-24 03:07",
+    "seconds": 57.5
+   },
+   "systems": [
+    {
+     "system": "oracle",
+     "name": "Checker alone, perfect extraction (upper bound)",
+     "true_positive": 14,
+     "false_positive": 0,
+     "false_negative": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "results_read": "77/77",
+     "decision_errors_caught": "4/4",
+     "dropped_as_unverified": 0
+    },
+    {
+     "system": "recount",
+     "name": "Recount: model copies numbers, code recomputes",
+     "true_positive": 12,
+     "false_positive": 1,
+     "false_negative": 2,
+     "precision": 0.923,
+     "recall": 0.857,
+     "results_read": "75/77",
+     "decision_errors_caught": "4/4",
+     "dropped_as_unverified": 0
+    },
+    {
+     "system": "rules",
+     "name": "APA-only regex + same checker (statcheck-like)",
+     "true_positive": 3,
+     "false_positive": 0,
+     "false_negative": 11,
+     "precision": 1.0,
+     "recall": 0.214,
+     "results_read": "10/77",
+     "decision_errors_caught": "2/4",
+     "dropped_as_unverified": 0
+    },
+    {
+     "system": "pure",
+     "name": "Same model asked to find the errors itself",
+     "true_positive": 4,
+     "false_positive": 7,
+     "false_negative": 10,
+     "precision": 0.364,
+     "recall": 0.286,
+     "results_read": null,
+     "decision_errors_caught": "1/4",
+     "dropped_as_unverified": 0
+    }
+   ]
+  },
+  "holdout2": {
+   "documents": 8,
+   "results": 64,
+   "injected_errors": 13,
+   "model": {
+    "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+    "endpoint": "llama.cpp llama-server (local)",
+    "temperature": 0,
+    "seed": 7,
+    "recorded": "2026-11-24 04:07",
+    "seconds": 67.0
+   },
+   "systems": [
+    {
+     "system": "oracle",
+     "name": "Checker alone, perfect extraction (upper bound)",
+     "true_positive": 12,
+     "false_positive": 0,
+     "false_negative": 1,
+     "precision": 1.0,
+     "recall": 0.923,
+     "results_read": "59/64",
+     "decision_errors_caught": "6/7",
+     "dropped_as_unverified": 5
+    },
+    {
+     "system": "recount",
+     "name": "Recount: model copies numbers, code recomputes",
+     "true_positive": 12,
+     "false_positive": 6,
+     "false_negative": 1,
+     "precision": 0.667,
+     "recall": 0.923,
+     "results_read": "50/64",
+     "decision_errors_caught": "6/7",
+     "dropped_as_unverified": 5
+    },
+    {
+     "system": "rules",
+     "name": "APA-only regex + same checker (statcheck-like)",
+     "true_positive": 4,
+     "false_positive": 1,
+     "false_negative": 9,
+     "precision": 0.8,
+     "recall": 0.308,
+     "results_read": "25/64",
+     "decision_errors_caught": "1/7",
+     "dropped_as_unverified": 0
+    },
+    {
+     "system": "pure",
+     "name": "Same model asked to find the errors itself",
+     "true_positive": 0,
+     "false_positive": 15,
+     "false_negative": 13,
+     "precision": 0.0,
+     "recall": 0.0,
+     "results_read": null,
+     "decision_errors_caught": "0/7",
+     "dropped_as_unverified": 0
+    }
+   ]
+  }
+ },
+ "posthoc": {
+  "note": "POST-HOC FIX, AFTER THE HOLDOUT WAS SCORED. Same saved model outputs as the frozen run (data/replay), scored with code changed after that run. The frozen scores stay in results.json and results.md and are not replaced by these.",
+  "fix": "Unicode minus signs read (2a65b65) + sentences that run around a table trusted (2d59611)",
+  "code_commit": "2d59611"
+ },
+ "real_papers": {
+  "note": "8 real open-access papers (CC BY), hand-made answer key in data/real/key.json; run once.",
+  "papers": [
+   {
+    "id": "r01",
+    "doi": "10.3389/fpsyg.2023.1281255",
+    "licence": "CC BY",
+    "field": "psychology"
+   },
+   {
+    "id": "r02",
+    "doi": "10.3389/fpsyg.2023.1321552",
+    "licence": "CC BY",
+    "field": "psychology"
+   },
+   {
+    "id": "r03",
+    "doi": "10.3389/fpsyg.2023.1253085",
+    "licence": "CC BY",
+    "field": "psychology"
+   },
+   {
+    "id": "r04",
+    "doi": "10.3389/fpsyg.2023.1190620",
+    "licence": "CC BY",
+    "field": "psychology"
+   },
+   {
+    "id": "r05",
+    "doi": "10.3389/fpsyg.2023.1284739",
+    "licence": "CC BY",
+    "field": "psychology"
+   },
+   {
+    "id": "r06",
+    "doi": "10.3389/fpsyg.2023.1265284",
+    "licence": "CC BY",
+    "field": "psychology"
+   },
+   {
+    "id": "r07",
+    "doi": "10.1371/journal.pone.0285972",
+    "licence": "CC BY 4.0",
+    "field": "psychology"
+   },
+   {
+    "id": "r08",
+    "doi": "10.1371/journal.pone.0240784",
+    "licence": "CC BY 4.0",
+    "field": "medicine"
+   }
+  ],
+  "systems": {
+   "recount": {
+    "total": {
+     "key": 77,
+     "errors": 1,
+     "read": 61,
+     "missed": 16,
+     "extra": 32,
+     "extra_ok": 9,
+     "dropped": 54,
+     "pure_claims": 12,
+     "pure_right": 0,
+     "extra_inconsistent": 6,
+     "false_alarm": 11,
+     "extra_unchecked": 12,
+     "extra_decision_error": 1,
+     "extra_grim_error": 4
+    },
+    "rows": [
+     {
+      "id": "r01",
+      "doi": "10.3389/fpsyg.2023.1281255",
+      "licence": "CC BY",
+      "field": "psychology",
+      "key": 16,
+      "errors": 0,
+      "read": 12,
+      "missed": 4,
+      "extra": 1,
+      "extra_ok": 1,
+      "dropped": 2,
+      "pure_claims": 1,
+      "pure_right": 0
+     },
+     {
+      "id": "r02",
+      "doi": "10.3389/fpsyg.2023.1321552",
+      "licence": "CC BY",
+      "field": "psychology",
+      "key": 9,
+      "errors": 0,
+      "read": 7,
+      "missed": 2,
+      "extra": 9,
+      "extra_inconsistent": 4,
+      "false_alarm": 6,
+      "extra_unchecked": 2,
+      "extra_decision_error": 1,
+      "extra_ok": 1,
+      "extra_grim_error": 1,
+      "dropped": 13,
+      "pure_claims": 1,
+      "pure_right": 0
+     },
+     {
+      "id": "r03",
+      "doi": "10.3389/fpsyg.2023.1253085",
+      "licence": "CC BY",
+      "field": "psychology",
+      "key": 14,
+      "errors": 0,
+      "missed": 1,
+      "read": 13,
+      "extra": 3,
+      "extra_unchecked": 2,
+      "extra_inconsistent": 1,
+      "false_alarm": 1,
+      "dropped": 5,
+      "pure_claims": 1,
+      "pure_right": 0
+     },
+     {
+      "id": "r04",
+      "doi": "10.3389/fpsyg.2023.1190620",
+      "licence": "CC BY",
+      "field": "psychology",
+      "key": 14,
+      "errors": 0,
+      "read": 11,
+      "missed": 3,
+      "dropped": 7,
+      "pure_claims": 2,
+      "pure_right": 0
+     },
+     {
+      "id": "r05",
+      "doi": "10.3389/fpsyg.2023.1284739",
+      "licence": "CC BY",
+      "field": "psychology",
+      "key": 3,
+      "errors": 0,
+      "read": 3,
+      "extra": 2,
+      "extra_unchecked": 2,
+      "dropped": 1,
+      "pure_claims": 1,
+      "pure_right": 0
+     },
+     {
+      "id": "r06",
+      "doi": "10.3389/fpsyg.2023.1265284",
+      "licence": "CC BY",
+      "field": "psychology",
+      "key": 9,
+      "errors": 0,
+      "read": 8,
+      "missed": 1,
+      "extra": 6,
+      "extra_ok": 2,
+      "extra_grim_error": 3,
+      "false_alarm": 3,
+      "extra_unchecked": 1,
+      "dropped": 17,
+      "pure_claims": 4,
+      "pure_right": 0
+     },
+     {
+      "id": "r07",
+      "doi": "10.1371/journal.pone.0285972",
+      "licence": "CC BY 4.0",
+      "field": "psychology",
+      "key": 7,
+      "errors": 1,
+      "read": 3,
+      "missed": 4,
+      "extra": 7,
+      "extra_unchecked": 5,
+      "extra_ok": 2,
+      "dropped": 7,
+      "pure_claims": 1,
+      "pure_right": 0
+     },
+     {
+      "id": "r08",
+      "doi": "10.1371/journal.pone.0240784",
+      "licence": "CC BY 4.0",
+      "field": "medicine",
+      "key": 5,
+      "errors": 0,
+      "missed": 1,
+      "read": 4,
+      "extra": 4,
+      "extra_inconsistent": 1,
+      "false_alarm": 1,
+      "extra_ok": 3,
+      "dropped": 2,
+      "pure_claims": 1,
+      "pure_right": 0
+     }
+    ]
+   },
+   "rules": {
+    "total": {
+     "key": 77,
+     "errors": 1,
+     "missed": 33,
+     "read": 44,
+     "dropped": 0,
+     "pure_claims": 12,
+     "pure_right": 0,
+     "caught": 1
+    },
+    "rows": [
+     {
+      "id": "r01",
+      "doi": "10.3389/fpsyg.2023.1281255",
+      "licence": "CC BY",
+      "field": "psychology",
+      "key": 16,
+      "errors": 0,
+      "missed": 9,
+      "read": 7,
+      "dropped": 0,
+      "pure_claims": 1,
+      "pure_right": 0
+     },
+     {
+      "id": "r02",
+      "doi": "10.3389/fpsyg.2023.1321552",
+      "licence": "CC BY",
+      "field": "psychology",
+      "key": 9,
+      "errors": 0,
+      "read": 8,
+      "missed": 1,
+      "dropped": 0,
+      "pure_claims": 1,
+      "pure_right": 0
+     },
+     {
+      "id": "r03",
+      "doi": "10.3389/fpsyg.2023.1253085",
+      "licence": "CC BY",
+      "field": "psychology",
+      "key": 14,
+      "errors": 0,
+      "missed": 6,
+      "read": 8,
+      "dropped": 0,
+      "pure_claims": 1,
+      "pure_right": 0
+     },
+     {
+      "id": "r04",
+      "doi": "10.3389/fpsyg.2023.1190620",
+      "licence": "CC BY",
+      "field": "psychology",
+      "key": 14,
+      "errors": 0,
+      "read": 6,
+      "missed": 8,
+      "dropped": 0,
+      "pure_claims": 2,
+      "pure_right": 0
+     },
+     {
+      "id": "r05",
+      "doi": "10.3389/fpsyg.2023.1284739",
+      "licence": "CC BY",
+      "field": "psychology",
+      "key": 3,
+      "errors": 0,
+      "read": 3,
+      "dropped": 0,
+      "pure_claims": 1,
+      "pure_right": 0
+     },
+     {
+      "id": "r06",
+      "doi": "10.3389/fpsyg.2023.1265284",
+      "licence": "CC BY",
+      "field": "psychology",
+      "key": 9,
+      "errors": 0,
+      "missed": 6,
+      "read": 3,
+      "dropped": 0,
+      "pure_claims": 4,
+      "pure_right": 0
+     },
+     {
+      "id": "r07",
+      "doi": "10.1371/journal.pone.0285972",
+      "licence": "CC BY 4.0",
+      "field": "psychology",
+      "key": 7,
+      "errors": 1,
+      "read": 4,
+      "missed": 3,
+      "caught": 1,
+      "dropped": 0,
+      "pure_claims": 1,
+      "pure_right": 0
+     },
+     {
+      "id": "r08",
+      "doi": "10.1371/journal.pone.0240784",
+      "licence": "CC BY 4.0",
+      "field": "medicine",
+      "key": 5,
+      "errors": 0,
+      "read": 5,
+      "dropped": 0,
+      "pure_claims": 1,
+      "pure_right": 0
+     }
+    ]
+   }
+  },
+  "pure_model": {
+   "claims": 12,
+   "real_errors_among_claims": 0
+  }
+ }
+}

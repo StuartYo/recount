@@ -43,10 +43,16 @@ def test_mean_with_zero_n_is_unreadable_not_a_crash():
     assert res[0]["status"] == "unreadable"
 
 
-def test_results_json_matches_results_md():
-    """Every number shown in results.md must come from results.json."""
-    data = json.loads((ROOT / "results.json").read_text(encoding="utf8"))
-    md = (ROOT / "results.md").read_text(encoding="utf8")
+import pytest
+
+
+@pytest.mark.parametrize("name", ["results", "results_posthoc_1_minus", "results_posthoc_2_minus_and_tables"])
+def test_results_json_matches_results_md(name):
+    """Every number shown in a results .md file must come from its .json file."""
+    data = json.loads((ROOT / f"{name}.json").read_text(encoding="utf8"))
+    md = (ROOT / f"{name}.md").read_text(encoding="utf8")
+    if name != "results":
+        assert "POST-HOC FIX, AFTER THE HOLDOUT WAS SCORED" in md and data["posthoc"]["code_commit"]
     f = lambda x: "n/a" if x is None else f"{x:.2f}"
     for st in data["sets"].values():
         for s in st["systems"]:
