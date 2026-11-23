@@ -9,6 +9,38 @@ def _squash(s: str) -> str:
     return re.sub(r"\s+", "", ex.unify_minus(s or "")).lower()
 
 
+def _pieces_in_line_order(q: str, page: str) -> bool:
+    """True if the squashed quote is made of the page's own lines, in page order, with other
+    lines left out between them: the end of one line, then whole lines, then the start of one.
+
+    The snippet splitter takes table rows, their headers and captions out of the running text
+    before it cuts sentences, so a sentence that runs around a table is no longer one piece
+    of the page text (found on real papers r01, r07, r08). Every piece must still be real
+    page text, whole lines, in order; a made-up quote does not pass."""
+    lines = [s for s in (_squash(x) for x in page.splitlines()) if s]
+    anchor = q[:8]
+    for i, line in enumerate(lines):
+        starts = set(range(max(0, len(line) - 8), len(line)))
+        j = line.find(anchor)
+        while j != -1:
+            starts.add(j)
+            j = line.find(anchor, j + 1)
+        for j in sorted(starts):
+            head = line[j:]
+            if not q.startswith(head) or len(head) == len(q):
+                continue
+            pos = len(head)
+            for nxt in lines[i + 1:]:
+                rest = q[pos:]
+                if rest.startswith(nxt):
+                    pos += len(nxt)
+                elif nxt.startswith(rest):
+                    pos = len(q)
+                if pos == len(q):
+                    return True
+    return False
+
+
 def locate(quote: str, pages: list[str]) -> int | None:
     """Find the page that really contains the quote. A quote that is nowhere in the
     text means the extractor made it up, so the item is reported as unverified."""
@@ -17,6 +49,9 @@ def locate(quote: str, pages: list[str]) -> int | None:
         return None
     for i, pg in enumerate(pages):
         if q in _squash(pg):
+            return i + 1
+    for i, pg in enumerate(pages):
+        if _pieces_in_line_order(q, pg):
             return i + 1
     return None
 

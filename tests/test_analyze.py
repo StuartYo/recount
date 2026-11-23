@@ -97,3 +97,41 @@ def test_regex_baseline_reads_unicode_minus_too():
 def test_table_row_with_unicode_minus_is_a_row():
     from recount import extract as ex
     assert ex._is_row("Age 8.10 8.12 \u22120.47 .65")
+
+
+# ---- sentences that run around a table (real papers r01, r07, r08) -------------------
+
+TABLE_PAGE = ["Scores were compared across the two\n"
+              "Table 2. Group means.\n"
+              "Item M SD n\n"
+              "Focus 3.12 0.80 25\n"
+              "Speed 2.40 1.10 25\n"
+              "groups, t(48) = 2.05, p = .046, as planned. Next we turn to recall."]
+
+
+def test_sentence_split_by_a_table_is_found_when_the_splitter_built_it():
+    """snippets() takes the table out and joins the prose around it. Its quote must be trusted."""
+    from recount import extract as ex
+    sn = [s for s in ex.snippets(TABLE_PAGE) if "t(48)" in s["text"]]
+    assert len(sn) == 1 and "two groups" in sn[0]["text"]
+    res = an.analyze([raw(stat="2.05", df1="48", p="= .046", quote=sn[0]["text"])], TABLE_PAGE)
+    assert res[0]["page"] == 1 and res[0]["status"] == "ok"
+
+
+def test_joined_lines_must_keep_page_order():
+    quote = "groups, t(48) = 2.05, p = .046, as planned. Scores were compared across the two"
+    res = an.analyze([raw(stat="2.05", df1="48", p="= .046", quote=quote)], TABLE_PAGE)
+    assert res[0]["status"] == "unverified_quote"
+
+
+def test_joined_lines_must_be_whole_lines():
+    """Skipping part of a line in the middle (here "Speed 2.40") is not allowed."""
+    quote = "Scores were compared across the two 1.10 25 groups, t(48) = 2.05, p = .046"
+    res = an.analyze([raw(stat="2.05", df1="48", p="= .046", quote=quote)], TABLE_PAGE)
+    assert res[0]["status"] == "unverified_quote"
+
+
+def test_made_up_text_between_real_lines_is_not_trusted():
+    quote = "Scores were compared across the two samples groups, t(48) = 2.05, p = .046"
+    res = an.analyze([raw(stat="2.05", df1="48", p="= .046", quote=quote)], TABLE_PAGE)
+    assert res[0]["status"] == "unverified_quote"
