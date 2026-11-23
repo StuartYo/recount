@@ -15,9 +15,10 @@ ROOT = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from recount import extract as ex, analyze as an
 from recount.pdf import read_pages
+from eval import score_real
 
 WEB = ROOT / "web"
-SETS = {"dev": ROOT / "data" / "corpus", "holdout": ROOT / "data" / "holdout"}
+SETS = {"dev": ROOT / "data" / "corpus", "holdout": ROOT / "data" / "holdout", "real": ROOT / "data" / "real"}
 REPLAY = ROOT / "data" / "replay"
 MAX_UPLOAD = 15 * 1024 * 1024
 TYPES = {".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript",
@@ -35,8 +36,10 @@ REPLAYS = {w: {"extract": _load(f"extract_{w}.json"), "pure": _load(f"pure_{w}.j
 def samples():
     out = []
     for w, folder in SETS.items():
-        for m in json.loads((folder / "manifest.json").read_text()):
-            out.append({"id": m["id"], "set": w, "title": m["title"], "results": m["results"]})
+        for m in json.loads((folder / "manifest.json").read_text(encoding="utf8")):
+            out.append({"id": m["id"], "set": w, "title": m["title"], "results": m.get("results"),
+                        **({"doi": m["doi"], "licence": m["licence"], "authors": m["authors"], "year": m["year"],
+                            "journal": m["journal"]} if w == "real" else {})})
     return out
 
 
@@ -77,7 +80,14 @@ def check_sample(doc_id):
     rp = REPLAYS[s["set"]]
     raw = rp["extract"]["docs"].get(doc_id, [])
     res = an.analyze(raw, pages)
-    truth = json.loads((folder / f"{doc_id}.truth.json").read_text(encoding="utf8"))
+    if s["set"] == "real":   # real open-access paper: hand-made key, labels recomputed with scipy
+        truth = []
+        for k in json.loads((folder / "key.json").read_text(encoding="utf8"))["results"]:
+            if k["doc"] == doc_id:
+                truth.append({"test": k["test"], "stat": float(k["stat"]), "p_reported": float(k["p"]),
+                              "label": score_real.label(k)[0]})
+    else:
+        truth = json.loads((folder / f"{doc_id}.truth.json").read_text(encoding="utf8"))
     pure = judge_pure(rp["pure"]["docs"].get(doc_id, {}).get("errors", []), truth)
     labels = {}
     for t in truth:
@@ -87,9 +97,22 @@ def check_sample(doc_id):
         k = ("mean", _num(r.get("mean")), int(r.get("n") or 0)) if r.get("kind") == "mean" \
             else ("test", _num(r.get("stat")), _num(r.get("p_reported")))
         r["answer_key"] = labels.get(k, "not_in_key")
-    return {"source": "sample", "doc": s, "pages": pages, "results": res, "summary": an.summary(res),
+    cover = None
+    if s["set"] == "real":   # how many of the key's checkable results were read at all
+        got = [("test", _num(r.get("stat")), _num(r.get("p_reported"))) for r in res
+               if r.get("kind") == "test" and r["status"] not in ("unreadable", "unverified_quote")]
+        left = list(got)
+        hit = 0
+        for t in truth:
+            k = ("test", _num(t["stat"]), _num(t["p_reported"]))
+            if k in left:
+                left.remove(k)
+                hit += 1
+        cover = {"key": len(truth), "read": hit}
+    return {"source": "sample", "doc": s, "pages": pages, "results": res, "summary": an.summary(res), "cover": cover,
             "reader": f"Saved output of {rp['extract']['meta'].get('model', 'the model')} (replay)",
-            "pure": pure, "synthetic": True, "pdf": f"samples/{s['set']}/{doc_id}.pdf"}
+            "pure": pure, "synthetic": s["set"] != "real", "real": s["set"] == "real",
+            "pdf": f"samples/{s['set']}/{doc_id}.pdf"}
 
 
 def check_own(pages, name):

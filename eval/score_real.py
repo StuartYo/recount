@@ -10,6 +10,7 @@ Counts per paper:
   real errors     key results whose printed p does not fit the statistic (by the key)
   caught          real errors Recount flagged
   false alarms    results Recount flagged that the key says are fine, or that are not results
+                  (every GRIM flag counts here: none of these papers reports a mean of whole-number ratings)
   extra           items Recount read that are not in the key (and how they were judged)
 
   python eval/score_real.py       (prints the per-paper table and every flag and miss)
@@ -77,6 +78,8 @@ def kkey(k):
 
 
 def rkey(r):
+    if r.get("kind") == "mean":   # the key has no means: none of these papers reports whole-number ratings
+        return ("mean", _num(r.get("mean")), r.get("n"))
     return (_num(r.get("stat")), _num(r.get("p_reported")))
 
 
@@ -95,7 +98,7 @@ def run(system="recount"):
         pages = read_pages(str(REAL / f"{d}.pdf"))
         raw = rp["docs"].get(d, []) if system == "recount" else ex.extract_rules(pages)
         res = an.analyze(raw, pages)
-        checked = [r for r in res if r["status"] not in ("unreadable", "unverified_quote") and r.get("kind") == "test"]
+        checked = [r for r in res if r["status"] not in ("unreadable", "unverified_quote")]
         pool = Counter(rkey(r) for r in checked)
         flagged = Counter(rkey(r) for r in checked if r["status"] in an.FLAGS)
         c = Counter(key=len(ks), errors=sum(k["label"] != "ok" for k in ks))
@@ -132,8 +135,9 @@ def run(system="recount"):
             c["extra_" + r["status"]] += 1
             if r["status"] in an.FLAGS:
                 c["false_alarm"] += 1
-            details.append(f"{d} extra ({r['status']}): {r['quote'][:110]!r} read as {r['test']} {r['stat_text']}, "
-                           f"df {r.get('df1')}/{r.get('df2')}, p {r['p_relation']} {r['p_text']}")
+            what = (f"mean {r['mean_text']}, n {r['n']}" if r.get("kind") == "mean" else
+                    f"{r['test']} {r['stat_text']}, df {r.get('df1')}/{r.get('df2')}, p {r['p_relation']} {r['p_text']}")
+            details.append(f"{d} extra ({r['status']}): {r['quote'][:110]!r} read as {what}")
         c["dropped"] = sum(r["status"] in ("unreadable", "unverified_quote") for r in res)
         c["pure_claims"] = len(pure["docs"].get(d, {}).get("errors", []))
         c["pure_right"] = sum(1 for e in pure["docs"].get(d, {}).get("errors", [])

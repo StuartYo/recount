@@ -13,6 +13,13 @@ def test_featured_sample_matches_answer_key():
     assert all(x["answer_key"] != "ok" for x in flagged)
 
 
+def test_real_paper_sample_is_labelled_real():
+    r = app.check_sample("r03")
+    assert r["real"] is True and r["synthetic"] is False
+    assert r["doc"]["doi"] == "10.3389/fpsyg.2023.1253085" and r["doc"]["licence"] == "CC BY"
+    assert any(x["answer_key"] == "ok" for x in r["results"])
+
+
 def test_pure_model_claims_are_judged():
     truth = [{"test": "t", "stat": 2.0, "p_reported": 0.05, "label": "ok"},
              {"test": "grim", "mean": 3.47, "n": 25, "label": "grim_error"}]
@@ -36,7 +43,7 @@ def test_http_endpoints():
     try:
         base = f"http://127.0.0.1:{port}"
         s = json.load(urllib.request.urlopen(base + "/api/samples"))
-        assert len(s["samples"]) == 18
+        assert len(s["samples"]) == 26
         req = urllib.request.Request(base + "/api/check", data=json.dumps({"pdf_base64": "aGVsbG8="}).encode(),
                                      headers={"Content-Type": "application/json"})
         try:

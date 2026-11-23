@@ -63,11 +63,13 @@ function cells(r) {
 }
 
 function keyText(r) {
-  if (!state.data.synthetic || !r.answer_key) return "";
+  if (!(state.data.synthetic || state.data.real) || !r.answer_key) return "";
   const planted = r.answer_key !== "ok" && r.answer_key !== "not_in_key";
   const flagged = FLAGS.has(r.status);
-  let k = r.answer_key === "not_in_key" ? "Answer key: not a result in this report"
-    : planted ? "Answer key: planted error" : "Answer key: no planted error";
+  const real = state.data.real;
+  let k = r.answer_key === "not_in_key" ? (real ? "Hand-checked key: not a checkable result" : "Answer key: not a result in this report")
+    : planted ? (real ? "Hand-checked key: real inconsistency" : "Answer key: planted error")
+    : (real ? "Hand-checked key: adds up" : "Answer key: no planted error");
   if (flagged && !planted) k += " (false alarm)";
   if (!flagged && planted && !["unchecked", "unverified_quote", "unreadable"].includes(r.status)) k += " (missed)";
   return k ? `<span class="key">${k}</span>` : "";
@@ -115,7 +117,9 @@ function render() {
 function renderHead() {
   const d = state.data, s = d.summary;
   $("#title").textContent = d.doc.title;
-  $("#kicker").innerHTML = d.synthetic
+  $("#kicker").innerHTML = d.real
+    ? `Real paper ${esc(d.doc.id.toUpperCase())} · ${esc(d.doc.licence)} · <a href="https://doi.org/${esc(d.doc.doi)}" target="_blank" rel="noopener">doi:${esc(d.doc.doi)}</a> · ${esc(d.doc.authors)} (${esc(d.doc.year)}), ${esc(d.doc.journal)}`
+    : d.synthetic
     ? `Sample ${esc(d.doc.id.toUpperCase())} · <span class="syn">synthetic report, not a real study</span>`
     : "Your document";
   $("#reader").textContent = `Numbers read by: ${d.reader}`;
@@ -130,6 +134,7 @@ function renderHead() {
       `${s.unverified ? ` ${s.unverified} item${s.unverified === 1 ? " was" : "s were"} not trusted and left out.` : ""}</span>`
     : `<b class="good">${checked}</b> of <b>${checked}</b> checked results add up.` +
       `<span class="sub">Nothing to fix here.${s.unverified ? ` ${s.unverified} item(s) not trusted and left out.` : ""}</span>`;
+  if (d.real && d.cover) $("#verdict").innerHTML += `<span class="sub">Real paper: our hand-made key lists ${d.cover.key} results printed with statistic, df and p. Recount read and checked ${d.cover.read} of them; the rest were missed or dropped as not trusted. Results that are not in the list were not seen.</span>`;
   const own = $("#ownside");
   if (!d.pure) {
     $("#sidehead").textContent = "How this document was read";
@@ -145,8 +150,11 @@ function renderHead() {
   }
   own.hidden = true;
   $("#sidehead").textContent = "Same model, asked to find the errors itself";
-  $("#sidenote").textContent = "We gave the whole report to the same model and asked it to list the wrong results. Each claim is checked against the sample's answer key.";
-  const V = { right: ["good", "Real error"], wrong: ["bad", "False alarm: this result is fine"], not_in_report: ["bad", "No such result in the report"] };
+  $("#sidenote").textContent = d.real
+    ? "We gave the whole paper to the same model and asked it to list the wrong results. Each claim is checked against our hand-made key of this paper."
+    : "We gave the whole report to the same model and asked it to list the wrong results. Each claim is checked against the sample's answer key.";
+  const V = { right: ["good", "Real error"], wrong: ["bad", "False alarm: this result is fine"],
+    not_in_report: ["bad", d.real ? "Not a checkable result in our key" : "No such result in the report"] };
   $("#claims").innerHTML = d.pure.claims.length
     ? d.pure.claims.map((c) => {
         const [cls, label] = V[c.verdict];
@@ -154,8 +162,8 @@ function renderHead() {
       }).join("")
     : `<li><span class="v grey">It reported no errors.</span></li>`;
   $("#missed").innerHTML = d.pure.missed
-    ? `It missed <b>${d.pure.missed}</b> planted error${d.pure.missed === 1 ? "" : "s"} that Recount checks for.`
-    : "There were no planted errors for it to miss.";
+    ? `It missed <b>${d.pure.missed}</b> ${d.real ? "real" : "planted"} error${d.pure.missed === 1 ? "" : "s"} that Recount checks for.`
+    : d.real ? "Our key has no inconsistent result in this paper for it to miss." : "There were no planted errors for it to miss.";
 }
 
 async function check(body, label) {
@@ -195,9 +203,9 @@ function selectSample(id) {
 async function init() {
   const r = await fetch(STATIC ? "api/samples.json" : "api/samples");
   const { samples } = await r.json();
-  const groups = { holdout: "Held-out set (run once)", dev: "Development set" };
+  const groups = { holdout: "Held-out set (run once)", real: "Real papers (open access, CC BY, run once)", dev: "Development set" };
   let html = "", opts = "";
-  for (const g of ["holdout", "dev"]) {
+  for (const g of ["holdout", "real", "dev"]) {
     html += `<li class="grp">${groups[g]}</li>`;
     for (const s of samples.filter((x) => x.set === g)) {
       html += `<li><button data-id="${s.id}"><span>${esc(s.title)}</span><span class="sid">${s.id.toUpperCase()}</span></button></li>`;

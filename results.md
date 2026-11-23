@@ -29,7 +29,7 @@
 
 | System | Read and checked | Missed | Real errors flagged | False alarms |
 |---|---|---|---|---|
-| Recount: model copies numbers, code recomputes | 47/77 | 30 | 0/1 | 5 |
+| Recount: model copies numbers, code recomputes | 47/77 | 30 | 0/1 | 9 |
 | APA-only regex + same checker (statcheck-like) | 44/77 | 33 | 1/1 | 0 |
 | Same model asked to find the errors itself | n/a | n/a | 0/1 | 12 |
 
@@ -38,11 +38,11 @@ Per paper (Recount):
 | Paper | DOI | Licence | Results in key | Read and checked | Missed | Real errors | Errors flagged | False alarms | Other items read |
 |---|---|---|---|---|---|---|---|---|---|
 | r01 | 10.3389/fpsyg.2023.1281255 | CC BY | 16 | 6 | 10 | 0 | 0 | 0 | 1 |
-| r02 | 10.3389/fpsyg.2023.1321552 | CC BY | 9 | 7 | 2 | 0 | 0 | 5 | 8 |
+| r02 | 10.3389/fpsyg.2023.1321552 | CC BY | 9 | 7 | 2 | 0 | 0 | 6 | 9 |
 | r03 | 10.3389/fpsyg.2023.1253085 | CC BY | 14 | 13 | 1 | 0 | 0 | 0 | 1 |
 | r04 | 10.3389/fpsyg.2023.1190620 | CC BY | 14 | 9 | 5 | 0 | 0 | 0 | 0 |
 | r05 | 10.3389/fpsyg.2023.1284739 | CC BY | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
-| r06 | 10.3389/fpsyg.2023.1265284 | CC BY | 9 | 8 | 1 | 0 | 0 | 0 | 2 |
-| r07 | 10.1371/journal.pone.0285972 | CC BY 4.0 | 7 | 1 | 6 | 1 | 0 | 0 | 5 |
-| r08 | 10.1371/journal.pone.0240784 | CC BY 4.0 | 5 | 0 | 5 | 0 | 0 | 0 | 0 |
-| **Total** | | | **77** | **47** | **30** | **1** | **0** | **5** | **17** |
+| r06 | 10.3389/fpsyg.2023.1265284 | CC BY | 9 | 8 | 1 | 0 | 0 | 3 | 6 |
+| r07 | 10.1371/journal.pone.0285972 | CC BY 4.0 | 7 | 1 | 6 | 1 | 0 | 0 | 7 |
+| r08 | 10.1371/journal.pone.0240784 | CC BY 4.0 | 5 | 0 | 5 | 0 | 0 | 0 | 3 |
+| **Total** | | | **77** | **47** | **30** | **1** | **0** | **9** | **27** |

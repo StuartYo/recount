@@ -152,7 +152,6 @@ def fmt(x):
 def main():
     out = {"note": "All documents are SYNTHETIC reports written for testing, with known injected errors.",
            "sets": {w: run(w) for w in SETS if (SETS[w] / "manifest.json").exists()}}
-    (ROOT / "results.json").write_text(json.dumps(out, indent=1), encoding="utf8")
     lines = []
     for w, s in out["sets"].items():
         lines += [f"### {w} set: {s['documents']} synthetic reports, {s['results']} results, "
@@ -183,6 +182,7 @@ def main():
         lines.append(f"| {NAMES['pure']} | n/a | n/a | {pure.get('pure_right', 0)}/{t['recount']['errors']} | "
                      f"{pure.get('pure_claims', 0) - pure.get('pure_right', 0)} |")
         lines += ["", "Per paper (Recount):", ""] + score_real.table(real["recount"]) + [""]
+    (ROOT / "results.json").write_text(json.dumps(out, indent=1), encoding="utf8")
     (ROOT / "results.md").write_text("\n".join(lines), encoding="utf8")
     print("\n".join(lines))
 
