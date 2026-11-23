@@ -22,6 +22,8 @@ th, td { padding: 14px 22px; border-bottom: 1px solid #ECE9E1; text-align: left;
 th { font-size: 18px; color: #6B6F7A; font-weight: 400; }
 td.n { font-family: "Plex Mono"; text-align: right; }
 tr.us td { font-weight: 600; background: #FBEDEB; }
+tr.post td { color: #4A4F5C; background: #F7F5F0; }
+tr.post td:first-child { font-style: italic; }
 .note { font-size: 20px; color: #4A4F5C; margin-top: 20px; }
 .end { display: none; background: #1B1F2A; color: #F4F2EC; }
 .end.on { display: flex; flex-direction: column; justify-content: center; }
@@ -60,14 +62,15 @@ tr.us td { font-weight: 600; background: #FBEDEB; }
 
 <section class="card" id="holdout2">
   <h1>Second held-out set: harder, and built by a different script</h1>
-  <p class="note" style="margin-top:0">8 synthetic two-column reports, 64 results, 13 planted errors. Wording taken from published papers. Run once.</p>
+  <p class="note" style="margin-top:0">8 synthetic two-column reports, 64 results, 13 planted errors. Wording taken from published papers. Scored once.</p>
   <table>
     <tr><th>System</th><th>Errors caught</th><th>False alarms</th><th>Precision</th><th>Recall</th></tr>
-    <tr class="us"><td>Recount: model copies, code recomputes</td><td class="n">9 / 13</td><td class="n">6</td><td class="n">0.60</td><td class="n">0.69</td></tr>
+    <tr class="us"><td>Recount, the one scored run</td><td class="n">9 / 13</td><td class="n">6</td><td class="n">0.60</td><td class="n">0.69</td></tr>
+    <tr class="post"><td>Recount, post-hoc: minus sign fixed after scoring</td><td class="n">12 / 13</td><td class="n">6</td><td class="n">0.67</td><td class="n">0.92</td></tr>
     <tr><td>Same model, asked to find the errors itself</td><td class="n">0 / 13</td><td class="n">15</td><td class="n">0.00</td><td class="n">0.00</td></tr>
     <tr><td>APA-only regex, same checker (statcheck-like)</td><td class="n">2 / 13</td><td class="n">1</td><td class="n">0.67</td><td class="n">0.15</td></tr>
   </table>
-  <p class="note">3 of the 4 missed errors had a minus sign written as the Unicode character (−), which Recount does not read yet.</p>
+  <p class="note">3 of the 4 missed errors used the Unicode minus sign (−). It is read now, but that fix came after this set was scored; the same saved model output was scored again. The regex got the same fix: 4 / 13.</p>
 </section>
 
 <section class="card" id="real">
@@ -75,9 +78,10 @@ tr.us td { font-weight: 600; background: #FBEDEB; }
   <p class="note" style="margin-top:0">77 results printed with statistic, df and p. One of them does not add up: F(1, 38) = 11.98 gives p = .0013, printed p &lt; .001.</p>
   <table>
     <tr><th>System</th><th>Read and checked</th><th>Real error flagged</th><th>False alarms</th></tr>
-    <tr class="us"><td>Recount: model copies, code recomputes</td><td class="n">47 / 77</td><td class="n">0 / 1</td><td class="n">9</td></tr>
+    <tr class="us"><td>Recount, the one scored run</td><td class="n">47 / 77</td><td class="n">0 / 1</td><td class="n">9</td></tr>
     <tr><td>APA-only regex, same checker (statcheck-like)</td><td class="n">44 / 77</td><td class="n">1 / 1</td><td class="n">0</td></tr>
     <tr><td>Same model, asked to find the errors itself</td><td class="n">n/a</td><td class="n">0 / 1</td><td class="n">12</td></tr>
+    <tr class="post"><td>Recount, post-hoc: minus sign and table text fixed after scoring</td><td class="n">61 / 77</td><td class="n">0 / 1</td><td class="n">11</td></tr>
   </table>
   <p class="note">On real papers Recount is not better than the plain regex yet. Two-column text and regression tables cause most failures.</p>
 </section>

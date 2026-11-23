@@ -59,6 +59,9 @@ const RING = "outline: 4px solid #B3261E; outline-offset: 4px; border-radius: 6p
   await page.waitForTimeout(150);
   await ring(".dochead");
   await shot("12_own_pdf");
+  await page.addStyleTag({ content: ".dochead { outline: none; }" });
+  await ring(".tablewrap");
+  await shot("12b_own_pdf_flag");
   await load("h07", "Seat");
   await page.fill("#text", "The interaction was reliable (r = .36, df = 48, p = .010); a simple-effects test at the high level gave a t statistic of 2.58 on 38 degrees of freedom (p = .006).");
   await page.click("#go");

@@ -115,55 +115,71 @@
   "i": 14,
   "still": "12_own_pdf",
   "start": 76.17,
-  "end": 82.47,
-  "sub": "With the local model on, this paper took about 16 seconds. All 13 checked results add up.",
-  "say": "With the local model on, this paper took about sixteen seconds. All thirteen checked results add up."
+  "end": 83.07,
+  "sub": "With the local model on, this paper took about 15 seconds. 13 of the 14 checked results add up.",
+  "say": "With the local model on, this paper took about fifteen seconds. Thirteen of the fourteen checked results add up."
  },
  {
   "i": 15,
+  "still": "12b_own_pdf_flag",
+  "start": 83.07,
+  "end": 89.84,
+  "sub": "The one flagged is a false alarm: a regression coefficient and its standard error were read as a t test.",
+  "say": "The one flagged is a false alarm. A regression coefficient and its standard error were read as a t test."
+ },
+ {
+  "i": 16,
   "still": "13_own_paste",
-  "start": 82.47,
-  "end": 87.41,
+  "start": 89.84,
+  "end": 94.78,
   "sub": "Text you paste, in any wording, works too. Here the t test does not add up.",
   "say": "Text you paste, in any wording, works too. Here, the t test does not add up."
  },
  {
-  "i": 16,
-  "still": "card_holdout2",
-  "start": 87.41,
-  "end": 94.88,
-  "sub": "A second held-out set, made by a different script, was harder: 9 of 13 errors caught, 6 false alarms.",
-  "say": "A second held-out set, made by a different script, was harder. Nine of thirteen errors caught, with six false alarms."
- },
- {
   "i": 17,
-  "still": "card_real",
-  "start": 94.88,
-  "end": 102.81,
-  "sub": "On 8 real open-access papers, Recount read 47 of 77 results and missed the one real error.",
-  "say": "On eight real open-access papers, Recount read forty-seven of seventy-seven results, and missed the one real error."
+  "still": "card_holdout2",
+  "start": 94.78,
+  "end": 103.77,
+  "sub": "A second held-out set, made by a different script, was harder. In its one scored run, 9 of 13 errors were caught, with 6 false alarms.",
+  "say": "A second held-out set, made by a different script, was harder. In its one scored run, nine of thirteen errors were caught, with six false alarms."
  },
  {
   "i": 18,
+  "still": "card_holdout2",
+  "start": 103.77,
+  "end": 113.72,
+  "sub": "Three of the misses used the Unicode minus sign. It was fixed after scoring, so this result is post-hoc: 12 of 13, still with 6 false alarms.",
+  "say": "Three of the misses used the Unicode minus sign. It was fixed after scoring, so this result is post-hoc. Twelve of thirteen, still with six false alarms."
+ },
+ {
+  "i": 19,
   "still": "card_real",
-  "start": 102.81,
-  "end": 108.32,
+  "start": 113.72,
+  "end": 123.05,
+  "sub": "In its one scored run on 8 real open-access papers, Recount read 47 of 77 results and missed the one real error.",
+  "say": "In its one scored run on eight real open-access papers, Recount read forty-seven of seventy-seven results, and missed the one real error."
+ },
+ {
+  "i": 20,
+  "still": "card_real",
+  "start": 123.05,
+  "end": 128.56,
   "sub": "A plain regular expression caught it. Real papers are where Recount still needs work.",
   "say": "A plain regular expression caught it. Real papers are where Recount still needs work."
  },
  {
-  "i": 19,
+  "i": 21,
   "still": "14_real_r02",
-  "start": 108.32,
-  "end": 113.87,
+  "start": 128.56,
+  "end": 134.12,
   "sub": "Here the model read a regression table as chi-square tests. Those are false alarms.",
   "say": "Here, the model read a regression table as chi-square tests. Those are false alarms."
  },
  {
-  "i": 20,
+  "i": 22,
   "still": "card_end",
-  "start": 113.87,
-  "end": 117.57,
+  "start": 134.12,
+  "end": 137.82,
   "sub": "Recount is open source and runs on your own computer.",
   "say": "Recount is open source, and runs on your own computer."
  }
