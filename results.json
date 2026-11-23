@@ -126,6 +126,69 @@
      "dropped_as_unverified": 0
     }
    ]
+  },
+  "holdout2": {
+   "documents": 8,
+   "results": 64,
+   "injected_errors": 13,
+   "model": {
+    "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+    "endpoint": "llama.cpp llama-server (local)",
+    "temperature": 0,
+    "seed": 7,
+    "recorded": "2026-11-24 04:07",
+    "seconds": 67.0
+   },
+   "systems": [
+    {
+     "system": "oracle",
+     "name": "Checker alone, perfect extraction (upper bound)",
+     "true_positive": 10,
+     "false_positive": 0,
+     "false_negative": 3,
+     "precision": 1.0,
+     "recall": 0.769,
+     "results_read": "49/64",
+     "decision_errors_caught": "4/7",
+     "dropped_as_unverified": 15
+    },
+    {
+     "system": "recount",
+     "name": "Recount: model copies numbers, code recomputes",
+     "true_positive": 9,
+     "false_positive": 6,
+     "false_negative": 4,
+     "precision": 0.6,
+     "recall": 0.692,
+     "results_read": "40/64",
+     "decision_errors_caught": "6/7",
+     "dropped_as_unverified": 15
+    },
+    {
+     "system": "rules",
+     "name": "APA-only regex + same checker (statcheck-like)",
+     "true_positive": 2,
+     "false_positive": 1,
+     "false_negative": 11,
+     "precision": 0.667,
+     "recall": 0.154,
+     "results_read": "17/64",
+     "decision_errors_caught": "1/7",
+     "dropped_as_unverified": 0
+    },
+    {
+     "system": "pure",
+     "name": "Same model asked to find the errors itself",
+     "true_positive": 0,
+     "false_positive": 15,
+     "false_negative": 13,
+     "precision": 0.0,
+     "recall": 0.0,
+     "results_read": null,
+     "decision_errors_caught": "0/7",
+     "dropped_as_unverified": 0
+    }
+   ]
   }
  }
 }

@@ -16,6 +16,15 @@
 | APA-only regex + same checker (statcheck-like) | 1.00 | 0.21 | 3/14 | 0 | 2/4 |
 | Same model asked to find the errors itself | 0.36 | 0.29 | 4/14 | 7 | 1/4 |
 
+### holdout2 set: 8 synthetic reports, 64 results, 13 injected errors
+
+| System | Precision | Recall | Errors caught | False alarms | Decision errors caught |
+|---|---|---|---|---|---|
+| Checker alone, perfect extraction (upper bound) | 1.00 | 0.77 | 10/13 | 0 | 4/7 |
+| Recount: model copies numbers, code recomputes | 0.60 | 0.69 | 9/13 | 6 | 6/7 |
+| APA-only regex + same checker (statcheck-like) | 0.67 | 0.15 | 2/13 | 1 | 1/7 |
+| Same model asked to find the errors itself | 0.00 | 0.00 | 0/13 | 15 | 0/7 |
+
 ### real papers: 8 open-access articles (CC BY), 77 checkable results, 1 real inconsistency
 
 | System | Read and checked | Missed | Real errors flagged | False alarms |

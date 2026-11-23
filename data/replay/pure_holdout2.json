@@ -1,0 +1,154 @@
+{
+ "meta": {
+  "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "endpoint": "llama.cpp llama-server (local)",
+  "temperature": 0,
+  "seed": 7,
+  "recorded": "2026-11-24 04:07",
+  "seconds": 67.0
+ },
+ "docs": {
+  "k01": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "2.05",
+     "n": "30",
+     "reason": "The mean of 2.05 for recall in the sitting condition is not consistent with the reported degrees of freedom (t[40] = 2.7, p = .01) and the reported p-value (.01) for a two-tailed test."
+    },
+    {
+     "kind": "mean",
+     "mean": "3.29",
+     "n": "30",
+     "reason": "The mean of 3.29 for recall in the standing condition is not consistent with the reported degrees of freedom (t[40] = 2.7, p = .01) and the reported p-value (.01) for a two-tailed test."
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"mean\", \"mean\": \"2.05\", \"n\": \"30\", \"reason\": \"The mean of 2.05 for recall in the sitting condition is not consistent with the reported degrees of freedom (t[40] = 2.7, p = .01) and the reported p-value (.01) for a two-tailed test.\"}, {\"kind\": \"mean\", \"mean\": \"3.29\", \"n\": \"30\", \"reason\": \"The mean of 3.29 for recall in the standing condition is not consistent with the reported degrees of freedom (t[40] = 2.7, p = .01) and the reported p-value (.01) for a two-tailed test.\"}]}"
+  },
+  "k02": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "4.10 (1.26)",
+     "n": "120",
+     "reason": "The mean of 4.10 (1.26) with a sample size of 120 is not consistent with the GRIM test. The maximum possible mean for a sample of 120 with a standard deviation of 1.26 is approximately 4.10 + (1.26/\u221a120) \u2248 4.10 + 0.08 \u2248 4.18, which is not close to 4.10."
+    },
+    {
+     "kind": "mean",
+     "mean": "4.34 (0.88)",
+     "n": "120",
+     "reason": "The mean of 4.34 (0.88) with a sample size of 120 is not consistent with the GRIM test. The maximum possible mean for a sample of 120 with a standard deviation of 0.88 is approximately 4.34 + (0.88/\u221a120) \u2248 4.34 + 0.05 \u2248 4.39, which is not close to 4.34."
+    },
+    {
+     "kind": "mean",
+     "mean": "4.34 (0.63)",
+     "n": "120",
+     "reason": "The mean of 4.34 (0.63) with a sample size of 120 is not consistent with the GRIM test. The maximum possible mean for a sample of 120 with a standard deviation of 0.63 is approximately 4.34 + (0.63/\u221a120) \u2248 4.34 + 0.04 \u2248 4.38, which is not close to 4.34."
+    }
+   ],
+   "raw": "{\n  \"errors\": [\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"4.10 (1.26)\",\n      \"n\": \"120\",\n      \"reason\": \"The mean of 4.10 (1.26) with a sample size of 120 is not consistent with the GRIM test. The maximum possible mean for a sample of 120 with a standard deviation of 1.26 is approximately 4.10 + (1.26/\u221a120) \u2248 4.10 + 0.08 \u2248 4.18, which is not close to 4.10.\"\n    },\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"4.34 (0.88)\",\n      \"n\": \"120\",\n      \"reason\": \"The mean of 4.34 (0.88) with a sample size of 120 is not consistent with the GRIM test. The maximum possible mean for a sample of 120 with a standard deviation of 0.88 is approximately 4.34 + (0.88/\u221a120) \u2248 4.34 + 0.05 \u2248 4.39, which is not close to 4.34.\"\n    },\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"4.34 (0.63)\",\n      \"n\": \"120\",\n      \"reason\": \"The mean of 4.34 (0.63) with a sample size of 120 is not consistent with the GRIM test. The maximum possible mean for a sample of 120 with a standard deviation of 0.63 is approximately 4.34 + (0.63/\u221a120) \u2248 4.34 + 0.04 \u2248 4.38, which is not close to 4.34.\"\n    }\n  ]\n}"
+  },
+  "k03": {
+   "errors": [
+    {
+     "kind": "test",
+     "stat": "t[119]",
+     "p": ".48",
+     "reason": "The p-value (.48) is not consistent with the test statistic (t[119] = \u22120.71) and degrees of freedom (119). The p-value should be less than 0.05 for significance."
+    },
+    {
+     "kind": "test",
+     "stat": "t(35.0)",
+     "p": ".014",
+     "reason": "The p-value (.014) is consistent with the test statistic (t(35.0) = \u22122.60) and degrees of freedom (35.0). The p-value is less than 0.05 for significance."
+    },
+    {
+     "kind": "test",
+     "stat": "F[4,79]",
+     "p": ".017",
+     "reason": "The p-value (.017) is consistent with the test statistic (F[4,79] = 1.78) and degrees of freedom (4, 79). The p-value is less than 0.05 for significance."
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"test\", \"stat\": \"t[119]\", \"p\": \".48\", \"reason\": \"The p-value (.48) is not consistent with the test statistic (t[119] = \u22120.71) and degrees of freedom (119). The p-value should be less than 0.05 for significance.\"}, {\"kind\": \"test\", \"stat\": \"t(35.0)\", \"p\": \".014\", \"reason\": \"The p-value (.014) is consistent with the test statistic (t(35.0) = \u22122.60) and degrees of freedom (35.0). The p-value is less than 0.05 for significance.\"}, {\"kind\": \"test\", \"stat\": \"F[4,79]\", \"p\": \".017\", \"reason\": \"The p-value (.017) is consistent with the test statistic (F[4,79] = 1.78) and degrees of freedom (4, 79). The p-value is less than 0.05 for significance.\"}]}"
+  },
+  "k04": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "3.39",
+     "n": "30",
+     "reason": "The mean of 3.39 with a sample size of 30 is not consistent with the GRIM test. The maximum possible mean for a sample size of 30 is approximately 3.39 (when all ratings are 3.39), but the mean should be rounded to the nearest half or whole number."
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"mean\", \"mean\": \"3.39\", \"n\": \"30\", \"reason\": \"The mean of 3.39 with a sample size of 30 is not consistent with the GRIM test. The maximum possible mean for a sample size of 30 is approximately 3.39 (when all ratings are 3.39), but the mean should be rounded to the nearest half or whole number.\"}]}"
+  },
+  "k05": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "3.39",
+     "n": "30",
+     "reason": "The mean of 3.39 with a sample size of 30 is not consistent with the GRIM test. The maximum possible mean for a sample size of 30 with a standard deviation of 1.22 (from the Attention group) is approximately 3.57."
+    }
+   ],
+   "raw": "{\n  \"errors\": [\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"3.39\",\n      \"n\": \"30\",\n      \"reason\": \"The mean of 3.39 with a sample size of 30 is not consistent with the GRIM test. The maximum possible mean for a sample size of 30 with a standard deviation of 1.22 (from the Attention group) is approximately 3.57.\"\n    }\n  ]\n}"
+  },
+  "k06": {
+   "errors": [
+    {
+     "kind": "test",
+     "stat": "3.618",
+     "p": ".114",
+     "reason": "The p-value for t(40) = 3.618 is not consistent with the test statistic and degrees of freedom (two-tailed). The reported p-value is .114, but the degrees of freedom (40) and the two-tailed nature of the test suggest a p-value closer to .05 or higher."
+    },
+    {
+     "kind": "test",
+     "stat": "3.64",
+     "p": ".001",
+     "reason": "The p-value for t[119] = 3.64 is not consistent with the test statistic and degrees of freedom (two-tailed). The reported p-value is .001, but the degrees of freedom (119) and the two-tailed nature of the test suggest a p-value closer to .01 or lower."
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"test\", \"stat\": \"3.618\", \"p\": \".114\", \"reason\": \"The p-value for t(40) = 3.618 is not consistent with the test statistic and degrees of freedom (two-tailed). The reported p-value is .114, but the degrees of freedom (40) and the two-tailed nature of the test suggest a p-value closer to .05 or higher.\"}, {\"kind\": \"test\", \"stat\": \"3.64\", \"p\": \".001\", \"reason\": \"The p-value for t[119] = 3.64 is not consistent with the test statistic and degrees of freedom (two-tailed). The reported p-value is .001, but the degrees of freedom (119) and the two-tailed nature of the test suggest a p-value closer to .01 or lower.\"}]}"
+  },
+  "k07": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "3.96",
+     "n": "96",
+     "reason": "The mean of 3.96 with a sample size of 96 is not possible. The minimum possible mean for a sample of 96 is 0 and the maximum is 96."
+    },
+    {
+     "kind": "mean",
+     "mean": "2.94",
+     "n": "96",
+     "reason": "The mean of 2.94 with a sample size of 96 is not possible. The minimum possible mean for a sample of 96 is 0 and the maximum is 96."
+    },
+    {
+     "kind": "mean",
+     "mean": "4.40",
+     "n": "96",
+     "reason": "The mean of 4.40 with a sample size of 96 is not possible. The minimum possible mean for a sample of 96 is 0 and the maximum is 96."
+    }
+   ],
+   "raw": "{\n  \"errors\": [\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"3.96\",\n      \"n\": \"96\",\n      \"reason\": \"The mean of 3.96 with a sample size of 96 is not possible. The minimum possible mean for a sample of 96 is 0 and the maximum is 96.\"\n    },\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"2.94\",\n      \"n\": \"96\",\n      \"reason\": \"The mean of 2.94 with a sample size of 96 is not possible. The minimum possible mean for a sample of 96 is 0 and the maximum is 96.\"\n    },\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"4.40\",\n      \"n\": \"96\",\n      \"reason\": \"The mean of 4.40 with a sample size of 96 is not possible. The minimum possible mean for a sample of 96 is 0 and the maximum is 96.\"\n    }\n  ]\n}"
+  },
+  "k08": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "2.48",
+     "n": "84",
+     "reason": "The mean of 2.48 with a sample size of 84 is not possible. The minimum possible mean for a sample of 84 is 0, and the maximum is 84."
+    },
+    {
+     "kind": "mean",
+     "mean": "4.65",
+     "n": "84",
+     "reason": "The mean of 4.65 with a sample size of 84 is not possible. The minimum possible mean for a sample of 84 is 0, and the maximum is 84."
+    }
+   ],
+   "raw": "{\n  \"errors\": [\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"2.48\",\n      \"n\": \"84\",\n      \"reason\": \"The mean of 2.48 with a sample size of 84 is not possible. The minimum possible mean for a sample of 84 is 0, and the maximum is 84.\"\n    },\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"4.65\",\n      \"n\": \"84\",\n      \"reason\": \"The mean of 4.65 with a sample size of 84 is not possible. The minimum possible mean for a sample of 84 is 0, and the maximum is 84.\"\n    }\n  ]\n}"
+  }
+ }
+}
