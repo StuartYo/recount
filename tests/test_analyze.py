@@ -48,7 +48,8 @@ def test_mean_with_zero_n_is_unreadable_not_a_crash():
 import pytest
 
 
-@pytest.mark.parametrize("name", ["results", "results_posthoc_1_minus", "results_posthoc_2_minus_and_tables"])
+@pytest.mark.parametrize("name", ["results", "results_posthoc_1_minus", "results_posthoc_2_minus_and_tables",
+                                  "results_posthoc_3_rules_and_union"])
 def test_results_json_matches_results_md(name):
     """Every number shown in a results .md file must come from its .json file."""
     data = json.loads((ROOT / f"{name}.json").read_text(encoding="utf8"))
