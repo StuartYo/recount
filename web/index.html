@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recount: recompute the statistics in a report</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark" aria-hidden="true"></span>Recount</div>
+  <p class="what">Reads a report, recomputes every reported p-value and mean, and marks the ones that do not add up.</p>
+  <span class="tag" title="All bundled reports are invented for testing">Samples are synthetic</span>
+</header>
+
+<div class="layout">
+  <nav class="rail" aria-label="Documents">
+    <h2 class="rail-h">Sample reports <span class="muted">synthetic, with planted errors</span></h2>
+    <label class="mobile-pick">Sample report
+      <select id="pick"></select>
+    </label>
+    <ul id="samples" class="samples"></ul>
+
+    <h2 class="rail-h own-h">Check your own</h2>
+    <form id="own" class="own">
+      <span class="own-l">PDF with selectable text</span>
+      <div class="filebtn">
+        <input id="file" class="sr" type="file" accept="application/pdf">
+        <label for="file" class="pick">Choose PDF</label>
+        <span class="fname" id="fname">No file chosen</span>
+      </div>
+      <label for="text">or paste results</label>
+      <textarea id="text" rows="4" placeholder="e.g. The effect was significant, t(28) = 2.10, p = .02."></textarea>
+      <button type="submit" class="primary" id="go">Check my report</button>
+      <p id="ownnote" class="hint"></p>
+    </form>
+  </nav>
+
+  <main class="main" id="main" aria-live="polite">
+    <section class="dochead">
+      <div>
+        <p class="kicker" id="kicker">Loading sample…</p>
+        <h1 id="title">&nbsp;</h1>
+        <p class="reader" id="reader"></p>
+      </div>
+      <a id="pdflink" class="ghost" href="#" target="_blank" rel="noopener">Open PDF</a>
+    </section>
+
+    <section class="verdict" id="verdict"></section>
+
+    <div class="tabs" role="tablist">
+      <button role="tab" id="t-prob" aria-selected="true">Problems <span id="n-prob">0</span></button>
+      <button role="tab" id="t-all" aria-selected="false">All results <span id="n-all">0</span></button>
+    </div>
+
+    <div class="tablewrap">
+      <table class="results">
+        <thead><tr>
+          <th class="c-page">Page</th>
+          <th>Where it is</th>
+          <th class="num">Reported p</th>
+          <th class="num">Recomputed p</th>
+          <th class="c-v">Verdict</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p class="empty" id="empty" hidden></p>
+    </div>
+    <p class="foot">The language model only copies numbers out of the text. Every p-value here is recomputed by ordinary code (scipy), allowing for the rounding of the printed numbers.</p>
+  </main>
+
+  <aside class="side" id="side">
+    <h2 id="sidehead">Same model, asked to find the errors itself</h2>
+    <p class="muted" id="sidenote">We gave the whole report to the same model and asked it to list the wrong results. Each claim is checked against the sample's answer key.</p>
+    <ul id="claims" class="claims"></ul>
+    <p id="missed" class="missed"></p>
+    <div id="ownside" hidden></div>
+  </aside>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
