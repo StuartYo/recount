@@ -44,6 +44,7 @@ function testLabel(r) {
   const name = { t: "t", F: "F", chi2: "χ²", z: "z", r: "r" }[r.test] || r.test;
   if (r.test === "z") return `z = ${r.stat_text}`;
   if (r.test === "F") return `F(${r.df1}, ${r.df2}) = ${r.stat_text}`;
+  if (r.df1 == null) return `${name} = ${r.stat_text}`;
   return `${name}(${r.df1}) = ${r.stat_text}`;
 }
 
@@ -100,7 +101,7 @@ function render() {
     const flag = FLAGS.has(r.status);
     rows.push(`<tr class="row${flag ? " flag" : ""}" data-i="${idx}" tabindex="0" aria-expanded="${state.open.has(idx)}">
       <td class="c-page">${r.page ?? "?"}</td>
-      <td class="quote-td"><span class="quote">${highlight(r.quote, r)}</span><span class="readas">Read as ${esc(r.kind === "mean" ? `M = ${r.mean_text}, n = ${r.n}` : `${testLabel(r)}, p ${r.p_relation} ${r.p_text}`)}</span></td>
+      <td class="quote-td"><span class="quote">${highlight(r.quote, r)}</span>${(r.kind === "mean" ? r.mean_text : r.stat_text) == null ? "" : `<span class="readas">Read as ${esc(r.kind === "mean" ? `M = ${r.mean_text}, n = ${r.n}` : `${testLabel(r)}, p ${r.p_relation} ${r.p_text}`)}</span>`}</td>
       <td class="num" data-label="Reported">${rep}</td>
       <td class="num" data-label="Recomputed">${rec}</td>
       <td class="c-v"><span class="v ${cls}">${label}</span>${sub ? `<span class="vnote">${esc(sub)}</span>` : ""}${keyText(r)}</td></tr>`);

@@ -2,7 +2,7 @@
 
 Recount reads a report or paper, finds every reported test result and mean, and recomputes them. When the numbers an author wrote do not agree with each other, it marks the sentence or table row and says by how much.
 
-All documents in this repository are **synthetic**: short invented reports with errors planted on purpose, written for testing. None of them is a real study.
+Most documents in this repository are **synthetic**: short invented reports with errors planted on purpose, written for testing. The exception is `data/real/`: 8 real open-access papers released under CC BY, used to see how Recount does on real layouts (see "Real papers" below; DOIs and licences in `data/real/SOURCES.md`).
 
 ## The problem
 
@@ -34,7 +34,7 @@ Code then finds that t(38) = 2.58 gives p = .0139 (between .0137 and .0140 given
 
 ## Test results
 
-Two synthetic sets, each document with an answer key (`*.truth.json`):
+Three synthetic sets and one set of real papers. The synthetic sets have an answer key per document (`*.truth.json`):
 
 - **dev**: 10 reports, 80 results, 20 planted errors. Used while building.
 - **holdout**: 8 reports, 77 results, 14 planted errors. Different seed, new sentence shapes (two results in one sentence, a table with M, SD, n, t and p where df must come from the caption). The code was committed before this set was run, and it was run once. Its numbers below are from that run.
@@ -54,6 +54,60 @@ On the dev set Recount caught 20 of 20 with no false alarm; the same model on it
 
 Running the model over the 8 holdout reports took 58 seconds on a laptop GPU (RTX 4050, 6 GB), for both the extraction and the control.
 
+### Second holdout set (made later, by a different script)
+
+After the real-paper test I wrote a second synthetic set with a separate script (`eval/make_holdout2.py`, nothing shared with the first two generators): two-column pages, so text from the two columns interleaves the way it does in real PDFs, and wording copied from patterns seen in published papers (`t[40]`, Welch df `t(88.9)`, `p = 0.000`, `p < .01`, effect sizes after p, chi-square with N, regression lines with b and SE, results inside table cells, the Unicode minus sign). 8 reports, 64 results, 13 planted errors. The set and the generator were committed (`5efd1ef`) before the model ever saw it, and it was run once.
+
+| Second holdout set | Precision | Recall | Errors caught | False alarms | Errors that flip significance caught |
+|---|---|---|---|---|---|
+| Checker alone, answer key typed in | 1.00 | 0.77 | 10/13 | 0 | 4/7 |
+| **Recount: model copies, code recomputes** | **0.60** | **0.69** | **9/13** | **6** | **6/7** |
+| APA-only regex + same checker (statcheck-like) | 0.67 | 0.15 | 2/13 | 1 | 1/7 |
+| Same model asked to find the errors itself | 0.00 | 0.00 | 0/13 | 15 | 0/7 |
+
+This set is harder, and the numbers are much worse than on the first holdout set. What went wrong:
+
+- **Unicode minus sign.** 3 of the 4 missed errors were written with `−` (U+2212). Recount cannot turn `−0.62` into a number, so those results were never checked.
+- **Columns merged into one sentence.** pdfplumber reads two columns line by line, so one "sentence" can hold the start of one result and the end of another. The model then paired a statistic with the wrong p (z = 0.59 with p = .015; chi-square 11.89 with p = .160): 2 false alarms that "change the conclusion".
+- **Borrowed numbers.** The model took df from a neighbouring result (t[119] = 1.37 read as t(56)), read a t test as F(1, 158), and read two group means in a table as means with n = 40 (the df of the t test in the same row): 4 more false alarms.
+- The answer-key row also loses 15 of 64 results here: when a result is split across lines by the other column, its quote is no longer one piece of text, so the location check rejects it.
+
+### Real papers (8 open-access articles, CC BY)
+
+Six psychology articles from *Frontiers in Psychology* and two from *PLOS ONE* (one psychology, one medicine), all published under CC BY. Each licence was checked in the article itself (Europe PMC full-text XML and the publisher PDF). The PDFs are in `data/real/` with attribution in `data/real/SOURCES.md`.
+
+| | Paper | DOI | Licence |
+|---|---|---|---|
+| r01 | Howe et al. 2023, advice from ChatGPT vs. advice columnists | [10.3389/fpsyg.2023.1281255](https://doi.org/10.3389/fpsyg.2023.1281255) | CC BY |
+| r02 | Bartenschlager and Jansen 2023, subliminal mortality salience | [10.3389/fpsyg.2023.1321552](https://doi.org/10.3389/fpsyg.2023.1321552) | CC BY |
+| r03 | Estabrooks et al. 2023, cross-modal matching | [10.3389/fpsyg.2023.1253085](https://doi.org/10.3389/fpsyg.2023.1253085) | CC BY |
+| r04 | Ye et al. 2023, perspective taking with robots | [10.3389/fpsyg.2023.1190620](https://doi.org/10.3389/fpsyg.2023.1190620) | CC BY |
+| r05 | Saito, Sato and Yoshikawa 2023, autistic traits and faces | [10.3389/fpsyg.2023.1284739](https://doi.org/10.3389/fpsyg.2023.1284739) | CC BY |
+| r06 | Chen and Ibasco 2023, VR perspective-taking | [10.3389/fpsyg.2023.1265284](https://doi.org/10.3389/fpsyg.2023.1265284) | CC BY |
+| r07 | Teh and Yap 2023, social language in autism | [10.1371/journal.pone.0285972](https://doi.org/10.1371/journal.pone.0285972) | CC BY 4.0 |
+| r08 | Townsend et al. 2020, fatigue after SARS-CoV-2 | [10.1371/journal.pone.0240784](https://doi.org/10.1371/journal.pone.0240784) | CC BY 4.0 |
+
+**Answer key.** Before the model was run on these papers, every result printed with its statistic, degrees of freedom and p-value together was typed from the article text into `eval/real_key.py` (77 results; z tests need no df), with a short excerpt, and committed (`6a08402`). `eval/score_real.py` recomputes each one with scipy, using the exact (decimal) df and the rounding of both printed numbers. Results printed without df (regression tables, "t = 2.85, p = .006") are listed separately in `data/real/key.json` as not checkable as printed.
+
+**What the key found.** 76 of the 77 add up. One does not: in r07, F(1, 38) = 11.98 gives p = .0013, but the paper prints p < .001 (a small error; it does not change the conclusion). By hand, outside the key: r05 and r08 print p-values that match one-sided tests (for example t = 0.16, p = 0.44 with N = 128, where the two-sided p is .87) without saying the test was one-sided; those rows have no df, so no tool here checks them.
+
+**Run once, local Qwen2.5-3B, 154 seconds for all 8 papers:**
+
+| Real papers | Read and checked | Missed | Real error flagged | False alarms |
+|---|---|---|---|---|
+| **Recount: model copies, code recomputes** | **47/77** | **30** | **0/1** | **9** |
+| APA-only regex + same checker (statcheck-like) | 44/77 | 33 | 1/1 | 0 |
+| Same model asked to find the errors itself | n/a | n/a | 0/1 | 12 |
+
+On real papers Recount is not better than a plain regular expression yet. It read slightly more results, missed the one real error, and raised 9 false alarms where the regex raised none. Per paper (read / in key): r01 6/16, r02 7/9, r03 13/14, r04 9/14, r05 3/3, r06 8/9, r07 1/7, r08 0/5. Every flag and miss is listed by `python eval/score_real.py`. Why:
+
+- **Table rows built from separated lines are rejected.** In r01 (Table 2), r07 (Table 3) and r08 (Table 1) the splitter joined lines that are not next to each other in the PDF text, so the location check could not find the quote and dropped every result in it as "not trusted". That is where most of the 30 misses come from, including the real error in r07.
+- **PLOS PDFs come out without spaces** in pdfplumber (`Thisisanopenaccessarticle`), which breaks sentence splitting in r07 and r08.
+- **Regression tables (r02) and correlation tables (r06).** Rows like `SSE 46.96 15.49 3.03 0.003` (estimate, SE, t, p) were read as chi-square or t tests with df taken from the SE column, and table means were "checked" with n taken from the SD. The number check accepted these because `15` and `20` do appear inside `15.49` and `20.99`. These are all 9 false alarms (5 tests, 4 GRIM). None of these papers reports a mean of whole-number ratings, so every GRIM flag on them is a false alarm.
+- **Two-column interleaving** split some sentences in r02 and r04 so that the statistic and the p ended up in different snippets, and one r04 result (t[40] = −1.56) uses the Unicode minus sign.
+
+After this run one change was made to the code: a mean copied with n = 0 crashed the whole page (division by zero in r02). It is now read as "could not read the numbers" (test `test_mean_with_zero_n_is_unreadable_not_a_crash`). The synthetic results above are unchanged by it (checked by re-running `eval/run_eval.py`).
+
 ### Failure cases (holdout, first run)
 
 - **Wrong test type (false alarm).** In H04 the model copied `r(28) = .37, p = .044` as a t test. Recomputed as t(28) = 0.37, p is .71, so the row was flagged as changing the conclusion. The page shows "Read as t(28) = .37" under the quote so a reader can spot it.
@@ -66,7 +120,7 @@ Earlier, on the dev set, the snippet splitter treated a prose line with four num
 
 - Scanned PDFs are not supported (no OCR). The page says so when a PDF has no text.
 - Only t, F, χ², z and r with two-sided p-values. One-sided tests reported without saying so will be flagged.
-- All test documents are synthetic. Real papers have two-column layouts, footnotes and tables split across pages that this set does not cover.
+- Real papers (see above): the Unicode minus sign is not read; table rows built from non-adjacent lines are dropped; regression and correlation tables cause false alarms; decimal df (Welch) are cut to whole numbers; PLOS PDFs lose their spaces in text extraction.
 - It checks that numbers agree with each other. It cannot tell whether the study design or the choice of test is right.
 
 ## Run it
@@ -78,7 +132,7 @@ pip install -r requirements.txt
 python app.py               # http://127.0.0.1:8765
 ```
 
-The sample reports use the saved model output in `data/replay/`, so the demo needs no model and no key. Your own PDF or pasted text is read with the APA-only rules unless a model is connected:
+The sample reports and the 8 real papers use the saved model output in `data/replay/`, so the demo needs no model and no key. Your own PDF or pasted text is read with the APA-only rules unless a model is connected:
 
 ```
 llama-server -m qwen2.5-3b-instruct-q4_k_m.gguf --port 8091 -ngl 99
@@ -93,18 +147,19 @@ Any OpenAI-compatible endpoint works (`RECOUNT_LLM_URL`, optional `RECOUNT_LLM_K
 Reproduce the numbers:
 
 ```
-python -m pytest                    # 25 tests
-python eval/run_eval.py             # from the saved model output
-python eval/record.py holdout       # re-run the model (needs RECOUNT_LLM_URL)
+python -m pytest                    # 27 tests
+python eval/run_eval.py             # all four sets, from the saved model output
+python eval/score_real.py           # real papers: every flag and miss, row by row
+python eval/record.py holdout       # re-run the model (needs RECOUNT_LLM_URL); also dev, holdout2, real
 ```
 
 ## What was built during the event, and AI assistance
 
-Everything in this repository was written during the AI OpenBuild window (from November 2026). Existing components: scipy, pdfplumber, PyMuPDF (only to draw the synthetic PDFs), llama.cpp, the Qwen2.5-3B-Instruct weights, IBM Plex fonts (SIL Open Font License).
+Everything in this repository was written during the AI OpenBuild window (from November 2026). Existing components: scipy, pdfplumber, PyMuPDF (only to draw the synthetic PDFs), llama.cpp, the Qwen2.5-3B-Instruct weights, IBM Plex fonts and Noto Serif (embedded in the second holdout PDFs) (SIL Open Font License). The 8 real papers belong to their authors and are redistributed under CC BY (`data/real/SOURCES.md`).
 
 Licences of the parts that are not mine: Qwen2.5-3B-Instruct is released under the Qwen Research License (non-commercial, research and evaluation only; checked on its Hugging Face model card, 2026-11-24). The weights are not included in this repository; you download them yourself. "Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved." The demo video narration uses Kokoro-82M (Apache-2.0) through kokoro-onnx (MIT).
 
-AI assistance: Claude (Anthropic) was used as a coding assistant to draft code, tests and this README. I chose the problem, the design (model copies, code computes), the evaluation and the holdout rule, and checked the results. The language model inside the product is Qwen2.5-3B-Instruct, as described above.
+AI assistance: Claude (Anthropic) was used as a coding assistant to draft code, tests and this README, and to help type the real-paper answer key; each key entry carries its excerpt so it can be checked against the PDF. I chose the problem, the design (model copies, code computes), the evaluation and the holdout rule, and checked the results. The language model inside the product is Qwen2.5-3B-Instruct, as described above.
 
 ## Licence
 

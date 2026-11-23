@@ -105,17 +105,65 @@
  },
  {
   "i": 13,
-  "still": "10_own",
+  "still": "11_own_form",
   "start": 69.87,
-  "end": 73.78,
-  "sub": "You can also paste your own results or upload a PDF.",
-  "say": "You can also paste your own results, or upload a PDF."
+  "end": 76.17,
+  "sub": "To check your own report, upload a PDF or paste text. Here, a real open-access paper.",
+  "say": "To check your own report, upload a PDF or paste text. Here, a real open-access paper."
  },
  {
   "i": 14,
+  "still": "12_own_pdf",
+  "start": 76.17,
+  "end": 82.47,
+  "sub": "With the local model on, this paper took about 16 seconds. All 13 checked results add up.",
+  "say": "With the local model on, this paper took about sixteen seconds. All thirteen checked results add up."
+ },
+ {
+  "i": 15,
+  "still": "13_own_paste",
+  "start": 82.47,
+  "end": 87.41,
+  "sub": "Text you paste, in any wording, works too. Here the t test does not add up.",
+  "say": "Text you paste, in any wording, works too. Here, the t test does not add up."
+ },
+ {
+  "i": 16,
+  "still": "card_holdout2",
+  "start": 87.41,
+  "end": 94.88,
+  "sub": "A second held-out set, made by a different script, was harder: 9 of 13 errors caught, 6 false alarms.",
+  "say": "A second held-out set, made by a different script, was harder. Nine of thirteen errors caught, with six false alarms."
+ },
+ {
+  "i": 17,
+  "still": "card_real",
+  "start": 94.88,
+  "end": 102.81,
+  "sub": "On 8 real open-access papers, Recount read 47 of 77 results and missed the one real error.",
+  "say": "On eight real open-access papers, Recount read forty-seven of seventy-seven results, and missed the one real error."
+ },
+ {
+  "i": 18,
+  "still": "card_real",
+  "start": 102.81,
+  "end": 108.32,
+  "sub": "A plain regular expression caught it. Real papers are where Recount still needs work.",
+  "say": "A plain regular expression caught it. Real papers are where Recount still needs work."
+ },
+ {
+  "i": 19,
+  "still": "14_real_r02",
+  "start": 108.32,
+  "end": 113.87,
+  "sub": "Here the model read a regression table as chi-square tests. Those are false alarms.",
+  "say": "Here, the model read a regression table as chi-square tests. Those are false alarms."
+ },
+ {
+  "i": 20,
   "still": "card_end",
-  "start": 73.78,
-  "end": 77.48,
+  "start": 113.87,
+  "end": 117.57,
   "sub": "Recount is open source and runs on your own computer.",
   "say": "Recount is open source, and runs on your own computer."
  }

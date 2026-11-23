@@ -34,6 +34,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .rail-h { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: #C9C6BD; margin-bottom: 8px; }
 .rail-h .muted { display: block; text-transform: none; letter-spacing: 0; color: #9C998F; font-size: 13px; margin-top: 4px; }
 .own-h { margin-top: 32px; }
+.own-h.own-top { margin-top: 0; }
+#own { margin-bottom: 32px; }
 .samples { list-style: none; margin: 0; padding: 0; }
 .samples button { width: 100%; display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: baseline;
   text-align: left; background: none; border: 0; border-radius: 4px; padding: 6px 8px; font-size: 14px; line-height: 1.35; color: #E9E6DD; cursor: pointer; }
@@ -128,7 +130,14 @@ tr.detail code { font-family: var(--mono); font-size: 13px; background: var(--su
   .what { order: 3; flex-basis: 100%; font-size: 13px; }
   .layout { grid-template-columns: 1fr; }
   .rail { padding: 16px; }
-  .samples, .rail > .rail-h:first-child { display: none; }
+  .samples, .rail > .samples-h { display: none; }
+  .rail { display: flex; flex-direction: column; min-width: 0; }
+  .rail > *, .main, .side { min-width: 0; max-width: 100%; }
+  .mobile-pick select { width: 100%; min-width: 0; }
+  .kicker, h1 { overflow-wrap: anywhere; }
+  .own-top, #own { order: 2; }
+  #own { margin-bottom: 0; }
+  .own-h.own-top { margin-top: 20px; }
   .mobile-pick { display: grid; gap: 4px; font-size: 13px; color: #C9C6BD; }
   .mobile-pick select { padding: 10px; border-radius: 4px; border: 0; background: #F4F2EC; color: var(--ink); }
   .own-h { margin-top: 16px; }

@@ -16,13 +16,7 @@
 
 <div class="layout">
   <nav class="rail" aria-label="Documents">
-    <h2 class="rail-h">Sample reports <span class="muted">synthetic ones have planted errors</span></h2>
-    <label class="mobile-pick">Sample report
-      <select id="pick"></select>
-    </label>
-    <ul id="samples" class="samples"></ul>
-
-    <h2 class="rail-h own-h">Check your own</h2>
+    <h2 class="rail-h own-h own-top">Check your own</h2>
     <form id="own" class="own">
       <span class="own-l">PDF with selectable text</span>
       <div class="filebtn">
@@ -35,6 +29,13 @@
       <button type="submit" class="primary" id="go">Check my report</button>
       <p id="ownnote" class="hint"></p>
     </form>
+
+    <h2 class="rail-h samples-h">Sample reports <span class="muted">synthetic ones have planted errors</span></h2>
+    <label class="mobile-pick">Sample report
+      <select id="pick"></select>
+    </label>
+    <ul id="samples" class="samples"></ul>
+
   </nav>
 
   <main class="main" id="main" aria-live="polite">

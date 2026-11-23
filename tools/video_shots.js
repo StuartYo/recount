@@ -39,6 +39,35 @@ const RING = "outline: 4px solid #B3261E; outline-offset: 4px; border-radius: 6p
   await load("h08", "Break");
   await ring("#verdict");
   await shot("09_h08_clean");
+  // real open-access paper (saved run): false alarms on a regression table
+  await load("r02", "Subliminal");
+  await page.evaluate(() => { const r = [...document.querySelectorAll("#rows tr.row")].find((t) => t.textContent.includes("Condition*SSE")); r.id = "realfa"; r.scrollIntoView({ block: "center" }); });
+  await ring("#realfa");
+  await shot("14_real_r02");
+  // your own document, read live by the local model (app started with RECOUNT_LLM_URL)
+  await load("h07", "Seat");
+  await page.setInputFiles("#file", path.resolve(__dirname, "../data/real/r03.pdf"));
+  await ring("#own");
+  await shot("11_own_form");
+  const t0 = Date.now();
+  await page.click("#go");
+  await page.waitForFunction(() => document.querySelector("#title").textContent.includes("r03.pdf"), null, { timeout: 180000 });
+  console.log("live PDF read in", ((Date.now() - t0) / 1000).toFixed(1), "s");
+  await page.waitForTimeout(300);
+  await page.mouse.move(1500, 700);
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.waitForTimeout(150);
+  await ring(".dochead");
+  await shot("12_own_pdf");
+  await load("h07", "Seat");
+  await page.fill("#text", "The interaction was reliable (r = .36, df = 48, p = .010); a simple-effects test at the high level gave a t statistic of 2.58 on 38 degrees of freedom (p = .006).");
+  await page.click("#go");
+  await page.waitForFunction(() => document.querySelector("#title").textContent.includes("Pasted"), null, { timeout: 120000 });
+  await page.waitForTimeout(300);
+  await page.mouse.move(1500, 700);
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await ring(".tablewrap");
+  await shot("13_own_paste");
   await load("h07", "Seat");
   await page.fill("#text", "The effect was significant, t(28) = 2.10, p = .02. A second test gave F(2, 40) = 3.30, p = .047.");
   await page.click("#go");
@@ -49,7 +78,7 @@ const RING = "outline: 4px solid #B3261E; outline-offset: 4px; border-radius: 6p
   await page.waitForTimeout(150);
   await ring(".tablewrap");
   await shot("10_own");
-  for (const id of ["problem", "how", "results", "end"]) {
+  for (const id of ["problem", "how", "results", "holdout2", "real", "end"]) {
     await page.goto(cards + "?c=" + id + "#" + id);
     await page.waitForTimeout(300);
     await shot("card_" + id);
