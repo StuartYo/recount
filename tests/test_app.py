@@ -9,7 +9,9 @@ def test_featured_sample_matches_answer_key():
     r = app.check_sample("h07")
     assert r["synthetic"] is True
     flagged = [x for x in r["results"] if x["status"] in ("inconsistent", "decision_error", "grim_error")]
-    assert len(flagged) == 2
+    # The t test is flagged. The impossible mean sits in a table that does not say the scores are
+    # whole numbers, so GRIM is not run on it (since the post-hoc GRIM rule).
+    assert len(flagged) == 1 and flagged[0]["kind"] == "test"
     assert all(x["answer_key"] != "ok" for x in flagged)
 
 
@@ -43,7 +45,7 @@ def test_http_endpoints():
     try:
         base = f"http://127.0.0.1:{port}"
         s = json.load(urllib.request.urlopen(base + "/api/samples"))
-        assert len(s["samples"]) == 26
+        assert len(s["samples"]) == 32   # 10 dev, 8 holdout, 8 real, 6 real2
         req = urllib.request.Request(base + "/api/check", data=json.dumps({"pdf_base64": "aGVsbG8="}).encode(),
                                      headers={"Content-Type": "application/json"})
         try:

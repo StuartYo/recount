@@ -5,7 +5,8 @@ sys.path.insert(0, str(ROOT))
 from recount import analyze as an
 
 
-PAGES = ["Intro text.", "The effect was t(24) = 2.89, p = .030 in the main sample.\nM = 3.47 (n = 25)"]
+PAGES = ["Intro text.", "The effect was t(24) = 2.89, p = .030 in the main sample.\n"
+                       "The mean rating on the 5-point scale was M = 3.47 (n = 25)"]
 
 
 def raw(**kw):
@@ -28,7 +29,8 @@ def test_invented_quote_is_not_trusted():
 
 
 def test_grim_flag():
-    res = an.analyze([{"kind": "mean", "mean": "3.47", "n": "25", "quote": "M = 3.47 (n = 25)"}], PAGES)
+    q = "The mean rating on the 5-point scale was M = 3.47 (n = 25)"
+    res = an.analyze([{"kind": "mean", "mean": "3.47", "n": "25", "quote": q}], PAGES)
     assert res[0]["status"] == "grim_error"
 
 
@@ -141,3 +143,90 @@ def test_made_up_text_between_real_lines_is_not_trusted():
     quote = "Scores were compared across the two samples groups, t(48) = 2.05, p = .046"
     res = an.analyze([raw(stat="2.05", df1="48", p="= .046", quote=quote)], TABLE_PAGE)
     assert res[0]["status"] == "unverified_quote"
+
+
+# ---- false alarms on real papers (post-hoc, general rules) -----------------------------
+
+def test_df_must_be_a_whole_token_not_part_of_a_decimal():
+    """Real paper r02: a regression row (estimate, SE, t, p) was read with df 15 from SE 15.49."""
+    page = ["SSE 46.96 15.49 3.03 0.003"]
+    res = an.analyze([{"kind": "test", "test": "chi2", "stat": "46.96", "df1": "15", "df2": None,
+                       "p": "= 0.003", "quote": page[0]}], page)
+    assert res[0]["status"] == "unverified_quote"
+
+
+def test_welch_decimal_df_is_still_a_whole_token():
+    page = ["This difference was significant, t(88.9) = 9.12, p < 0.001."]
+    res = an.analyze([raw(stat="9.12", df1="88.9", p="< 0.001", quote=page[0])], page)
+    assert res[0]["status"] == "ok"
+
+
+def test_named_test_must_be_printed():
+    """Real paper r03: "b = -772.03, SE = 250.54, p = 0.003" has no t, so it is not a t test."""
+    page = ["Though predictors of performance (b = −772.03, SE = 250.54, p = 0.003)"]
+    res = an.analyze([raw(stat="-772.03", df1="250.54", p="= 0.003", quote=page[0])], page)
+    assert res[0]["status"] == "unverified_quote"
+
+
+COEF_PAGE = ["Table 1 Final linear mixed effect model for grip strength.\n"
+             "Predictor Estimate SE t p\n"
+             "SSE 46.96 15.49 3.03 0.003\n"
+             "Mindfulness 79.56 26.61 2.99 0.003"]
+
+
+def test_row_of_a_coefficient_table_is_not_tested():
+    res = an.analyze([{"kind": "test", "test": "t", "stat": "3.03", "df1": None, "df2": None,
+                       "p": "= 0.003", "quote": "SSE 46.96 15.49 3.03 0.003"}], COEF_PAGE)
+    assert res[0]["status"] == "unchecked"
+    assert an.summary(res)["flagged"] == 0
+
+
+def test_group_means_table_is_still_tested():
+    page = ["Table 2. Group comparisons (df = 2n - 2).\nItem M SD n t p\nFocus 3.12 0.80 25 2.05 .046"]
+    res = an.analyze([{"kind": "test", "test": "t", "stat": "2.05", "df1": None, "df2": None, "n": "25",
+                       "df_rule": "2n - 2", "p": "= .046", "quote": "Focus 3.12 0.80 25 2.05 .046"}], page)
+    assert res[0]["status"] == "ok"
+
+
+def test_grim_needs_whole_number_scores():
+    """GRIM is only meaningful for whole-number scores (ratings, counts). Real paper r06
+    printed a correlation table whose means of continuous scores were flagged."""
+    page = ["Reaction times were M = 3.47 (n = 25) in the first block."]
+    res = an.analyze([{"kind": "mean", "mean": "3.47", "n": "25", "quote": page[0]}], page)
+    assert res[0]["status"] == "unchecked"
+    page = ["Items were rated on a 1 to 7 Likert scale, M = 3.47 (n = 25)."]
+    res = an.analyze([{"kind": "mean", "mean": "3.47", "n": "25", "quote": page[0]}], page)
+    assert res[0]["status"] == "grim_error"
+
+
+# ---- union mode: rules first, the model fills the gaps ---------------------------------
+
+UNION_PAGES = ["Groups differed, t(38) = 2.58, p = .014, as expected. "
+               "A simple-effects test gave a t statistic of 2.58 on 38 degrees of freedom (p = .006). "
+               "Both groups were tested, t(40) = 2.10, p = .042, d = 0.6."]
+
+
+def test_union_sends_only_unread_snippets_to_the_model_and_rules_win_ties():
+    from recount import extract as ex
+    asked = []
+
+    def chat(messages):
+        asked.append(messages[-1]["content"])
+        return json.dumps({"items": [
+            {"kind": "test", "test": "t", "stat": "2.58", "df1": "38", "df2": None, "p": "= .006"},
+            {"kind": "test", "test": "t", "stat": "2.10", "df1": "40", "df2": None, "p": "= .042"}]})
+
+    items = ex.extract_union(UNION_PAGES, chat=chat)
+    assert len(asked) == 1 and "2.58 on 38" in asked[0]
+    src = sorted((i["source"], i["stat"], i["p"].replace(" ", "")) for i in items)
+    assert src == [("model", "2.58", "=.006"), ("rules", "2.10", "=.042"), ("rules", "2.58", "=.014")]
+    res = an.analyze(items, UNION_PAGES)
+    assert [r["status"] for r in res if r.get("stat") == 2.58 and r["p_reported"] == 0.006] == ["inconsistent"]
+
+
+def test_union_from_replay_equals_live_on_the_same_snippets():
+    from recount import extract as ex
+    replay = [{"kind": "test", "test": "t", "stat": "2.58", "df1": "38", "df2": None, "p": "= .006",
+               "quote": s["text"]} for s in ex.snippets(UNION_PAGES)]
+    items = ex.extract_union(UNION_PAGES, replay=replay)
+    assert sum(i["source"] == "model" for i in items) == 1

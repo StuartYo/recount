@@ -2,10 +2,11 @@
 
   python app.py            -> http://127.0.0.1:8765
 
+Reading is in union mode: the APA rules read first and the model reads only what they missed.
 Sample reports use the saved model output (data/replay), so the demo needs no key and no model.
 Your own PDF or text: if RECOUNT_LLM_URL points at an OpenAI-compatible endpoint (for example a
-local llama.cpp server) the model reads it; otherwise only APA-style results are read, and the
-page says so.
+local llama.cpp server) the model fills in after the rules; otherwise only APA-style results are
+read, and the page says so.
 """
 from __future__ import annotations
 import base64, json, os, pathlib, sys, tempfile
@@ -18,7 +19,9 @@ from recount.pdf import read_pages
 from eval import score_real
 
 WEB = ROOT / "web"
-SETS = {"dev": ROOT / "data" / "corpus", "holdout": ROOT / "data" / "holdout", "real": ROOT / "data" / "real"}
+SETS = {"dev": ROOT / "data" / "corpus", "holdout": ROOT / "data" / "holdout", "real": ROOT / "data" / "real",
+        "real2": ROOT / "data" / "real2"}
+REAL = ("real", "real2")
 REPLAY = ROOT / "data" / "replay"
 MAX_UPLOAD = 15 * 1024 * 1024
 TYPES = {".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript",
@@ -39,7 +42,7 @@ def samples():
         for m in json.loads((folder / "manifest.json").read_text(encoding="utf8")):
             out.append({"id": m["id"], "set": w, "title": m["title"], "results": m.get("results"),
                         **({"doi": m["doi"], "licence": m["licence"], "authors": m["authors"], "year": m["year"],
-                            "journal": m["journal"]} if w == "real" else {})})
+                            "journal": m["journal"]} if w in REAL else {})})
     return out
 
 
@@ -78,9 +81,9 @@ def check_sample(doc_id):
     folder = SETS[s["set"]]
     pages = read_pages(str(folder / f"{doc_id}.pdf"))
     rp = REPLAYS[s["set"]]
-    raw = rp["extract"]["docs"].get(doc_id, [])
+    raw = ex.extract_union(pages, replay=rp["extract"]["docs"].get(doc_id, []))
     res = an.analyze(raw, pages)
-    if s["set"] == "real":   # real open-access paper: hand-made key, labels recomputed with scipy
+    if s["set"] in REAL:   # real open-access paper: hand-made key, labels recomputed with scipy
         truth = []
         for k in json.loads((folder / "key.json").read_text(encoding="utf8"))["results"]:
             if k["doc"] == doc_id:
@@ -98,7 +101,7 @@ def check_sample(doc_id):
             else ("test", _num(r.get("stat")), _num(r.get("p_reported")))
         r["answer_key"] = labels.get(k, "not_in_key")
     cover = None
-    if s["set"] == "real":   # how many of the key's checkable results were read at all
+    if s["set"] in REAL:   # how many of the key's checkable results were read at all
         got = [("test", _num(r.get("stat")), _num(r.get("p_reported"))) for r in res
                if r.get("kind") == "test" and r["status"] not in ("unreadable", "unverified_quote")]
         left = list(got)
@@ -110,16 +113,17 @@ def check_sample(doc_id):
                 hit += 1
         cover = {"key": len(truth), "read": hit}
     return {"source": "sample", "doc": s, "pages": pages, "results": res, "summary": an.summary(res), "cover": cover,
-            "reader": f"Saved output of {rp['extract']['meta'].get('model', 'the model')} (replay)",
-            "pure": pure, "synthetic": s["set"] != "real", "real": s["set"] == "real",
+            "reader": f"APA rules first, then the saved output of {rp['extract']['meta'].get('model', 'the model')} "
+                      "(replay) for what they missed",
+            "pure": pure, "synthetic": s["set"] not in REAL, "real": s["set"] in REAL,
             "pdf": f"samples/{s['set']}/{doc_id}.pdf"}
 
 
 def check_own(pages, name):
     if os.environ.get("RECOUNT_LLM_URL"):
         try:
-            raw = ex.extract_llm(pages)
-            reader = "Language model at RECOUNT_LLM_URL"
+            raw = ex.extract_union(pages)
+            reader = "APA rules first, then the language model at RECOUNT_LLM_URL for what they missed"
         except Exception as e:  # model unreachable: fall back and say so
             raw = ex.extract_rules(pages)
             reader = f"Model unreachable ({type(e).__name__}); only APA-style results were read"

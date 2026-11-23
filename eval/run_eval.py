@@ -5,6 +5,7 @@ Systems (the first three share the same recomputation code):
   oracle   perfect extraction typed from the answer key: tests the checker alone
   recount  language-model extraction (saved replay) + checker      <- the product
   rules    regular expressions for one fixed APA style + checker  (statcheck-like baseline)
+  union    rules first, the model (same saved replay) reads only what the rules left; rules win ties
   pure     the same language model asked to find the errors by itself, no checker (control)
 
 A result counts as flagged when the system marks it inconsistent, decision error or GRIM error.
@@ -24,6 +25,7 @@ FLAG = an.FLAGS
 NAMES = {"oracle": "Checker alone, perfect extraction (upper bound)",
          "recount": "Recount: model copies numbers, code recomputes",
          "rules": "APA-only regex + same checker (statcheck-like)",
+         "union": "Union: regex first, model reads only what the regex missed",
          "pure": "Same model asked to find the errors itself"}
 
 
@@ -86,6 +88,8 @@ def flagged_keys(system, which, doc, pages, truth, replays):
         raw = oracle_raw(truth)
     elif system == "recount":
         raw = replays["extract"][doc]
+    elif system == "union":
+        raw = ex.extract_union(pages, replay=replays["extract"][doc])
     else:
         raw = ex.extract_rules(pages)
     res = an.analyze(raw, pages)
@@ -139,8 +143,8 @@ def run(which):
         rp[kind] = json.loads(f.read_text(encoding="utf8"))["docs"] if f.exists() else None
     meta = json.loads((REPLAY / f"extract_{which}.json").read_text(encoding="utf8"))["meta"] \
         if rp["extract"] else None
-    systems = [score(s, which, rp) for s in ("oracle", "recount", "rules", "pure")
-               if not (s in ("recount", "pure") and rp["extract" if s == "recount" else "pure"] is None)]
+    systems = [score(s, which, rp) for s in ("oracle", "recount", "rules", "pure", "union")
+               if not (s in ("recount", "union", "pure") and rp["pure" if s == "pure" else "extract"] is None)]
     m = json.loads((SETS[which] / "manifest.json").read_text())
     return {"documents": len(m), "results": sum(x["results"] for x in m),
             "injected_errors": sum(x["errors"] for x in m), "model": meta, "systems": systems}
@@ -193,7 +197,7 @@ def main(argv=None):
         lines.append("")
     if (ROOT / "data" / "replay" / "extract_real.json").exists():
         from eval import score_real
-        real = {s: score_real.run(s) for s in ("recount", "rules")}
+        real = {s: score_real.run(s) for s in ("recount", "rules", "union")}
         pure = real["recount"]["total"]
         out["real_papers"] = {
             "note": "8 real open-access papers (CC BY), hand-made answer key in data/real/key.json; run once.",
@@ -204,7 +208,7 @@ def main(argv=None):
         lines += ["### real papers: 8 open-access articles (CC BY), "
                   f"{t['recount']['key']} checkable results, {t['recount']['errors']} real inconsistency", "",
                   "| System | Read and checked | Missed | Real errors flagged | False alarms |", "|---|---|---|---|---|"]
-        for s, name in (("recount", NAMES["recount"]), ("rules", NAMES["rules"])):
+        for s, name in (("recount", NAMES["recount"]), ("rules", NAMES["rules"]), ("union", NAMES["union"])):
             lines.append(f"| {name} | {t[s].get('read', 0)}/{t[s]['key']} | {t[s].get('missed', 0)} | "
                          f"{t[s].get('caught', 0)}/{t[s]['errors']} | {t[s].get('false_alarm', 0)} |")
         lines.append(f"| {NAMES['pure']} | n/a | n/a | {pure.get('pure_right', 0)}/{t['recount']['errors']} | "

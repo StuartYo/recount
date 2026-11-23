@@ -105,20 +105,29 @@ def rkey(r):
     return (_num(r.get("stat")), _num(r.get("p_reported")))
 
 
-def run(system="recount"):
-    """system: recount (saved model output) or rules (APA-only regex, statcheck-like)."""
-    man = json.loads((REAL / "manifest.json").read_text(encoding="utf8"))
-    key = json.loads((REAL / "key.json").read_text(encoding="utf8"))
-    rp = json.loads((REPLAY / "extract_real.json").read_text(encoding="utf8"))
-    pure = json.loads((REPLAY / "pure_real.json").read_text(encoding="utf8"))
+def run(system="recount", which="real"):
+    """system: recount (saved model output), rules (APA-only regex, statcheck-like) or union
+    (rules first, the model's saved output only for what the rules left).
+    which: real (data/real, r01-r08) or real2 (data/real2, the second set, key frozen first)."""
+    folder = ROOT / "data" / which
+    man = json.loads((folder / "manifest.json").read_text(encoding="utf8"))
+    key = json.loads((folder / "key.json").read_text(encoding="utf8"))
+    rp = json.loads((REPLAY / f"extract_{which}.json").read_text(encoding="utf8"))
+    pf = REPLAY / f"pure_{which}.json"
+    pure = json.loads(pf.read_text(encoding="utf8")) if pf.exists() else {"docs": {}}
     rows, details, tot = [], [], Counter()
     for m in man:
         d = m["id"]
         ks = [k for k in key["results"] if k["doc"] == d]
         for k in ks:
             k["label"], k["p_computed"] = label(k)
-        pages = read_pages(str(REAL / f"{d}.pdf"))
-        raw = rp["docs"].get(d, []) if system == "recount" else ex.extract_rules(pages)
+        pages = read_pages(str(folder / f"{d}.pdf"))
+        if system == "recount":
+            raw = rp["docs"].get(d, [])
+        elif system == "union":
+            raw = ex.extract_union(pages, replay=rp["docs"].get(d, []))
+        else:
+            raw = ex.extract_rules(pages)
         res = an.analyze(raw, pages)
         checked = [r for r in res if r["status"] not in ("unreadable", "unverified_quote")]
         pool = Counter(rkey(r) for r in checked)
@@ -184,11 +193,60 @@ def table(out):
     return lines
 
 
+SYSTEMS = (("recount", "Recount: model copies numbers, code recomputes"),
+           ("rules", "APA-only regex + same checker (statcheck-like)"),
+           ("union", "Union: regex first, model reads only what the regex missed"))
+
+
+def report(which, out_name):
+    """Score the three systems on one set of real papers and write <out_name>.json / .md.
+    For real2 this is the one scored run: the file is written once and never overwritten."""
+    jf, mf = ROOT / f"{out_name}.json", ROOT / f"{out_name}.md"
+    if jf.exists() or mf.exists():
+        raise SystemExit(f"{jf.name} already exists: the scored run of {which} is not repeated.")
+    import subprocess
+    commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True,
+                            text=True).stdout.strip() or "unknown"
+    res = {s: run(s, which) for s, _ in SYSTEMS}
+    t = {s: v["total"] for s, v in res.items()}
+    pure = t["recount"]
+    data = {"set": which, "code_commit": commit, "model": res["recount"]["meta"],
+            "note": "One scored run. The answer key was committed (git tag real2-freeze) before any system "
+                    "was run on these papers; the code was committed before this run and not changed for it.",
+            "systems": {s: {"total": v["total"], "rows": v["rows"], "details": v["details"]} for s, v in res.items()},
+            "pure_model": {"claims": pure.get("pure_claims", 0), "real_errors_among_claims": pure.get("pure_right", 0)},
+            "key_labels": [{k: e[k] for k in ("doc", "test", "stat", "df1", "df2", "p_rel", "p", "label")}
+                           for e in res["recount"]["key"]]}
+    lines = [f"### {which}: {len(res['recount']['rows'])} open-access papers (CC BY), "
+             f"{t['recount']['key']} checkable results, {t['recount']['errors']} real inconsistencies", "",
+             f"> {data['note']} Code at commit `{commit}`.", "",
+             "| System | Read and checked | Missed | Real errors flagged | False alarms |", "|---|---|---|---|---|"]
+    for s, name in SYSTEMS:
+        lines.append(f"| {name} | {t[s].get('read', 0)}/{t[s]['key']} | {t[s].get('missed', 0)} | "
+                     f"{t[s].get('caught', 0)}/{t[s]['errors']} | {t[s].get('false_alarm', 0)} |")
+    lines.append(f"| Same model asked to find the errors itself | n/a | n/a | "
+                 f"{pure.get('pure_right', 0)}/{t['recount']['errors']} | "
+                 f"{pure.get('pure_claims', 0) - pure.get('pure_right', 0)} |")
+    for s, name in SYSTEMS:
+        lines += ["", f"Per paper ({name}):", ""] + table(res[s])
+    jf.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf8")
+    mf.write_text("\n".join(lines) + "\n", encoding="utf8")
+    print("\n".join(lines))
+
+
 if __name__ == "__main__":
-    for name in ("recount", "rules"):
-        out = run(name)
-        print(f"## {name}")
-        print("\n".join(table(out)))
-        print()
-        print("\n".join(out["details"]))
-        print(out["total"])
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--which", default="real")
+    ap.add_argument("--out", default="", help="write <out>.json/.md once (used for the real2 scored run)")
+    a = ap.parse_args()
+    if a.out:
+        report(a.which, a.out)
+    else:
+        for name, _ in SYSTEMS:
+            out = run(name, a.which)
+            print(f"## {name}")
+            print("\n".join(table(out)))
+            print()
+            print("\n".join(out["details"]))
+            print(out["total"])

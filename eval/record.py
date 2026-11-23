@@ -10,6 +10,7 @@ the model to reproduce the numbers. Needs RECOUNT_LLM_URL (see README).
   python eval/record.py holdout    -> data/replay/extract_holdout.json, pure_holdout.json
   python eval/record.py real       -> the 8 open-access papers (data/real)
   python eval/record.py holdout2   -> the second synthetic holdout set (data/holdout2)
+  python eval/record.py real2      -> the second set of real papers (data/real2, key frozen first)
 """
 import json, os, pathlib, sys, time, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -18,7 +19,7 @@ from recount import extract as ex
 from recount.pdf import read_pages
 
 SETS = {"dev": ROOT / "data" / "corpus", "holdout": ROOT / "data" / "holdout",
-        "real": ROOT / "data" / "real", "holdout2": ROOT / "data" / "holdout2"}
+        "real": ROOT / "data" / "real", "holdout2": ROOT / "data" / "holdout2", "real2": ROOT / "data" / "real2"}
 OUT = ROOT / "data" / "replay"
 
 PURE_PROMPT = """You are checking the statistics in a research report. For every reported test
@@ -50,8 +51,11 @@ def main(which):
         extract[d] = ex.extract_llm(pages)
         t_ext = time.time() - t
         t = time.time()
-        raw = ex._chat([{"role": "system", "content": PURE_PROMPT},
-                        {"role": "user", "content": "\n\n".join(pages)}])
+        try:
+            raw = ex._chat([{"role": "system", "content": PURE_PROMPT},
+                            {"role": "user", "content": "\n\n".join(pages)}])
+        except Exception as e:   # e.g. a long paper over the context window: record it, go on
+            raw = f"ERROR {type(e).__name__}: {e}"
         try:
             errs = json.loads(raw).get("errors", [])
         except (json.JSONDecodeError, AttributeError):

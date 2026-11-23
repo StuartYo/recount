@@ -4,6 +4,8 @@ Three interchangeable extractors return the same JSON shape:
   rules   plain regular expressions for the one fixed APA style (a statcheck-like baseline)
   replay  a saved model output (so the demo needs no key)
   live    any OpenAI-compatible chat endpoint (RECOUNT_LLM_URL / _KEY / _MODEL)
+  union   the rules read first; the model reads only the snippets the rules left unread,
+          and when both read the same result the rules' reading is kept
 The model only copies numbers as printed. It never computes anything.
 """
 from __future__ import annotations
@@ -75,6 +77,8 @@ def normalize(item: dict) -> dict | None:
         for k in ("df1", "df2"):
             v = _clean(item.get(k))
             out[k] = None if v in (None, "", "null") else int(float(v))
+            if out[k] is not None:
+                out[k + "_text"] = v   # as printed ("88.9" for a Welch df), for the number check
         rule = re.sub(r"\s+", "", str(item.get("df_rule") or "")).lower().replace("df=", "")
         if out["df1"] is None and rule in _DF_RULES and item.get("n") not in (None, ""):
             out["df1"] = _DF_RULES[rule](int(float(item["n"])))   # arithmetic done here, not by the model
@@ -203,15 +207,21 @@ def _prompt_for(sn: dict) -> str:
     return sn["text"]
 
 
-def extract_llm(pages: list[str], chat=None) -> list[dict]:
-    """Model extraction. Each item carries the snippet as its quote; the page and the
-    check that every copied number really is in the snippet are done by code."""
-    chat = chat or _chat
+def _shots():
     shots = []
     for q, a in FEW_SHOT:
         shots += [{"role": "user", "content": q}, {"role": "assistant", "content": json.dumps(a)}]
+    return shots
+
+
+def extract_llm(pages: list[str], chat=None, only=None) -> list[dict]:
+    """Model extraction. Each item carries the snippet as its quote; the page and the
+    check that every copied number really is in the snippet are done by code.
+    `only`: the snippets to read (default: every snippet of the pages)."""
+    chat = chat or _chat
+    shots = _shots()
     items = []
-    for sn in snippets(pages):
+    for sn in (snippets(pages) if only is None else only):
         txt = chat([{"role": "system", "content": SYSTEM_PROMPT}, *shots,
                     {"role": "user", "content": _prompt_for(sn)}])
         for it in parse_items(txt):
@@ -219,6 +229,67 @@ def extract_llm(pages: list[str], chat=None) -> list[dict]:
             it["page_hint"] = sn["page"]
             items.append(it)
     return items
+
+
+# ---- union: rules first, the model fills the gaps ----------------------------------------
+def _sq(s):
+    return re.sub(r"\s+", "", unify_minus(s or "")).lower()
+
+
+def _same_key(it):
+    """(|statistic|, p) as numbers, to tell when the rules and the model read the same result."""
+    try:
+        st = abs(float(unify_minus(str(it.get("stat"))).strip().lstrip("=").strip()))
+        p = float(re.sub(r"^[^0-9.]*", "", unify_minus(str(it.get("p")))).strip())
+        return (round(st, 6), round(p, 6))
+    except (TypeError, ValueError):
+        return None
+
+
+def union_plan(pages: list[str]) -> tuple[list[dict], list[dict]]:
+    """Return (the rules' items, the snippets left for the model).
+
+    A snippet goes to the model when it holds a mean, is a table row, or has more
+    p-values than results the rules read inside it."""
+    rules = extract_rules(pages)
+    for it in rules:
+        it["source"] = "rules"
+    rq = [_sq(it["quote"]) for it in rules]
+    todo = []
+    for sn in snippets(pages):
+        t = _sq(sn["text"])
+        hits = sum(1 for q in rq if q and q in t)
+        n_p = len(_P_RX.findall(sn["text"]))
+        is_row = bool(sn["caption"] or sn["header"]) or _is_row(sn["text"])
+        if _MEAN_RX.search(sn["text"]) or is_row or hits < max(1, n_p):
+            todo.append(sn)
+    return rules, todo
+
+
+def merge_union(rules: list[dict], model_items: list[dict]) -> list[dict]:
+    """Rules items first; a model item that repeats a result the rules read is dropped."""
+    seen = {_same_key(it) for it in rules}
+    out = list(rules)
+    for it in model_items:
+        it = dict(it, source="model")
+        k = _same_key(it) if it.get("kind") == "test" else None
+        if k is not None and k in seen:
+            continue
+        out.append(it)
+    return out
+
+
+def extract_union(pages: list[str], chat=None, replay: list[dict] | None = None) -> list[dict]:
+    """Union mode. With `replay` (a saved model output of every snippet, as written by
+    extract_llm) the model's reading of the left-over snippets is taken from it. Each snippet
+    is its own request (same prompt, temperature 0), so this is the request live mode sends."""
+    rules, todo = union_plan(pages)
+    if replay is not None:
+        keep = {sn["text"] for sn in todo}
+        model_items = [dict(it) for it in replay if it.get("quote") in keep]
+    else:
+        model_items = extract_llm(pages, chat=chat, only=todo)
+    return merge_union(rules, model_items)
 
 
 def extract_live(pages: list[str]) -> list[dict]:

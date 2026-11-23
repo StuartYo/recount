@@ -117,3 +117,16 @@ def test_df_rule_is_applied_by_code():
     out = ex.normalize({"kind": "test", "test": "t", "stat": "2.05", "df1": None, "p": "= .046",
                         "n": "25", "df_rule": "df = 2n - 2"})
     assert out["df1"] == 48 and out["df_from_rule"] == "2n-2"
+
+
+def test_key_label_reads_one_sided_both_ways_and_scientific_p():
+    """eval/score_real.py labels the hand-made keys. A one-sided p may be for either direction."""
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+    from eval.score_real import label
+    k = dict(test="t", stat="0.52", df1="295", df2=None, p_rel="=", p=".698", tail="one")
+    assert label(k)[0] == "ok"
+    assert label(dict(k, tail="two"))[0] == "inconsistent"
+    sci = dict(test="t", stat="5.94", df1="5201", df2=None, p_rel="=", p="3.04e-9", tail="two")
+    assert label(sci)[0] == "ok"
+    assert label(dict(sci, p="2.87e-9"))[0] == "inconsistent"
+    assert label(dict(test="r", stat=".36", df1="28", df2=None, p_rel="=", p=".051"))[0] == "ok"

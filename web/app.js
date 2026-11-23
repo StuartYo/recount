@@ -204,9 +204,11 @@ function selectSample(id) {
 async function init() {
   const r = await fetch(STATIC ? "api/samples.json" : "api/samples");
   const { samples } = await r.json();
-  const groups = { holdout: "Held-out set (run once)", real: "Real papers (open access, CC BY, run once)", dev: "Development set" };
+  const groups = { holdout: "Held-out set (run once)", real2: "Real papers, second set (key frozen first, run once)",
+    real: "Real papers, first set (open access, CC BY)", dev: "Development set" };
   let html = "", opts = "";
-  for (const g of ["holdout", "real", "dev"]) {
+  for (const g of ["holdout", "real2", "real", "dev"]) {
+    if (!samples.some((x) => x.set === g)) continue;
     html += `<li class="grp">${groups[g]}</li>`;
     for (const s of samples.filter((x) => x.set === g)) {
       html += `<li><button data-id="${s.id}"><span>${esc(s.title)}</span><span class="sid">${s.id.toUpperCase()}</span></button></li>`;
