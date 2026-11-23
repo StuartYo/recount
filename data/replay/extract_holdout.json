@@ -1,0 +1,741 @@
+{
+ "meta": {
+  "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "endpoint": "llama.cpp llama-server (local)",
+  "temperature": 0,
+  "seed": 7,
+  "recorded": "2026-11-24 03:07",
+  "seconds": 57.5
+ },
+ "docs": {
+  "h01": [
+   {
+    "kind": "mean",
+    "mean": "4.35",
+    "n": "20",
+    "quote": "Recall 4.35 1.24 20 2.37 .023",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.37",
+    "df1": null,
+    "df2": null,
+    "p": "= .023",
+    "n": "20",
+    "df_rule": "2n - 2",
+    "quote": "Recall 4.35 1.24 20 2.37 .023",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.15",
+    "n": "20",
+    "quote": "Speed 3.15 0.70 20 1.61 .046",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.61",
+    "df1": null,
+    "df2": null,
+    "p": "= .046",
+    "n": "20",
+    "df_rule": "2n - 2",
+    "quote": "Speed 3.15 0.70 20 1.61 .046",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "2.50",
+    "n": "30",
+    "quote": "Accuracy 2.50 0.62 30 1.71 .093",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.71",
+    "df1": null,
+    "df2": null,
+    "p": "= .093",
+    "n": "30",
+    "df_rule": "2n - 2",
+    "quote": "Accuracy 2.50 0.62 30 1.71 .093",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.13",
+    "df1": "78",
+    "df2": null,
+    "p": "= .002",
+    "quote": "The interaction was reliable (t = 3.13, df = 78, p = .002); a simple-effects test at the high level gave F(1, 116) = 6.00, p = .059",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "6.00",
+    "df1": "1",
+    "df2": "116",
+    "p": "= .059",
+    "quote": "The interaction was reliable (t = 3.13, df = 78, p = .002); a simple-effects test at the high level gave F(1, 116) = 6.00, p = .059",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "8.52",
+    "df1": "3",
+    "df2": null,
+    "p": "= .036",
+    "quote": "As a robustness check we report a chi-square of 8.52 with 3 df (p = .036), which matches the main analysis",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "1.54",
+    "df1": null,
+    "df2": null,
+    "p": "= .124",
+    "quote": "As a robustness check we report Z = 1.54, p = .124, which matches the main analysis",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "2.88",
+    "n": "25",
+    "quote": "The mean rating on the 5-point scale was M = 2.88 (n = 25).",
+    "page_hint": 1
+   }
+  ],
+  "h02": [
+   {
+    "kind": "mean",
+    "mean": "3.38",
+    "n": "25",
+    "quote": "Recall 3.38 1.08 25 2.36 .022",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.36",
+    "df1": null,
+    "df2": null,
+    "p": "= .022",
+    "n": "25",
+    "df_rule": "2n - 2",
+    "quote": "Recall 3.38 1.08 25 2.36 .022",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.37",
+    "n": "30",
+    "quote": "Speed 3.37 0.96 30 2.13 .037",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.13",
+    "df1": null,
+    "df2": null,
+    "p": "= .037",
+    "n": "30",
+    "df_rule": "2n - 2",
+    "quote": "Speed 3.37 0.96 30 2.13 .037",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "4.44",
+    "n": "25",
+    "quote": "Accuracy 4.44 1.29 25 2.07 .044",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.07",
+    "df1": null,
+    "df2": null,
+    "p": "= .044",
+    "n": "25",
+    "df_rule": "2n - 2",
+    "quote": "Accuracy 4.44 1.29 25 2.07 .044",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "5.23",
+    "df1": "3",
+    "df2": "57",
+    "p": "= .003",
+    "quote": "In the first, F(3,57) = 5.23 (p = .003)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.38",
+    "df1": "18",
+    "df2": null,
+    "p": "= .049",
+    "quote": "In the second, which added age as a covariate, t(18) = 2.38, p = .049",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": ".36",
+    "df1": "48",
+    "df2": null,
+    "p": "= .010",
+    "quote": "As a robustness check we report a correlation of r = .36 (df = 48, p = .010), which matches the main analysis.",
+    "page_hint": 1
+   }
+  ],
+  "h03": [
+   {
+    "kind": "mean",
+    "mean": "4.32",
+    "n": "25",
+    "quote": "Recall 4.32 1.14 25 3.03 .004",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.03",
+    "df1": null,
+    "df2": null,
+    "p": "= .004",
+    "n": "25",
+    "df_rule": "2n - 2",
+    "quote": "Recall 4.32 1.14 25 3.03 .004",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "4.43",
+    "n": "30",
+    "quote": "Speed 4.43 1.17 30 3.17 .002",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.17",
+    "df1": null,
+    "df2": null,
+    "p": "= .002",
+    "n": "30",
+    "df_rule": "2n - 2",
+    "quote": "Speed 4.43 1.17 30 3.17 .002",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.54",
+    "df1": "58",
+    "df2": null,
+    "p": "= .014",
+    "quote": "Compared with the control group, the treatment group scored higher, t(58) = 2.54 (p = 0.014), and the effect held after removing outliers, t = 2.62, df = 38, p = .013",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.62",
+    "df1": null,
+    "df2": "38",
+    "p": "= .013",
+    "quote": "Compared with the control group, the treatment group scored higher, t(58) = 2.54 (p = 0.014), and the effect held after removing outliers, t = 2.62, df = 38, p = .013",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "8.11",
+    "df1": "4",
+    "df2": null,
+    "p": "= .027",
+    "quote": "As a robustness check we report chi-square = 8.11, df = 4, p = .027, which matches the main analysis",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "3.35",
+    "df1": "1",
+    "df2": "27",
+    "p": "= .078",
+    "quote": "As a robustness check we report an F ratio of 3.35 (1, 27 df; p = .078), which matches the main analysis",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.06",
+    "n": "25",
+    "quote": "The mean rating on the 5-point scale was M = 3.06 (n = 25).",
+    "page_hint": 1
+   }
+  ],
+  "h04": [
+   {
+    "kind": "mean",
+    "mean": "4.32",
+    "n": "25",
+    "quote": "Recall 4.32 0.97 25 3.50 .016",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.50",
+    "df1": null,
+    "df2": null,
+    "p": "= .016",
+    "n": "25",
+    "df_rule": "2n - 2",
+    "quote": "Recall 4.32 0.97 25 3.50 .016",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.42",
+    "df1": null,
+    "df2": null,
+    "p": "= .020",
+    "n": "20",
+    "df_rule": "2n - 2",
+    "quote": "Speed 3.05 1.06 20 2.42 .020",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.43",
+    "df1": null,
+    "df2": null,
+    "p": "= .020",
+    "n": "20",
+    "df_rule": "2n - 2",
+    "quote": "Accuracy 4.14 1.12 20 2.43 .020",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "1.98",
+    "df1": null,
+    "df2": null,
+    "p": "= .026",
+    "quote": "The interaction was reliable (z = 1.98 (p = .026)); a simple-effects test at the high level gave r(28) = .37, p = .044",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": ".37",
+    "df1": "28",
+    "df2": null,
+    "p": "= .044",
+    "quote": "The interaction was reliable (z = 1.98 (p = .026)); a simple-effects test at the high level gave r(28) = .37, p = .044",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.44",
+    "df1": "24",
+    "df2": null,
+    "p": "= .163",
+    "quote": "As a robustness check we report a t statistic of 1.44 on 24 degrees of freedom (p = .163), which matches the main analysis",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.30",
+    "n": "20",
+    "quote": "The mean rating on the 5-point scale was M = 3.30 (n = 20).",
+    "page_hint": 1
+   }
+  ],
+  "h05": [
+   {
+    "kind": "mean",
+    "mean": "2.77",
+    "n": "30",
+    "quote": "Recall 2.77 0.94 30 2.79 .007",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.79",
+    "df1": null,
+    "df2": null,
+    "p": "= .007",
+    "n": "30",
+    "df_rule": "2n - 2",
+    "quote": "Recall 2.77 0.94 30 2.79 .007",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "2.75",
+    "n": "20",
+    "quote": "Speed 2.75 0.89 20 3.17 .003",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.17",
+    "df1": null,
+    "df2": null,
+    "p": "= .003",
+    "n": "20",
+    "df_rule": "2n - 2",
+    "quote": "Speed 2.75 0.89 20 3.17 .003",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "2.25",
+    "n": "20",
+    "quote": "Accuracy 2.25 0.74 20 1.89 .066",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.89",
+    "df1": null,
+    "df2": null,
+    "p": "= .066",
+    "n": "20",
+    "df_rule": "2n - 2",
+    "quote": "Accuracy 2.25 0.74 20 1.89 .066",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "2.13",
+    "df1": "1",
+    "df2": "27",
+    "p": "= .156",
+    "quote": "In the first, F = 2.13 with 1 and 27 degrees of freedom, p = .156",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "4.71",
+    "df1": "2",
+    "df2": "57",
+    "p": "= .013",
+    "quote": "In the second, which added age as a covariate, F(2, 57) = 4.71, p = .013",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.51",
+    "df1": "18",
+    "df2": null,
+    "p": "= .003",
+    "quote": "As a robustness check we report t(18) = 3.51, p = .003, which matches the main analysis",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": ".43",
+    "df1": "28",
+    "df2": null,
+    "p": "= .018",
+    "quote": "As a robustness check we report r(28) = .43 (p = .018), which matches the main analysis",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.40",
+    "n": "25",
+    "quote": "The mean rating on the 5-point scale was M = 3.40 (n = 25).",
+    "page_hint": 1
+   }
+  ],
+  "h06": [
+   {
+    "kind": "mean",
+    "mean": "2.45",
+    "n": "20",
+    "quote": "Recall 2.45 0.77 20 2.26 .030",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.26",
+    "df1": null,
+    "df2": null,
+    "p": "= .030",
+    "n": "20",
+    "df_rule": "2n - 2",
+    "quote": "Recall 2.45 0.77 20 2.26 .030",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.32",
+    "n": "25",
+    "quote": "Speed 3.32 0.62 25 1.57 .295",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.57",
+    "df1": null,
+    "df2": null,
+    "p": "= .295",
+    "quote": "Speed 3.32 0.62 25 1.57 .295",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.07",
+    "df1": "58",
+    "df2": null,
+    "p": "= .099",
+    "quote": "Compared with the control group, the treatment group scored higher, t(58) = 2.07, p = .099, and the effect held after removing outliers, X\u00b2(4) = 8.42, p = .077",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "8.42",
+    "df1": "4",
+    "df2": null,
+    "p": "= .077",
+    "quote": "Compared with the control group, the treatment group scored higher, t(58) = 2.07, p = .099, and the effect held after removing outliers, X\u00b2(4) = 8.42, p = .077",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "3.16",
+    "df1": null,
+    "df2": null,
+    "p": "= .002",
+    "quote": "As a robustness check we report a z score of 3.16 (p = .002), which matches the main analysis",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.92",
+    "n": "20",
+    "quote": "The mean rating on the 5-point scale was M = 3.92 (n = 20).",
+    "page_hint": 1
+   }
+  ],
+  "h07": [
+   {
+    "kind": "mean",
+    "mean": "3.74",
+    "n": "20",
+    "quote": "Recall 3.74 1.23 20 1.57 .125",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.57",
+    "df1": null,
+    "df2": null,
+    "p": "= .125",
+    "n": "20",
+    "df_rule": "2n - 2",
+    "quote": "Recall 3.74 1.23 20 1.57 .125",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.00",
+    "n": "25",
+    "quote": "Speed 3.00 0.75 25 1.50 .140",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.50",
+    "df1": null,
+    "df2": null,
+    "p": "= .140",
+    "n": "25",
+    "df_rule": "2n - 2",
+    "quote": "Speed 3.00 0.75 25 1.50 .140",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": ".36",
+    "df1": "48",
+    "df2": null,
+    "p": "= .010",
+    "quote": "The interaction was reliable (r = .36, df = 48, p = .010); a simple-effects test at the high level gave a t statistic of 2.58 on 38 degrees of freedom (p = .006)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.58",
+    "df1": "38",
+    "df2": null,
+    "p": "= .006",
+    "quote": "The interaction was reliable (r = .36, df = 48, p = .010); a simple-effects test at the high level gave a t statistic of 2.58 on 38 degrees of freedom (p = .006)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "3.64",
+    "df1": "1",
+    "df2": "57",
+    "p": "= .061",
+    "quote": "As a robustness check we report F(1,57) = 3.64 (p = .061), which matches the main analysis",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "4.12",
+    "n": "25",
+    "quote": "The mean rating on the 5-point scale was M = 4.12 (n = 25).",
+    "page_hint": 1
+   }
+  ],
+  "h08": [
+   {
+    "kind": "mean",
+    "mean": "3.40",
+    "n": "30",
+    "quote": "Recall 3.40 0.66 30 3.17 .002",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.17",
+    "df1": null,
+    "df2": null,
+    "p": "= .002",
+    "n": "30",
+    "df_rule": "2n - 2",
+    "quote": "Recall 3.40 0.66 30 3.17 .002",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "2.97",
+    "n": "30",
+    "quote": "Speed 2.97 1.03 30 1.60 .115",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.60",
+    "df1": null,
+    "df2": null,
+    "p": "= .115",
+    "n": "30",
+    "df_rule": "2n - 2",
+    "quote": "Speed 2.97 1.03 30 1.60 .115",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "3.50",
+    "n": "30",
+    "quote": "Accuracy 3.50 0.73 30 3.47 .001",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.47",
+    "df1": null,
+    "df2": null,
+    "p": "= .001",
+    "n": "30",
+    "df_rule": "2n - 2",
+    "quote": "Accuracy 3.50 0.73 30 3.47 .001",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.95",
+    "df1": "58",
+    "df2": null,
+    "p": "= .056",
+    "quote": "In the first, t = 1.95, df = 58, p = .056",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "3.40",
+    "df1": null,
+    "df2": null,
+    "p": "= .001",
+    "quote": "In the second, which added age as a covariate, z = 3.40, p = .001",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "6.70",
+    "df1": "2",
+    "df2": null,
+    "p": "= .035",
+    "N": "120",
+    "quote": "As a robustness check we report X\u00b2(2, N = 120) = 6.70, p = .035, which matches the main analysis",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "4.31",
+    "df1": "3",
+    "df2": "116",
+    "p": "= .006",
+    "quote": "As a robustness check we report F = 4.31 with 3 and 116 degrees of freedom, p = .006, which matches the main analysis",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "2.71",
+    "n": "24",
+    "quote": "The mean rating on the 5-point scale was M = 2.71 (n = 24).",
+    "page_hint": 1
+   }
+  ]
+ }
+}

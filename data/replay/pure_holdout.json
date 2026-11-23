@@ -1,0 +1,118 @@
+{
+ "meta": {
+  "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "endpoint": "llama.cpp llama-server (local)",
+  "temperature": 0,
+  "seed": 7,
+  "recorded": "2026-11-24 03:07",
+  "seconds": 57.5
+ },
+ "docs": {
+  "h01": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "2.88",
+     "n": "25",
+     "reason": "The mean rating of 2.88 with a sample size of 25 is not possible. The GRIM test fails because the maximum possible mean with 25 ratings is 5.00."
+    },
+    {
+     "kind": "test",
+     "stat": "1.61",
+     "p": ".046",
+     "reason": "The p-value of .046 is not consistent with the test statistic of 1.61 and degrees of freedom (df = 2n - 2 = 2*20 - 2 = 38). The p-value should be less than or equal to the critical value for a two-tailed test with df = 38."
+    }
+   ],
+   "raw": "{\n  \"errors\": [\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"2.88\",\n      \"n\": \"25\",\n      \"reason\": \"The mean rating of 2.88 with a sample size of 25 is not possible. The GRIM test fails because the maximum possible mean with 25 ratings is 5.00.\"\n    },\n    {\n      \"kind\": \"test\",\n      \"stat\": \"1.61\",\n      \"p\": \".046\",\n      \"reason\": \"The p-value of .046 is not consistent with the test statistic of 1.61 and degrees of freedom (df = 2n - 2 = 2*20 - 2 = 38). The p-value should be less than or equal to the critical value for a two-tailed test with df = 38.\"\n    }\n  ]\n}"
+  },
+  "h02": {
+   "errors": [
+    {
+     "kind": "test",
+     "stat": "2.13",
+     "p": ".037",
+     "reason": "t(18) = 2.13, p = .049 does not match t(18) = 2.13, p = .037"
+    },
+    {
+     "kind": "mean",
+     "mean": "3.38",
+     "n": "25",
+     "reason": "Recall M = 3.38, n = 25 does not match the GRIM test"
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"test\", \"stat\": \"2.13\", \"p\": \".037\", \"reason\": \"t(18) = 2.13, p = .049 does not match t(18) = 2.13, p = .037\"}, {\"kind\": \"mean\", \"mean\": \"3.38\", \"n\": \"25\", \"reason\": \"Recall M = 3.38, n = 25 does not match the GRIM test\"}]}"
+  },
+  "h03": {
+   "errors": [
+    {
+     "kind": "test",
+     "stat": "3.17",
+     "p": ".002",
+     "reason": "The p-value (0.002) is not consistent with the test statistic (t = 3.17, df = 30) for a two-tailed test. The p-value should be less than 0.005 for a t-statistic of 3.17 with 30 degrees of freedom."
+    },
+    {
+     "kind": "mean",
+     "mean": "3.06",
+     "n": "25",
+     "reason": "The mean rating (M = 3.06) is not possible given the sample size (n = 25). The GRIM test fails because the mean is greater than the maximum possible mean (4.5) for a 5-point scale with 25 ratings."
+    }
+   ],
+   "raw": "{\n  \"errors\": [\n    {\n      \"kind\": \"test\",\n      \"stat\": \"3.17\",\n      \"p\": \".002\",\n      \"reason\": \"The p-value (0.002) is not consistent with the test statistic (t = 3.17, df = 30) for a two-tailed test. The p-value should be less than 0.005 for a t-statistic of 3.17 with 30 degrees of freedom.\"\n    },\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"3.06\",\n      \"n\": \"25\",\n      \"reason\": \"The mean rating (M = 3.06) is not possible given the sample size (n = 25). The GRIM test fails because the mean is greater than the maximum possible mean (4.5) for a 5-point scale with 25 ratings.\"\n    }\n  ]\n}"
+  },
+  "h04": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "3.30",
+     "n": "20",
+     "reason": "The mean rating of 3.30 is not consistent with the GRIM test. The maximum possible mean with 20 ratings on a 5-point scale is 4.99."
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"mean\", \"mean\": \"3.30\", \"n\": \"20\", \"reason\": \"The mean rating of 3.30 is not consistent with the GRIM test. The maximum possible mean with 20 ratings on a 5-point scale is 4.99.\"}]}"
+  },
+  "h05": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "3.40",
+     "n": "25",
+     "reason": "The GRIM test fails for mean 3.40 with sample size 25. The maximum possible mean under the GRIM test is 3.39."
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"mean\", \"mean\": \"3.40\", \"n\": \"25\", \"reason\": \"The GRIM test fails for mean 3.40 with sample size 25. The maximum possible mean under the GRIM test is 3.39.\"}]}"
+  },
+  "h06": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "3.92",
+     "n": "20",
+     "reason": "GRIM test fails: mean is not possible given the sample size and scale of the rating system"
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"mean\", \"mean\": \"3.92\", \"n\": \"20\", \"reason\": \"GRIM test fails: mean is not possible given the sample size and scale of the rating system\"}]}"
+  },
+  "h07": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "4.12",
+     "n": "25",
+     "reason": "The mean rating of 4.12 with a sample size of 25 is not possible according to the GRIM test. The maximum possible mean with 25 ratings is 4.99."
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"mean\", \"mean\": \"4.12\", \"n\": \"25\", \"reason\": \"The mean rating of 4.12 with a sample size of 25 is not possible according to the GRIM test. The maximum possible mean with 25 ratings is 4.99.\"}]}"
+  },
+  "h08": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "2.71",
+     "n": "24",
+     "reason": "The mean rating of 2.71 is not consistent with the GRIM test for a sample size of 24. The maximum possible mean for a 5-point scale with 24 ratings is 2.5."
+    }
+   ],
+   "raw": "{\"errors\": [{\"kind\": \"mean\", \"mean\": \"2.71\", \"n\": \"24\", \"reason\": \"The mean rating of 2.71 is not consistent with the GRIM test for a sample size of 24. The maximum possible mean for a 5-point scale with 24 ratings is 2.5.\"}]}"
+  }
+ }
+}

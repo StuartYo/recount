@@ -50,6 +50,11 @@ def oracle_raw(truth):
             raw.append({"kind": "mean", "mean": f"{t['mean']:.2f}", "n": str(t["n"]), "quote": t["quote"]})
             continue
         stat = f"{t['stat']:.2f}".lstrip("0") if t["test"] == "r" else f"{t['stat']:.2f}"
+        if t.get("style") == "table_mt":   # df is not printed in the row; the caption gives df = 2n - 2
+            raw.append({"kind": "test", "test": "t", "stat": stat, "df1": None, "df2": None,
+                        "n": str((t["df1"] + 2) // 2), "df_rule": "2n - 2",
+                        "p": f"= {t['p_reported']:.3f}".replace(" 0.", " ."), "quote": t["quote"]})
+            continue
         raw.append({"kind": "test", "test": t["test"], "stat": stat,
                     "df1": None if t["df1"] is None else str(t["df1"]),
                     "df2": None if t["df2"] is None else str(t["df2"]),
