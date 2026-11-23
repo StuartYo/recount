@@ -1,0 +1,5377 @@
+{
+ "meta": {
+  "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "endpoint": "llama.cpp llama-server (local)",
+  "temperature": 0,
+  "seed": 7,
+  "recorded": "2026-11-24 05:45",
+  "seconds": 518.8
+ },
+ "docs": {
+  "s01": [
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.89",
+    "df1": "3",
+    "df2": "116",
+    "p": "= 0.14",
+    "quote": "The results showed that there were no questionsonhowpeopleperceivethecigarettewarningandthus significant differences in mean age [F (3,116) = 1.89, p = 0.14], mayimpactthefree-viewingtask. the number of cigarettes per day [F (3,116) = 1.03, p = 0.38], Theexperimenttookapproximately40min.Participantswere and the age of first smoking [F (3,116) = 0.99, p = 0.40]",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.03",
+    "df1": "3",
+    "df2": "116",
+    "p": "= 0.38",
+    "quote": "The results showed that there were no questionsonhowpeopleperceivethecigarettewarningandthus significant differences in mean age [F (3,116) = 1.89, p = 0.14], mayimpactthefree-viewingtask. the number of cigarettes per day [F (3,116) = 1.03, p = 0.38], Theexperimenttookapproximately40min.Participantswere and the age of first smoking [F (3,116) = 0.99, p = 0.40]",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "0.99",
+    "df1": "3",
+    "df2": "116",
+    "p": "= 0.40",
+    "quote": "The results showed that there were no questionsonhowpeopleperceivethecigarettewarningandthus significant differences in mean age [F (3,116) = 1.89, p = 0.14], mayimpactthefree-viewingtask. the number of cigarettes per day [F (3,116) = 1.03, p = 0.38], Theexperimenttookapproximately40min.Participantswere and the age of first smoking [F (3,116) = 0.99, p = 0.40]",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "190.83",
+    "df1": null,
+    "df2": null,
+    "p": "< 0.001",
+    "eta2": "0.83",
+    "quote": "These debriefedandreimbursed15,000won. results indicate that the groups did not differ in demographic characteristicsandsmokinghistoryexceptfortheBAIthatwasthe criteria for allocating the participants into high-anxiety and low- anxiety groups [F = 190.83, p < 0.001, \u03b72 = 0.83; t = (3,116) p (118) 2.5 Data analysis 23.43,p<0.001,MD(MeanDifference)=21.87]",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "23.43",
+    "df1": "3",
+    "df2": "116",
+    "p": "< 0.001",
+    "md": "21.87",
+    "quote": "These debriefedandreimbursed15,000won. results indicate that the groups did not differ in demographic characteristicsandsmokinghistoryexceptfortheBAIthatwasthe criteria for allocating the participants into high-anxiety and low- anxiety groups [F = 190.83, p < 0.001, \u03b72 = 0.83; t = (3,116) p (118) 2.5 Data analysis 23.43,p<0.001,MD(MeanDifference)=21.87]",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "4.09",
+    "df1": "118",
+    "df2": null,
+    "p": "< .001",
+    "quote": "Since this study did not try to control of management of negative affect in SMQ, the average score was smokers\u2019 normal smoking behaviors and smokers may have significantly higher in the high-anxiety group [MD = 5.02, t (118) different cravings depending on the time of smoking and their =4.09,p<0.001],whichtellsusthathigh-anxietysmokershave circumstances, a simple calculation of subtracting the baseline greater motives of managing negative affect with smoking",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-4.44",
+    "df1": "118",
+    "df2": null,
+    "p": "< 0.001",
+    "quote": "The average score of PPFI ForthePASAT-Ctask,onlythegroupsthatwereunderstress was significantly lower [MD = 6.97, t = \u22124.44, p < 0.001] (118) conditions were included for analysis, so independent samples and the average score of the subscale of avoidance in PPFI was t-testsofdistresstoleranceandcorrectanswerswereconducted. significantly higher [MD = 4.88, t = 4.86, p < 0.001] in the (118) Sincethereareonlytwolevelsineachfactor,nopost-hoctest high-anxietygroup,whichmeansthathigh-anxietysmokershave wasperformed.AllstatisticalanalyseswereperformedusingIBM lower psychological flexibility and greater avoidance toward pain SPSSStatisticsforWindowsversion26. ordiscomfortinlife.TheaveragescoreofPsychologicalReactance FrontiersinPsychology 08 frontiersin.org",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "4.86",
+    "df1": "118",
+    "df2": null,
+    "p": "< 0.001",
+    "quote": "The average score of PPFI ForthePASAT-Ctask,onlythegroupsthatwereunderstress was significantly lower [MD = 6.97, t = \u22124.44, p < 0.001] (118) conditions were included for analysis, so independent samples and the average score of the subscale of avoidance in PPFI was t-testsofdistresstoleranceandcorrectanswerswereconducted. significantly higher [MD = 4.88, t = 4.86, p < 0.001] in the (118) Sincethereareonlytwolevelsineachfactor,nopost-hoctest high-anxietygroup,whichmeansthathigh-anxietysmokershave wasperformed.AllstatisticalanalyseswereperformedusingIBM lower psychological flexibility and greater avoidance toward pain SPSSStatisticsforWindowsversion26. ordiscomfortinlife.TheaveragescoreofPsychologicalReactance FrontiersinPsychology 08 frontiersin.org",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "22.97",
+    "n": "30",
+    "quote": "Age(years) 22.97 23.90 23.40 24.90 1.89",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "23.90",
+    "n": "30",
+    "quote": "Age(years) 22.97 23.90 23.40 24.90 1.89",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "23.40",
+    "n": "30",
+    "quote": "Age(years) 22.97 23.90 23.40 24.90 1.89",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "24.90",
+    "n": "30",
+    "quote": "Age(years) 22.97 23.90 23.40 24.90 1.89",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "10.63",
+    "n": "10.63",
+    "quote": "Numberofcigarettes 10.63 7.93 9.82 10.18 1.04",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "7.93",
+    "n": "7.93",
+    "quote": "Numberofcigarettes 10.63 7.93 9.82 10.18 1.04",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "9.82",
+    "n": "9.82",
+    "quote": "Numberofcigarettes 10.63 7.93 9.82 10.18 1.04",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "10.18",
+    "n": "10.18",
+    "quote": "Numberofcigarettes 10.63 7.93 9.82 10.18 1.04",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.04",
+    "df1": null,
+    "df2": null,
+    "p": "= .301",
+    "quote": "Numberofcigarettes 10.63 7.93 9.82 10.18 1.04",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "17.70",
+    "n": "4",
+    "quote": "Ageoffirstsmoking(years) 17.70 18.42 18.73 18.33 0.99",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "18.42",
+    "n": "4",
+    "quote": "Ageoffirstsmoking(years) 17.70 18.42 18.73 18.33 0.99",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "18.73",
+    "n": "4",
+    "quote": "Ageoffirstsmoking(years) 17.70 18.42 18.73 18.33 0.99",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "18.33",
+    "n": "4",
+    "quote": "Ageoffirstsmoking(years) 17.70 18.42 18.73 18.33 0.99",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.99",
+    "df1": null,
+    "df2": null,
+    "p": "= .378",
+    "quote": "Ageoffirstsmoking(years) 17.70 18.42 18.73 18.33 0.99",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "30.00",
+    "df1": null,
+    "df2": null,
+    "p": "= 190.83\u2217\u2217\u2217",
+    "quote": "BAI 30.00 26.97 6.23 7.00 190.83\u2217\u2217\u2217",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "26.97",
+    "df1": null,
+    "df2": null,
+    "p": "= 190.83\u2217\u2217\u2217",
+    "quote": "BAI 30.00 26.97 6.23 7.00 190.83\u2217\u2217\u2217",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "6.23",
+    "df1": null,
+    "df2": null,
+    "p": "= 190.83\u2217\u2217\u2217",
+    "quote": "BAI 30.00 26.97 6.23 7.00 190.83\u2217\u2217\u2217",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "7.00",
+    "df1": null,
+    "df2": null,
+    "p": "= 190.83\u2217\u2217\u2217",
+    "quote": "BAI 30.00 26.97 6.23 7.00 190.83\u2217\u2217\u2217",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "4.35",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "quote": "Scale was significantly higher in the high-anxiety group [MD = 3.2.3Distressintoleranceandperformanceon 6.25, t = 4.35, p < 0.001], which means that high-anxiety PASAT-Ctask (118) smokersshowmorereactancetowardGHWs",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.60",
+    "df1": null,
+    "df2": null,
+    "p": "= .55",
+    "quote": "Although there was no significant difference in distress tolerance between high-anxiety and low- anxiety smokers [t = 0.60, p = 0.55], there was a significant (58) 3.2.2Gazepatterns difference in performance [t = 2.54, p < 0.05] (see Table2). (58) Inordertoexaminethedifferencesbetweenhigh-anxietyand Low-anxietysmokersperformedbetteronadifficulttask,butthe low-anxietygroupsinthegazepatternswhensmokersencountered timetoendureadifficulttaskdidnotdiffersignificantly. cigarette packs, time to first fixation and fixation duration for the first trial of the eye-tracking task were analyzed using the independentsamplest-test(seeTable1)",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.54",
+    "df1": null,
+    "df2": null,
+    "p": "< 0.05",
+    "quote": "Although there was no significant difference in distress tolerance between high-anxiety and low- anxiety smokers [t = 0.60, p = 0.55], there was a significant (58) 3.2.2Gazepatterns difference in performance [t = 2.54, p < 0.05] (see Table2). (58) Inordertoexaminethedifferencesbetweenhigh-anxietyand Low-anxietysmokersperformedbetteronadifficulttask,butthe low-anxietygroupsinthegazepatternswhensmokersencountered timetoendureadifficulttaskdidnotdiffersignificantly. cigarette packs, time to first fixation and fixation duration for the first trial of the eye-tracking task were analyzed using the independentsamplest-test(seeTable1)",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.56",
+    "df1": null,
+    "df2": null,
+    "p": "= .12",
+    "quote": "For the percentage of the fixation duration on warnings compared to brandings, there was also no significant difference smokers between groups [t = 1.56, p = 0.12]",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "3.00",
+    "n": "30",
+    "quote": "Changein 3.00 \u22126.23 2.30 \u22122.33",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "-6.23",
+    "n": "30",
+    "quote": "Changein 3.00 \u22126.23 2.30 \u22122.33",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "2.30",
+    "n": "30",
+    "quote": "Changein 3.00 \u22126.23 2.30 \u22122.33",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "-2.33",
+    "n": "30",
+    "quote": "Changein 3.00 \u22126.23 2.30 \u22122.33",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.57",
+    "df1": null,
+    "df2": null,
+    "p": "= .011",
+    "quote": "Changein 11.97 \u22129.90 17.03 2.57",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.60",
+    "df1": "20",
+    "df2": "8",
+    "p": "< .05",
+    "quote": "Jungetal. 10.3389/fpsyg.2024.1411747 High-anxietyunder Low-anxietyundercontrol Teststatistics(t) stresscondition condition (n=30) (n=30) PASAT-Ctask DT 348,842.77 381,751.20 \u22120.60 (milliseconds) (20,8434.73) (216,956.33) Performance 247.83 314.53 \u22122.54\u2217 (numberofcorrectanswers) (73.63) (123.91) Mean(standarddeviation);PASAT-CTask,PacedAuditorySerialAdditionTask-Computerversion;DT,DistressTolerance;TestStatistics(t),resultsoftheindependentsamplest-test.\u2217p< 0.05",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-2.54",
+    "df1": "20",
+    "df2": "8",
+    "p": "< .05",
+    "quote": "Jungetal. 10.3389/fpsyg.2024.1411747 High-anxietyunder Low-anxietyundercontrol Teststatistics(t) stresscondition condition (n=30) (n=30) PASAT-Ctask DT 348,842.77 381,751.20 \u22120.60 (milliseconds) (20,8434.73) (216,956.33) Performance 247.83 314.53 \u22122.54\u2217 (numberofcorrectanswers) (73.63) (123.91) Mean(standarddeviation);PASAT-CTask,PacedAuditorySerialAdditionTask-Computerversion;DT,DistressTolerance;TestStatistics(t),resultsoftheindependentsamplest-test.\u2217p< 0.05",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "5.78",
+    "n": "30",
+    "quote": "High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control STAI-X-1 (5.78) (8.21) (7.89) (5.07) Anxiety 1.63 Stress 30.55\u2217\u2217\u2217 Craving-VAS (17.66) (15.55) (15.16) (18.70) Anxiety 8.14\u2217\u2217 Stress 34.96\u2217\u2217\u2217 Anxiety\u00d7Stress 1.45 Mean(standarddeviation);STAI-X-1,State-TraitAnxietyInventory;Craving-VAS,Craving-VisualAnalogScale;TestStatistics(F),resultsofthetwo-wayANOVA.\u2217\u2217p<0.01.\u2217\u2217\u2217p<0.001",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "8.21",
+    "n": "30",
+    "quote": "High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control STAI-X-1 (5.78) (8.21) (7.89) (5.07) Anxiety 1.63 Stress 30.55\u2217\u2217\u2217 Craving-VAS (17.66) (15.55) (15.16) (18.70) Anxiety 8.14\u2217\u2217 Stress 34.96\u2217\u2217\u2217 Anxiety\u00d7Stress 1.45 Mean(standarddeviation);STAI-X-1,State-TraitAnxietyInventory;Craving-VAS,Craving-VisualAnalogScale;TestStatistics(F),resultsofthetwo-wayANOVA.\u2217\u2217p<0.01.\u2217\u2217\u2217p<0.001",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "30.55\u2217\u2217\u2217",
+    "df1": null,
+    "df2": null,
+    "p": "= <0.001",
+    "n": "30",
+    "df_rule": null,
+    "quote": "High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control STAI-X-1 (5.78) (8.21) (7.89) (5.07) Anxiety 1.63 Stress 30.55\u2217\u2217\u2217 Craving-VAS (17.66) (15.55) (15.16) (18.70) Anxiety 8.14\u2217\u2217 Stress 34.96\u2217\u2217\u2217 Anxiety\u00d7Stress 1.45 Mean(standarddeviation);STAI-X-1,State-TraitAnxietyInventory;Craving-VAS,Craving-VisualAnalogScale;TestStatistics(F),resultsofthetwo-wayANOVA.\u2217\u2217p<0.01.\u2217\u2217\u2217p<0.001",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "34.96\u2217\u2217\u2217",
+    "df1": null,
+    "df2": null,
+    "p": "= <0.001",
+    "n": "30",
+    "df_rule": null,
+    "quote": "High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control STAI-X-1 (5.78) (8.21) (7.89) (5.07) Anxiety 1.63 Stress 30.55\u2217\u2217\u2217 Craving-VAS (17.66) (15.55) (15.16) (18.70) Anxiety 8.14\u2217\u2217 Stress 34.96\u2217\u2217\u2217 Anxiety\u00d7Stress 1.45 Mean(standarddeviation);STAI-X-1,State-TraitAnxietyInventory;Craving-VAS,Craving-VisualAnalogScale;TestStatistics(F),resultsofthetwo-wayANOVA.\u2217\u2217p<0.01.\u2217\u2217\u2217p<0.001",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "30.55",
+    "df1": "3",
+    "df2": "116",
+    "p": "< .001",
+    "quote": "FIGURE3 ComparisonofchangesinSTAI-X-1andcraving-VASbeforeandafterconditionsbetweentwogroups. 3.3.1Self-reportedmeasurements (condition:stress,control)two-wayANOVA,andresultsareshown Fortheself-reportedmeasurements,changesinSTAI-X-1and inTable3.ForthechangesinSTAI-X-1beforeandafterconditions, Craving-VAS were analyzed using a 2 (anxiety: high, low) \u00d7 2 therewasasignificanteffectofstress[F =30.55,p<0.001, (3,116) FrontiersinPsychology 10 frontiersin.org",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "2.23",
+    "n": "4",
+    "quote": "Before 2.23 2.15 2.77 2.25",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "2.15",
+    "n": "4",
+    "quote": "Before 2.23 2.15 2.77 2.25",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "2.77",
+    "n": "4",
+    "quote": "Before 2.23 2.15 2.77 2.25",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "2.25",
+    "n": "4",
+    "quote": "Before 2.23 2.15 2.77 2.25",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.32",
+    "df1": null,
+    "df2": null,
+    "p": null,
+    "quote": "After 1.32 1.78 2.76 2.32",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.78",
+    "df1": null,
+    "df2": null,
+    "p": null,
+    "quote": "After 1.32 1.78 2.76 2.32",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.76",
+    "df1": null,
+    "df2": null,
+    "p": null,
+    "quote": "After 1.32 1.78 2.76 2.32",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.32",
+    "df1": null,
+    "df2": null,
+    "p": null,
+    "quote": "After 1.32 1.78 2.76 2.32",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "44.04",
+    "n": "37.60",
+    "quote": "Before 44.04 47.47 37.60 41.45",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "47.47",
+    "n": "41.45",
+    "quote": "Before 44.04 47.47 37.60 41.45",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "57.50",
+    "n": "46",
+    "quote": "After 57.50 46.69 39.03 47.86",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "46.69",
+    "n": "39",
+    "quote": "After 57.50 46.69 39.03 47.86",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "39.03",
+    "n": "47",
+    "quote": "After 57.50 46.69 39.03 47.86",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "47.86",
+    "n": "58",
+    "quote": "After 57.50 46.69 39.03 47.86",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "3.34",
+    "df1": "1",
+    "df2": "19",
+    "p": "= 0.084",
+    "quote": "Jungetal. 10.3389/fpsyg.2024.1411747 High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control (n=30) (n=30) (n=30) (n=30) (1.25) (1.17) (1.78) (1.82) Time 3.34 Time\u00d7Anxiety 4.04\u2217 Time\u00d7Stress 0.86 Time\u00d7Anxiety\u00d7Stress 0.47 (19.44) (14.36) (16.94) (22.80) Time 8.84\u2217\u2217 Time\u00d7Anxiety 0.49 Time\u00d7Stress 1.80 Time\u00d7Anxiety\u00d7Stress 7.75\u2217\u2217 Mean(standarddeviation);FixationDurationonW(%),fixationdurationonwarnings/(fixationdurationonwarnings+fixationdurationonbranding);TestStatistics(F),resultsofthe three-waymixedANOVA.\u2217p<0.05.\u2217\u2217p<0.01",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "4.04",
+    "df1": "1",
+    "df2": "14",
+    "p": "\u2217 = 0.001",
+    "quote": "Jungetal. 10.3389/fpsyg.2024.1411747 High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control (n=30) (n=30) (n=30) (n=30) (1.25) (1.17) (1.78) (1.82) Time 3.34 Time\u00d7Anxiety 4.04\u2217 Time\u00d7Stress 0.86 Time\u00d7Anxiety\u00d7Stress 0.47 (19.44) (14.36) (16.94) (22.80) Time 8.84\u2217\u2217 Time\u00d7Anxiety 0.49 Time\u00d7Stress 1.80 Time\u00d7Anxiety\u00d7Stress 7.75\u2217\u2217 Mean(standarddeviation);FixationDurationonW(%),fixationdurationonwarnings/(fixationdurationonwarnings+fixationdurationonbranding);TestStatistics(F),resultsofthe three-waymixedANOVA.\u2217p<0.05.\u2217\u2217p<0.01",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.78",
+    "df1": "1",
+    "df2": "16",
+    "p": "= 0.194",
+    "quote": "Jungetal. 10.3389/fpsyg.2024.1411747 High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control (n=30) (n=30) (n=30) (n=30) (1.25) (1.17) (1.78) (1.82) Time 3.34 Time\u00d7Anxiety 4.04\u2217 Time\u00d7Stress 0.86 Time\u00d7Anxiety\u00d7Stress 0.47 (19.44) (14.36) (16.94) (22.80) Time 8.84\u2217\u2217 Time\u00d7Anxiety 0.49 Time\u00d7Stress 1.80 Time\u00d7Anxiety\u00d7Stress 7.75\u2217\u2217 Mean(standarddeviation);FixationDurationonW(%),fixationdurationonwarnings/(fixationdurationonwarnings+fixationdurationonbranding);TestStatistics(F),resultsofthe three-waymixedANOVA.\u2217p<0.05.\u2217\u2217p<0.01",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.82",
+    "df1": "1",
+    "df2": "22",
+    "p": "\u2217 = 0.084",
+    "quote": "Jungetal. 10.3389/fpsyg.2024.1411747 High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control (n=30) (n=30) (n=30) (n=30) (1.25) (1.17) (1.78) (1.82) Time 3.34 Time\u00d7Anxiety 4.04\u2217 Time\u00d7Stress 0.86 Time\u00d7Anxiety\u00d7Stress 0.47 (19.44) (14.36) (16.94) (22.80) Time 8.84\u2217\u2217 Time\u00d7Anxiety 0.49 Time\u00d7Stress 1.80 Time\u00d7Anxiety\u00d7Stress 7.75\u2217\u2217 Mean(standarddeviation);FixationDurationonW(%),fixationdurationonwarnings/(fixationdurationonwarnings+fixationdurationonbranding);TestStatistics(F),resultsofthe three-waymixedANOVA.\u2217p<0.05.\u2217\u2217p<0.01",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "8.84",
+    "df1": "1",
+    "df2": "19",
+    "p": "\u2217\u2217 = 0.001",
+    "quote": "Jungetal. 10.3389/fpsyg.2024.1411747 High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control (n=30) (n=30) (n=30) (n=30) (1.25) (1.17) (1.78) (1.82) Time 3.34 Time\u00d7Anxiety 4.04\u2217 Time\u00d7Stress 0.86 Time\u00d7Anxiety\u00d7Stress 0.47 (19.44) (14.36) (16.94) (22.80) Time 8.84\u2217\u2217 Time\u00d7Anxiety 0.49 Time\u00d7Stress 1.80 Time\u00d7Anxiety\u00d7Stress 7.75\u2217\u2217 Mean(standarddeviation);FixationDurationonW(%),fixationdurationonwarnings/(fixationdurationonwarnings+fixationdurationonbranding);TestStatistics(F),resultsofthe three-waymixedANOVA.\u2217p<0.05.\u2217\u2217p<0.01",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "0.49",
+    "df1": "1",
+    "df2": "18",
+    "p": "= 0.494",
+    "quote": "Jungetal. 10.3389/fpsyg.2024.1411747 High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control (n=30) (n=30) (n=30) (n=30) (1.25) (1.17) (1.78) (1.82) Time 3.34 Time\u00d7Anxiety 4.04\u2217 Time\u00d7Stress 0.86 Time\u00d7Anxiety\u00d7Stress 0.47 (19.44) (14.36) (16.94) (22.80) Time 8.84\u2217\u2217 Time\u00d7Anxiety 0.49 Time\u00d7Stress 1.80 Time\u00d7Anxiety\u00d7Stress 7.75\u2217\u2217 Mean(standarddeviation);FixationDurationonW(%),fixationdurationonwarnings/(fixationdurationonwarnings+fixationdurationonbranding);TestStatistics(F),resultsofthe three-waymixedANOVA.\u2217p<0.05.\u2217\u2217p<0.01",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.80",
+    "df1": "1",
+    "df2": "19",
+    "p": "= 0.194",
+    "quote": "Jungetal. 10.3389/fpsyg.2024.1411747 High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control (n=30) (n=30) (n=30) (n=30) (1.25) (1.17) (1.78) (1.82) Time 3.34 Time\u00d7Anxiety 4.04\u2217 Time\u00d7Stress 0.86 Time\u00d7Anxiety\u00d7Stress 0.47 (19.44) (14.36) (16.94) (22.80) Time 8.84\u2217\u2217 Time\u00d7Anxiety 0.49 Time\u00d7Stress 1.80 Time\u00d7Anxiety\u00d7Stress 7.75\u2217\u2217 Mean(standarddeviation);FixationDurationonW(%),fixationdurationonwarnings/(fixationdurationonwarnings+fixationdurationonbranding);TestStatistics(F),resultsofthe three-waymixedANOVA.\u2217p<0.05.\u2217\u2217p<0.01",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "7.75",
+    "df1": "1",
+    "df2": "22",
+    "p": "\u2217\u2217 = 0.001",
+    "quote": "Jungetal. 10.3389/fpsyg.2024.1411747 High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control (n=30) (n=30) (n=30) (n=30) (1.25) (1.17) (1.78) (1.82) Time 3.34 Time\u00d7Anxiety 4.04\u2217 Time\u00d7Stress 0.86 Time\u00d7Anxiety\u00d7Stress 0.47 (19.44) (14.36) (16.94) (22.80) Time 8.84\u2217\u2217 Time\u00d7Anxiety 0.49 Time\u00d7Stress 1.80 Time\u00d7Anxiety\u00d7Stress 7.75\u2217\u2217 Mean(standarddeviation);FixationDurationonW(%),fixationdurationonwarnings/(fixationdurationonwarnings+fixationdurationonbranding);TestStatistics(F),resultsofthe three-waymixedANOVA.\u2217p<0.05.\u2217\u2217p<0.01",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "8.14",
+    "df1": "3",
+    "df2": "116",
+    "p": "< 0.01",
+    "eta2": "0.07",
+    "quote": "FIGURE4 Comparisonofchangesintimetofirstfixationonwarningsbeforeandafterconditionsbetweentwogroups. \u03b72 =0.21],butnotanxiety[F =1.63,p=0.21].Therewas thedifferenceinstateanxietybetweenstressandcontrolconditions p (3,116) alsonosignificantinteractionbetweenstressandanxiety[F was bigger in high-anxiety smokers as the total height between (3,116) =3.36,p=0.07].ForthechangesinCraving-VASbeforeandafter conditions within each group is bigger in Figure3, which means conditions,thereweresignificantmaineffectsofanxietyandstress thathigh-anxietysmokersmightbeaffectedmorebythecondition. [F =8.14,p<0.01,\u03b72 =0.07;F =34.96,p<0.001, Thisisalsothecaseforcravingsforsmoking.Cravingsincreased (3,116) p (3,116) \u03b72 = 0.23], but no interaction [F = 1.45, p = 0.23]",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "34.96",
+    "df1": "3",
+    "df2": "116",
+    "p": "< 0.001",
+    "eta2": "0.23",
+    "quote": "FIGURE4 Comparisonofchangesintimetofirstfixationonwarningsbeforeandafterconditionsbetweentwogroups. \u03b72 =0.21],butnotanxiety[F =1.63,p=0.21].Therewas thedifferenceinstateanxietybetweenstressandcontrolconditions p (3,116) alsonosignificantinteractionbetweenstressandanxiety[F was bigger in high-anxiety smokers as the total height between (3,116) =3.36,p=0.07].ForthechangesinCraving-VASbeforeandafter conditions within each group is bigger in Figure3, which means conditions,thereweresignificantmaineffectsofanxietyandstress thathigh-anxietysmokersmightbeaffectedmorebythecondition. [F =8.14,p<0.01,\u03b72 =0.07;F =34.96,p<0.001, Thisisalsothecaseforcravingsforsmoking.Cravingsincreased (3,116) p (3,116) \u03b72 = 0.23], but no interaction [F = 1.45, p = 0.23]",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "44.90",
+    "n": "4",
+    "quote": "Before 44.90 45.64 34.23 40.93",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "45.64",
+    "n": "4",
+    "quote": "Before 44.90 45.64 34.23 40.93",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "34.23",
+    "n": "4",
+    "quote": "Before 44.90 45.64 34.23 40.93",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "40.93",
+    "n": "4",
+    "quote": "Before 44.90 45.64 34.23 40.93",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "52.39",
+    "n": "29.16",
+    "quote": "After 52.39 49.66 41.39 48.75",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "49.66",
+    "n": "16.95",
+    "quote": "After 52.39 49.66 41.39 48.75",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "41.39",
+    "n": "24.32",
+    "quote": "After 52.39 49.66 41.39 48.75",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "48.75",
+    "n": "25.18",
+    "quote": "After 52.39 49.66 41.39 48.75",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "44.09",
+    "n": "48.18",
+    "quote": "Before 44.09 48.18 39.75 41.68",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "39.75",
+    "n": "41.68",
+    "quote": "Before 44.09 48.18 39.75 41.68",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "59.21",
+    "n": "27.56",
+    "quote": "After 59.21 43.74 37.61 47.26",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "43.74",
+    "n": "20.86",
+    "quote": "After 59.21 43.74 37.61 47.26",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "37.61",
+    "n": "19.97",
+    "quote": "After 59.21 43.74 37.61 47.26",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "47.26",
+    "n": "22.34",
+    "quote": "After 59.21 43.74 37.61 47.26",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "21.43",
+    "df1": "20.66",
+    "df2": "17.63",
+    "p": "= <0.01",
+    "quote": "High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control (n=30) (n=30) (n=30) (n=30) (21.43) (15.43) (17.78) (26.39) Time 9.68\u2217\u2217 Time\u00d7Anxiety 0.17 Time\u00d7Stress 0.11 Time\u00d7Anxiety\u00d7Stress 0.24 (20.66) (17.63) (18.79) (24.36) Time 3.13 Time\u00d7Anxiety 0.82 Time\u00d7Stress 2.19 Time\u00d7Anxiety\u00d7Stress 11.68\u2217\u2217 Mean(standarddeviation);HW,Health-focusedWarnings;SW,Social-focusedWarnings;TestStatistics(F),resultsofthethree-waymixedANOVA.\u2217\u2217p<0.01. after control conditions, creating a bigger difference in cravings mixedANOVAwasconductedwithonewithin-subjectsfactorand accordingtothetypesofconditions. twobetween-subjectsfactors",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "15.43",
+    "df1": "17.63",
+    "df2": "18.79",
+    "p": "= <0.01",
+    "quote": "High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control (n=30) (n=30) (n=30) (n=30) (21.43) (15.43) (17.78) (26.39) Time 9.68\u2217\u2217 Time\u00d7Anxiety 0.17 Time\u00d7Stress 0.11 Time\u00d7Anxiety\u00d7Stress 0.24 (20.66) (17.63) (18.79) (24.36) Time 3.13 Time\u00d7Anxiety 0.82 Time\u00d7Stress 2.19 Time\u00d7Anxiety\u00d7Stress 11.68\u2217\u2217 Mean(standarddeviation);HW,Health-focusedWarnings;SW,Social-focusedWarnings;TestStatistics(F),resultsofthethree-waymixedANOVA.\u2217\u2217p<0.01. after control conditions, creating a bigger difference in cravings mixedANOVAwasconductedwithonewithin-subjectsfactorand accordingtothetypesofconditions. twobetween-subjectsfactors",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "17.78",
+    "df1": "18.79",
+    "df2": "24.36",
+    "p": "= <0.01",
+    "quote": "High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control (n=30) (n=30) (n=30) (n=30) (21.43) (15.43) (17.78) (26.39) Time 9.68\u2217\u2217 Time\u00d7Anxiety 0.17 Time\u00d7Stress 0.11 Time\u00d7Anxiety\u00d7Stress 0.24 (20.66) (17.63) (18.79) (24.36) Time 3.13 Time\u00d7Anxiety 0.82 Time\u00d7Stress 2.19 Time\u00d7Anxiety\u00d7Stress 11.68\u2217\u2217 Mean(standarddeviation);HW,Health-focusedWarnings;SW,Social-focusedWarnings;TestStatistics(F),resultsofthethree-waymixedANOVA.\u2217\u2217p<0.01. after control conditions, creating a bigger difference in cravings mixedANOVAwasconductedwithonewithin-subjectsfactorand accordingtothetypesofconditions. twobetween-subjectsfactors",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "26.39",
+    "df1": "24.36",
+    "df2": "11.68",
+    "p": "= <0.01",
+    "quote": "High-anxiety Low-anxiety Teststatistics(F) Stress Control Stress Control (n=30) (n=30) (n=30) (n=30) (21.43) (15.43) (17.78) (26.39) Time 9.68\u2217\u2217 Time\u00d7Anxiety 0.17 Time\u00d7Stress 0.11 Time\u00d7Anxiety\u00d7Stress 0.24 (20.66) (17.63) (18.79) (24.36) Time 3.13 Time\u00d7Anxiety 0.82 Time\u00d7Stress 2.19 Time\u00d7Anxiety\u00d7Stress 11.68\u2217\u2217 Mean(standarddeviation);HW,Health-focusedWarnings;SW,Social-focusedWarnings;TestStatistics(F),resultsofthethree-waymixedANOVA.\u2217\u2217p<0.01. after control conditions, creating a bigger difference in cravings mixedANOVAwasconductedwithonewithin-subjectsfactorand accordingtothetypesofconditions. twobetween-subjectsfactors",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "4.04",
+    "df1": "3",
+    "df2": "116",
+    "p": "< .05",
+    "eta2": "0.03",
+    "quote": "Forthetimetofirstfixation,therewasasignificantinteraction between time and anxiety [F = 4.04, p < 0.05, \u03b72 = 0.03], (3,116) p 3.3.2Gazepatterns butnoothersignificanteffects(seeTable4).AsshowninFigure4, Inordertoexaminethedifferencesingazepatternsbetweenthe time to first fixation of low-anxiety smokers on warnings stays twogroupsintermsoftypesofconditions,a2(time:before,after) almost the same whereas that of high-anxiety smokers decreases, \u00d72(anxiety:high,low)\u00d72(condition:stress,control)three-way more drastically under stress conditions",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "7.75",
+    "df1": null,
+    "df2": null,
+    "p": "< .01",
+    "eta2": "0.06",
+    "quote": "The same analysis of three-way mixed interactionbetweenfactors[F =7.75,p<0.01,\u03b72 =0.06] ANOVA as the main analysis was conducted",
+    "page_hint": 13
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "8.46",
+    "df1": "1",
+    "df2": "3",
+    "p": "< .01",
+    "eta2": "8.46",
+    "quote": "A 2 (condition: stress, control) \u00d7 2 (attention messageswererepetitiveenoughtohavenodiscriminatingeffect. allocation: warning, branding) two-way ANOVA was conducted This result contradicts the hypervigilance-avoidance hypothesis with the dependent variable of PPFI. The result showed that thatindividualswithhigherlevelsofanxietyshowfasterdetection there was a significant interaction [F = 8.46, p < 0.01, \u03b72 of threats and then later avoidance (Mogg et al., 2004)",
+    "page_hint": 14
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "3.116",
+    "df1": null,
+    "df2": null,
+    "p": "= .07",
+    "quote": "Later (3,116) p = 0.07]",
+    "page_hint": 14
+   }
+  ],
+  "s02": [
+   {
+    "kind": "table",
+    "table": [
+     {
+      "headers": [
+       "18-39",
+       "40-59",
+       "60-99",
+       "18-39",
+       "40-59",
+       "60-99",
+       "18-39",
+       "40-59",
+       "60-99"
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        0,
+        3,
+        7,
+        0,
+        7,
+        4,
+        3
+       ]
+      ]
+     }
+    ],
+    "quote": "Race Asian 0 0 0 3 7 0 7 4 3",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.890",
+    "df1": "508",
+    "df2": null,
+    "p": "= .374",
+    "quote": "There was no significant simultaneously by building a generalized linear mixed-effects (LME) difference in preference for \u2018white\u2019 versus\u2019 black\u2019 (t(508) = 0.890, model that included each category and their interactions as fixed p = 0.374; independent samples t-test), but participants significantly effects and included participants\u2019 identities and the narrative template preferred \u2018female\u2019 over \u2018male\u2019 (t(508) = 8.203, p = 1.935e-15), \u2018happy\u2019 as random effects",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "8.203",
+    "df1": "508",
+    "df2": null,
+    "p": "= 1.935e-15",
+    "quote": "There was no significant simultaneously by building a generalized linear mixed-effects (LME) difference in preference for \u2018white\u2019 versus\u2019 black\u2019 (t(508) = 0.890, model that included each category and their interactions as fixed p = 0.374; independent samples t-test), but participants significantly effects and included participants\u2019 identities and the narrative template preferred \u2018female\u2019 over \u2018male\u2019 (t(508) = 8.203, p = 1.935e-15), \u2018happy\u2019 as random effects",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "29.405",
+    "df1": "507",
+    "df2": null,
+    "p": "= 9.977e-112",
+    "quote": "Here, we observed that gender, emotion, and dress over \u2018angry\u2019 (t(507) = 29.405, p = 9.977e-112), and \u2018well-dressed\u2019 were captured by coefficients highly significantly different from zero over \u2018poorly-dressed\u2019 (t(508) = 19.083, p = 1.304e-61) agents (all p < 1e-32), while race was not (p = 0.22; Table 4)",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "19.083",
+    "df1": "508",
+    "df2": null,
+    "p": "= 1.304e-61",
+    "quote": "Here, we observed that gender, emotion, and dress over \u2018angry\u2019 (t(507) = 29.405, p = 9.977e-112), and \u2018well-dressed\u2019 were captured by coefficients highly significantly different from zero over \u2018poorly-dressed\u2019 (t(508) = 19.083, p = 1.304e-61) agents (all p < 1e-32), while race was not (p = 0.22; Table 4)",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "278.450",
+    "df1": "1",
+    "df2": "4907",
+    "p": "< 0.001",
+    "n": "4908",
+    "df_rule": "1, 4,907",
+    "quote": "Further, whereas most characteristics had Here, we tested the participant\u2019s preferences for combinations of independent effects on decision making, the interaction of the agents\u2019 characteristics with a two-way ANOVA. For race and dress, there was perceived socioeconomic status and race affected the an independent significant effect of dress, but not of race, while there participant\u2019s choices. was a significant interaction when not correcting for multiple comparisons using FDR [F(1, 4,907) = 278.450, p < 0.001, \u03a92 = 2.51%; F(1, 4,907) = 2.069, p = 0.150, \u03a92 = 0.01%; F(1, 4,907) = 4.030, 3.3 Social contrast effect p = 0.045, \u03a92 = 0.03%, respectively]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "2.069",
+    "df1": "1",
+    "df2": "4907",
+    "p": "0.150",
+    "n": "4908",
+    "df_rule": "1, 4,907",
+    "quote": "Further, whereas most characteristics had Here, we tested the participant\u2019s preferences for combinations of independent effects on decision making, the interaction of the agents\u2019 characteristics with a two-way ANOVA. For race and dress, there was perceived socioeconomic status and race affected the an independent significant effect of dress, but not of race, while there participant\u2019s choices. was a significant interaction when not correcting for multiple comparisons using FDR [F(1, 4,907) = 278.450, p < 0.001, \u03a92 = 2.51%; F(1, 4,907) = 2.069, p = 0.150, \u03a92 = 0.01%; F(1, 4,907) = 4.030, 3.3 Social contrast effect p = 0.045, \u03a92 = 0.03%, respectively]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "4.030",
+    "df1": "1",
+    "df2": "4907",
+    "p": "0.045",
+    "n": "4908",
+    "df_rule": "1, 4,907",
+    "quote": "Further, whereas most characteristics had Here, we tested the participant\u2019s preferences for combinations of independent effects on decision making, the interaction of the agents\u2019 characteristics with a two-way ANOVA. For race and dress, there was perceived socioeconomic status and race affected the an independent significant effect of dress, but not of race, while there participant\u2019s choices. was a significant interaction when not correcting for multiple comparisons using FDR [F(1, 4,907) = 278.450, p < 0.001, \u03a92 = 2.51%; F(1, 4,907) = 2.069, p = 0.150, \u03a92 = 0.01%; F(1, 4,907) = 4.030, 3.3 Social contrast effect p = 0.045, \u03a92 = 0.03%, respectively]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "39.995",
+    "df1": "1",
+    "df2": "11,009",
+    "p": "< 0.001",
+    "n": "11,009",
+    "omega2": "0.17%",
+    "quote": "For race and gender, there was an independent significant effect of gender, but not of race and no An advantage of the generative narrative survey approach is that significant interaction [F(1, 11,009) = 39.995, p < 0.001, \u03a92 = 0.17%; it allows us to test participant\u2019s preferences when one or two agents F(1, 11,009) = 0.893, p = 0.345, \u03a92 < 0.00%; F(1, 11,009) = 0.011, participate in the narrative",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "0.917",
+    "df1": null,
+    "df2": null,
+    "p": "< 0.00%",
+    "quote": "The effect of social characteristics on the p = 0.917, \u03a92 < 0.00%, respectively]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "384.393",
+    "df1": "1",
+    "df2": "4,873",
+    "p": "< 0.001",
+    "n": "4,873",
+    "omega2": "3.56%",
+    "quote": "Dissonance an independent effect of emotion but not of race or their interaction theory (Festinger, 1954), for example, suggests that our judgments of [F(1,4,873) = 384.393, p < 0.001, \u03a92 = 3.56%; F(1, 4,873) < 0.001, others should be affected not only by their social characteristics but p = 0.987, \u03a92 < 0.00%; F(1, 4,873) = 0.691, p = 0.406, \u03a92 = \u22120.003%, also by how those characteristics relate to other agents they may respectively]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "0.691",
+    "df1": "1",
+    "df2": "4,873",
+    "p": "0.406",
+    "n": "4,873",
+    "omega2": "-0.003%",
+    "quote": "Dissonance an independent effect of emotion but not of race or their interaction theory (Festinger, 1954), for example, suggests that our judgments of [F(1,4,873) = 384.393, p < 0.001, \u03a92 = 3.56%; F(1, 4,873) < 0.001, others should be affected not only by their social characteristics but p = 0.987, \u03a92 < 0.00%; F(1, 4,873) = 0.691, p = 0.406, \u03a92 = \u22120.003%, also by how those characteristics relate to other agents they may respectively]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "921.597",
+    "df1": "1",
+    "df2": "10931",
+    "p": "< .001",
+    "n": "10931",
+    "omega2": "3.8%",
+    "quote": "Therefore, to test this hypothesis, we calculated the independent effect, but their interaction was not significant [F(1, difference in scores between characteristics of each category when 10,931) = 921.597, p < 0.001, \u03a92 = 3.8%; F(1, 10,931) = 37.849, there was only one character and in which there were two",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "37.849",
+    "df1": "1",
+    "df2": "10931",
+    "p": "< .001",
+    "n": "10931",
+    "quote": "Therefore, to test this hypothesis, we calculated the independent effect, but their interaction was not significant [F(1, difference in scores between characteristics of each category when 10,931) = 921.597, p < 0.001, \u03a92 = 3.8%; F(1, 10,931) = 37.849, there was only one character and in which there were two",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.39",
+    "df1": "5164",
+    "df2": null,
+    "p": "= 0.0006",
+    "quote": "The narrative scores interaction was not significant [F(1, 10,972) = 64.3, p = 1.18e-15, of characters that were female, happy, and well-dressed were higher \u03a92 = 0.27%; F(1, 10,972) = 407.072, p = 6.4e-89, \u03a92 = 1.71%; F(1, than chance [t(5164) = 3.39, p = 0.0006; t(3054) = 14.69, p = 6.36e-49; 10,972) = 0.675, p = 0.411, \u03a92 = 2.51%]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "14.69",
+    "df1": "3054",
+    "df2": null,
+    "p": "= 6.36e-49",
+    "quote": "The narrative scores interaction was not significant [F(1, 10,972) = 64.3, p = 1.18e-15, of characters that were female, happy, and well-dressed were higher \u03a92 = 0.27%; F(1, 10,972) = 407.072, p = 6.4e-89, \u03a92 = 1.71%; F(1, than chance [t(5164) = 3.39, p = 0.0006; t(3054) = 14.69, p = 6.36e-49; 10,972) = 0.675, p = 0.411, \u03a92 = 2.51%]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "0.675",
+    "df1": null,
+    "df2": null,
+    "p": "= 0.411",
+    "n": "10972",
+    "df_rule": "10972",
+    "quote": "The narrative scores interaction was not significant [F(1, 10,972) = 64.3, p = 1.18e-15, of characters that were female, happy, and well-dressed were higher \u03a92 = 0.27%; F(1, 10,972) = 407.072, p = 6.4e-89, \u03a92 = 1.71%; F(1, than chance [t(5164) = 3.39, p = 0.0006; t(3054) = 14.69, p = 6.36e-49; 10,972) = 0.675, p = 0.411, \u03a92 = 2.51%]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "115.746",
+    "df1": "1",
+    "df2": "4842",
+    "p": "= 1.08e-26",
+    "n": "4843",
+    "df_rule": "1, 4842",
+    "quote": "While the scores of male, angry, and poorly-dressed characters significant [F(1, 4,842) = 115.746, p = 1.08e-26, \u03a92 = 1.07%; F(1, were significantly lower than chance [t(5201) = 5.94, p = 2.87e-9; 4,842) = 392.110, p = 5.5e-84, \u03a92 = 3.63%; F(1, 4,842) = 0.493, p = 0.483, t(3148) = 21.12, p = 1e-92; t(3068) = 12.75, p = 2.5e-36, respectively; one \u03a92 < 0.00%; Figure 3]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "5.94",
+    "df1": "5201",
+    "df2": null,
+    "p": "= 2.87e-09",
+    "n": "5202",
+    "quote": "While the scores of male, angry, and poorly-dressed characters significant [F(1, 4,842) = 115.746, p = 1.08e-26, \u03a92 = 1.07%; F(1, were significantly lower than chance [t(5201) = 5.94, p = 2.87e-9; 4,842) = 392.110, p = 5.5e-84, \u03a92 = 3.63%; F(1, 4,842) = 0.493, p = 0.483, t(3148) = 21.12, p = 1e-92; t(3068) = 12.75, p = 2.5e-36, respectively; one \u03a92 < 0.00%; Figure 3]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "392.110",
+    "df1": "1",
+    "df2": "4842",
+    "p": "= 5.5e-084",
+    "n": "4843",
+    "df_rule": "1, 4842",
+    "quote": "While the scores of male, angry, and poorly-dressed characters significant [F(1, 4,842) = 115.746, p = 1.08e-26, \u03a92 = 1.07%; F(1, were significantly lower than chance [t(5201) = 5.94, p = 2.87e-9; 4,842) = 392.110, p = 5.5e-84, \u03a92 = 3.63%; F(1, 4,842) = 0.493, p = 0.483, t(3148) = 21.12, p = 1e-92; t(3068) = 12.75, p = 2.5e-36, respectively; one \u03a92 < 0.00%; Figure 3]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "21.12",
+    "df1": "3148",
+    "df2": null,
+    "p": "= 1e-092",
+    "n": "3149",
+    "quote": "While the scores of male, angry, and poorly-dressed characters significant [F(1, 4,842) = 115.746, p = 1.08e-26, \u03a92 = 1.07%; F(1, were significantly lower than chance [t(5201) = 5.94, p = 2.87e-9; 4,842) = 392.110, p = 5.5e-84, \u03a92 = 3.63%; F(1, 4,842) = 0.493, p = 0.483, t(3148) = 21.12, p = 1e-92; t(3068) = 12.75, p = 2.5e-36, respectively; one \u03a92 < 0.00%; Figure 3]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "12.75",
+    "df1": "3068",
+    "df2": null,
+    "p": "= 2.5e-36",
+    "quote": "While the scores of male, angry, and poorly-dressed characters significant [F(1, 4,842) = 115.746, p = 1.08e-26, \u03a92 = 1.07%; F(1, were significantly lower than chance [t(5201) = 5.94, p = 2.87e-9; 4,842) = 392.110, p = 5.5e-84, \u03a92 = 3.63%; F(1, 4,842) = 0.493, p = 0.483, t(3148) = 21.12, p = 1e-92; t(3068) = 12.75, p = 2.5e-36, respectively; one \u03a92 < 0.00%; Figure 3]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "9.035",
+    "df1": "18290",
+    "df2": null,
+    "p": "= .000",
+    "quote": "Gender 0.030 0.003 9.035 0.000 18,290",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.212",
+    "df1": "11013",
+    "df2": null,
+    "p": "= .226",
+    "quote": "Race 0.005 0.004 1.212 0.226 11,013",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-32.146",
+    "df1": "10935",
+    "df2": null,
+    "p": "= 0.000",
+    "quote": "Emotion \u22120.136 0.004 \u221232.146 0.000 10,935",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-21.359",
+    "df1": "10976",
+    "df2": null,
+    "p": "= 0.000",
+    "quote": "Dress \u22120.090 0.004 \u221221.359 0.000 10,976",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.401",
+    "df1": null,
+    "df2": null,
+    "p": "= .688",
+    "n": "11,013",
+    "quote": "Gender: Race \u22120.002 0.004 \u22120.401 0.688 11,013",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.330",
+    "df1": null,
+    "df2": null,
+    "p": "= .741",
+    "n": "10935",
+    "quote": "Gender: Emotion 0.001 0.004 0.330 0.741 10,935",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.137",
+    "df1": null,
+    "df2": null,
+    "p": "= .891",
+    "n": "10976",
+    "quote": "Gender: Dress 0.001 0.006 0.137 0.891 10,976",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.088",
+    "df1": "4877",
+    "df2": null,
+    "p": "= .277",
+    "quote": "Race: Emotion 0.005 0.004 1.088 0.277 4,877",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-1.923",
+    "df1": "4911",
+    "df2": null,
+    "p": "= .054",
+    "quote": "Race: Dress \u22120.012 0.006 \u22121.923 0.054 4,911",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.969",
+    "df1": "4846",
+    "df2": null,
+    "p": "= .333",
+    "quote": "Emotion: Dress 0.006 0.006 0.969 0.333 4,846",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.62",
+    "df1": "3050",
+    "df2": null,
+    "p": "= .183",
+    "quote": "Standard Error (SE), Akaike Information Criterion (AIC). characters were significantly different from chance [t(3050) = 0.62, p = 0.183, p = 0.372, p = 0.184, p = 0.00008; age, education level, p = 0.53; t(3123) = 1.15, p = 0.24, respectively; one sample t-test against having voted in the previous election, membership in a social club, 0.5]",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.15",
+    "df1": "3123",
+    "df2": null,
+    "p": "= .24",
+    "quote": "Standard Error (SE), Akaike Information Criterion (AIC). characters were significantly different from chance [t(3050) = 0.62, p = 0.183, p = 0.372, p = 0.184, p = 0.00008; age, education level, p = 0.53; t(3123) = 1.15, p = 0.24, respectively; one sample t-test against having voted in the previous election, membership in a social club, 0.5]",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.569",
+    "df1": "508",
+    "df2": null,
+    "p": "= 0.57",
+    "quote": "To explore in preference related to the race characteristics (t(508) = 0.569, p = 0.57; this relationship further we fitted a LME model that included Figure 4)",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": "0.061",
+    "df1": "255",
+    "df2": null,
+    "p": "= .002",
+    "quote": "Race and gender were encoded (r = 0.061, p = 0.002, partial correlation, n = 255 participants)",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.59",
+    "df1": "18",
+    "df2": null,
+    "p": "= 0.00207",
+    "quote": "Specifically, black respondents We designed a generative narrative survey in which showed an ingroup preference (t(18) = 3.59, p = 0.00207, power = 90.9%, we permuted distinct social characteristics from four distinct ingroup vs. outgroup; Paired samples t-test), while white respondents classes in many different interactive contexts to test simultaneously did not show a preference for either group (t(209) = 0.3945, several hypotheses",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "6.0",
+    "df1": null,
+    "df2": null,
+    "p": "= .69359",
+    "quote": "Explicit and implicit attitudes regarding gender, p = 0.69359, power = 6.0%; Paired samples t-test, Figure 6B)",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "0.522",
+    "n": "24",
+    "quote": "Race Asian 24 0.522 0.016 0.448 0.016 0.478 0.015 0.514 0.021 0.621 0.017 0.325 0.019 0.584 0.018 0.381 0.024",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.448",
+    "n": "24",
+    "quote": "Race Asian 24 0.522 0.016 0.448 0.016 0.478 0.015 0.514 0.021 0.621 0.017 0.325 0.019 0.584 0.018 0.381 0.024",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.478",
+    "n": "24",
+    "quote": "Race Asian 24 0.522 0.016 0.448 0.016 0.478 0.015 0.514 0.021 0.621 0.017 0.325 0.019 0.584 0.018 0.381 0.024",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.514",
+    "n": "24",
+    "quote": "Race Asian 24 0.522 0.016 0.448 0.016 0.478 0.015 0.514 0.021 0.621 0.017 0.325 0.019 0.584 0.018 0.381 0.024",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.621",
+    "n": "24",
+    "quote": "Race Asian 24 0.522 0.016 0.448 0.016 0.478 0.015 0.514 0.021 0.621 0.017 0.325 0.019 0.584 0.018 0.381 0.024",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.325",
+    "n": "24",
+    "quote": "Race Asian 24 0.522 0.016 0.448 0.016 0.478 0.015 0.514 0.021 0.621 0.017 0.325 0.019 0.584 0.018 0.381 0.024",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.584",
+    "n": "24",
+    "quote": "Race Asian 24 0.522 0.016 0.448 0.016 0.478 0.015 0.514 0.021 0.621 0.017 0.325 0.019 0.584 0.018 0.381 0.024",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.381",
+    "n": "24",
+    "quote": "Race Asian 24 0.522 0.016 0.448 0.016 0.478 0.015 0.514 0.021 0.621 0.017 0.325 0.019 0.584 0.018 0.381 0.024",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.547",
+    "n": "11",
+    "quote": "Hispanic 11 0.547 0.023 0.416 0.022 0.500 0.035 0.467 0.037 0.666 0.036 0.307 0.031 0.588 0.029 0.367 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.416",
+    "n": "11",
+    "quote": "Hispanic 11 0.547 0.023 0.416 0.022 0.500 0.035 0.467 0.037 0.666 0.036 0.307 0.031 0.588 0.029 0.367 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.500",
+    "n": "11",
+    "quote": "Hispanic 11 0.547 0.023 0.416 0.022 0.500 0.035 0.467 0.037 0.666 0.036 0.307 0.031 0.588 0.029 0.367 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.035",
+    "n": "11",
+    "quote": "Hispanic 11 0.547 0.023 0.416 0.022 0.500 0.035 0.467 0.037 0.666 0.036 0.307 0.031 0.588 0.029 0.367 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.467",
+    "n": "11",
+    "quote": "Hispanic 11 0.547 0.023 0.416 0.022 0.500 0.035 0.467 0.037 0.666 0.036 0.307 0.031 0.588 0.029 0.367 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.037",
+    "n": "11",
+    "quote": "Hispanic 11 0.547 0.023 0.416 0.022 0.500 0.035 0.467 0.037 0.666 0.036 0.307 0.031 0.588 0.029 0.367 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.666",
+    "n": "11",
+    "quote": "Hispanic 11 0.547 0.023 0.416 0.022 0.500 0.035 0.467 0.037 0.666 0.036 0.307 0.031 0.588 0.029 0.367 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.036",
+    "n": "11",
+    "quote": "Hispanic 11 0.547 0.023 0.416 0.022 0.500 0.035 0.467 0.037 0.666 0.036 0.307 0.031 0.588 0.029 0.367 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.307",
+    "n": "11",
+    "quote": "Hispanic 11 0.547 0.023 0.416 0.022 0.500 0.035 0.467 0.037 0.666 0.036 0.307 0.031 0.588 0.029 0.367 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.031",
+    "n": "11",
+    "quote": "Hispanic 11 0.547 0.023 0.416 0.022 0.500 0.035 0.467 0.037 0.666 0.036 0.307 0.031 0.588 0.029 0.367 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.588",
+    "n": "11",
+    "quote": "Hispanic 11 0.547 0.023 0.416 0.022 0.500 0.035 0.467 0.037 0.666 0.036 0.307 0.031 0.588 0.029 0.367 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.029",
+    "n": "11",
+    "quote": "Hispanic 11 0.547 0.023 0.416 0.022 0.500 0.035 0.467 0.037 0.666 0.036 0.307 0.031 0.588 0.029 0.367 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.367",
+    "n": "11",
+    "quote": "Hispanic 11 0.547 0.023 0.416 0.022 0.500 0.035 0.467 0.037 0.666 0.036 0.307 0.031 0.588 0.029 0.367 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.026",
+    "n": "11",
+    "quote": "Hispanic 11 0.547 0.023 0.416 0.022 0.500 0.035 0.467 0.037 0.666 0.036 0.307 0.031 0.588 0.029 0.367 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.548",
+    "n": "20",
+    "quote": "Black 20 0.548 0.020 0.447 0.019 0.422 0.023 0.590 0.029 0.593 0.024 0.368 0.026 0.572 0.022 0.421 0.027",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.447",
+    "n": "20",
+    "quote": "Black 20 0.548 0.020 0.447 0.019 0.422 0.023 0.590 0.029 0.593 0.024 0.368 0.026 0.572 0.022 0.421 0.027",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.422",
+    "n": "20",
+    "quote": "Black 20 0.548 0.020 0.447 0.019 0.422 0.023 0.590 0.029 0.593 0.024 0.368 0.026 0.572 0.022 0.421 0.027",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.590",
+    "n": "20",
+    "quote": "Black 20 0.548 0.020 0.447 0.019 0.422 0.023 0.590 0.029 0.593 0.024 0.368 0.026 0.572 0.022 0.421 0.027",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.593",
+    "n": "20",
+    "quote": "Black 20 0.548 0.020 0.447 0.019 0.422 0.023 0.590 0.029 0.593 0.024 0.368 0.026 0.572 0.022 0.421 0.027",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.368",
+    "n": "20",
+    "quote": "Black 20 0.548 0.020 0.447 0.019 0.422 0.023 0.590 0.029 0.593 0.024 0.368 0.026 0.572 0.022 0.421 0.027",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.572",
+    "n": "20",
+    "quote": "Black 20 0.548 0.020 0.447 0.019 0.422 0.023 0.590 0.029 0.593 0.024 0.368 0.026 0.572 0.022 0.421 0.027",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.421",
+    "n": "20",
+    "quote": "Black 20 0.548 0.020 0.447 0.019 0.422 0.023 0.590 0.029 0.593 0.024 0.368 0.026 0.572 0.022 0.421 0.027",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.532",
+    "n": "211",
+    "quote": "White 211 0.532 0.006 0.478 0.005 0.514 0.007 0.510 0.009 0.635 0.007 0.363 0.007 0.598 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.478",
+    "n": "211",
+    "quote": "White 211 0.532 0.006 0.478 0.005 0.514 0.007 0.510 0.009 0.635 0.007 0.363 0.007 0.598 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.514",
+    "n": "211",
+    "quote": "White 211 0.532 0.006 0.478 0.005 0.514 0.007 0.510 0.009 0.635 0.007 0.363 0.007 0.598 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.510",
+    "n": "211",
+    "quote": "White 211 0.532 0.006 0.478 0.005 0.514 0.007 0.510 0.009 0.635 0.007 0.363 0.007 0.598 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.635",
+    "n": "211",
+    "quote": "White 211 0.532 0.006 0.478 0.005 0.514 0.007 0.510 0.009 0.635 0.007 0.363 0.007 0.598 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.363",
+    "n": "211",
+    "quote": "White 211 0.532 0.006 0.478 0.005 0.514 0.007 0.510 0.009 0.635 0.007 0.363 0.007 0.598 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.598",
+    "n": "211",
+    "quote": "White 211 0.532 0.006 0.478 0.005 0.514 0.007 0.510 0.009 0.635 0.007 0.363 0.007 0.598 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.414",
+    "n": "211",
+    "quote": "White 211 0.532 0.006 0.478 0.005 0.514 0.007 0.510 0.009 0.635 0.007 0.363 0.007 0.598 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.578",
+    "n": "3",
+    "quote": "Gender Other 3 0.577 0.033 0.436 0.069 0.376 0.064 0.636 0.080 0.605 0.062 0.400 0.044 0.578 0.028 0.473 0.064",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.436",
+    "n": "3",
+    "quote": "Gender Other 3 0.577 0.033 0.436 0.069 0.376 0.064 0.636 0.080 0.605 0.062 0.400 0.044 0.578 0.028 0.473 0.064",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.376",
+    "n": "3",
+    "quote": "Gender Other 3 0.577 0.033 0.436 0.069 0.376 0.064 0.636 0.080 0.605 0.062 0.400 0.044 0.578 0.028 0.473 0.064",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.636",
+    "n": "3",
+    "quote": "Gender Other 3 0.577 0.033 0.436 0.069 0.376 0.064 0.636 0.080 0.605 0.062 0.400 0.044 0.578 0.028 0.473 0.064",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.605",
+    "n": "3",
+    "quote": "Gender Other 3 0.577 0.033 0.436 0.069 0.376 0.064 0.636 0.080 0.605 0.062 0.400 0.044 0.578 0.028 0.473 0.064",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.400",
+    "n": "3",
+    "quote": "Gender Other 3 0.577 0.033 0.436 0.069 0.376 0.064 0.636 0.080 0.605 0.062 0.400 0.044 0.578 0.028 0.473 0.064",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.578",
+    "n": "3",
+    "quote": "Gender Other 3 0.577 0.033 0.436 0.069 0.376 0.064 0.636 0.080 0.605 0.062 0.400 0.044 0.578 0.028 0.473 0.064",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.473",
+    "n": "3",
+    "quote": "Gender Other 3 0.577 0.033 0.436 0.069 0.376 0.064 0.636 0.080 0.605 0.062 0.400 0.044 0.578 0.028 0.473 0.064",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.528",
+    "n": "138",
+    "quote": "Male 138 0.528 0.008 0.475 0.007 0.516 0.008 0.496 0.011 0.636 0.009 0.359 0.009 0.598 0.009 0.408 0.010",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.475",
+    "n": "138",
+    "quote": "Male 138 0.528 0.008 0.475 0.007 0.516 0.008 0.496 0.011 0.636 0.009 0.359 0.009 0.598 0.009 0.408 0.010",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.516",
+    "n": "138",
+    "quote": "Male 138 0.528 0.008 0.475 0.007 0.516 0.008 0.496 0.011 0.636 0.009 0.359 0.009 0.598 0.009 0.408 0.010",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.008",
+    "n": "138",
+    "quote": "Male 138 0.528 0.008 0.475 0.007 0.516 0.008 0.496 0.011 0.636 0.009 0.359 0.009 0.598 0.009 0.408 0.010",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.496",
+    "n": "138",
+    "quote": "Male 138 0.528 0.008 0.475 0.007 0.516 0.008 0.496 0.011 0.636 0.009 0.359 0.009 0.598 0.009 0.408 0.010",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.008",
+    "n": "138",
+    "quote": "Male 138 0.528 0.008 0.475 0.007 0.516 0.008 0.496 0.011 0.636 0.009 0.359 0.009 0.598 0.009 0.408 0.010",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.636",
+    "n": "138",
+    "quote": "Male 138 0.528 0.008 0.475 0.007 0.516 0.008 0.496 0.011 0.636 0.009 0.359 0.009 0.598 0.009 0.408 0.010",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.009",
+    "n": "138",
+    "quote": "Male 138 0.528 0.008 0.475 0.007 0.516 0.008 0.496 0.011 0.636 0.009 0.359 0.009 0.598 0.009 0.408 0.010",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.359",
+    "n": "138",
+    "quote": "Male 138 0.528 0.008 0.475 0.007 0.516 0.008 0.496 0.011 0.636 0.009 0.359 0.009 0.598 0.009 0.408 0.010",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.009",
+    "n": "138",
+    "quote": "Male 138 0.528 0.008 0.475 0.007 0.516 0.008 0.496 0.011 0.636 0.009 0.359 0.009 0.598 0.009 0.408 0.010",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.598",
+    "n": "138",
+    "quote": "Male 138 0.528 0.008 0.475 0.007 0.516 0.008 0.496 0.011 0.636 0.009 0.359 0.009 0.598 0.009 0.408 0.010",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.009",
+    "n": "138",
+    "quote": "Male 138 0.528 0.008 0.475 0.007 0.516 0.008 0.496 0.011 0.636 0.009 0.359 0.009 0.598 0.009 0.408 0.010",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.408",
+    "n": "138",
+    "quote": "Male 138 0.528 0.008 0.475 0.007 0.516 0.008 0.496 0.011 0.636 0.009 0.359 0.009 0.598 0.009 0.408 0.010",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.010",
+    "n": "138",
+    "quote": "Male 138 0.528 0.008 0.475 0.007 0.516 0.008 0.496 0.011 0.636 0.009 0.359 0.009 0.598 0.009 0.408 0.010",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.522",
+    "n": "74",
+    "quote": "House Income Q1 74 0.522 0.011 0.474 0.009 0.509 0.012 0.507 0.015 0.610 0.012 0.371 0.012 0.572 0.011 0.428 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.474",
+    "n": "74",
+    "quote": "House Income Q1 74 0.522 0.011 0.474 0.009 0.509 0.012 0.507 0.015 0.610 0.012 0.371 0.012 0.572 0.011 0.428 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.509",
+    "n": "74",
+    "quote": "House Income Q1 74 0.522 0.011 0.474 0.009 0.509 0.012 0.507 0.015 0.610 0.012 0.371 0.012 0.572 0.011 0.428 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.507",
+    "n": "74",
+    "quote": "House Income Q1 74 0.522 0.011 0.474 0.009 0.509 0.012 0.507 0.015 0.610 0.012 0.371 0.012 0.572 0.011 0.428 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.610",
+    "n": "74",
+    "quote": "House Income Q1 74 0.522 0.011 0.474 0.009 0.509 0.012 0.507 0.015 0.610 0.012 0.371 0.012 0.572 0.011 0.428 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.371",
+    "n": "74",
+    "quote": "House Income Q1 74 0.522 0.011 0.474 0.009 0.509 0.012 0.507 0.015 0.610 0.012 0.371 0.012 0.572 0.011 0.428 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.572",
+    "n": "74",
+    "quote": "House Income Q1 74 0.522 0.011 0.474 0.009 0.509 0.012 0.507 0.015 0.610 0.012 0.371 0.012 0.572 0.011 0.428 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.428",
+    "n": "74",
+    "quote": "House Income Q1 74 0.522 0.011 0.474 0.009 0.509 0.012 0.507 0.015 0.610 0.012 0.371 0.012 0.572 0.011 0.428 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.538",
+    "n": "46",
+    "quote": "Q3 46 0.538 0.012 0.469 0.012 0.479 0.014 0.550 0.017 0.624 0.014 0.347 0.015 0.598 0.014 0.405 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.469",
+    "n": "46",
+    "quote": "Q3 46 0.538 0.012 0.469 0.012 0.479 0.014 0.550 0.017 0.624 0.014 0.347 0.015 0.598 0.014 0.405 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.479",
+    "n": "46",
+    "quote": "Q3 46 0.538 0.012 0.469 0.012 0.479 0.014 0.550 0.017 0.624 0.014 0.347 0.015 0.598 0.014 0.405 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.624",
+    "n": "46",
+    "quote": "Q3 46 0.538 0.012 0.469 0.012 0.479 0.014 0.550 0.017 0.624 0.014 0.347 0.015 0.598 0.014 0.405 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.347",
+    "n": "46",
+    "quote": "Q3 46 0.538 0.012 0.469 0.012 0.479 0.014 0.550 0.017 0.624 0.014 0.347 0.015 0.598 0.014 0.405 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.598",
+    "n": "46",
+    "quote": "Q3 46 0.538 0.012 0.469 0.012 0.479 0.014 0.550 0.017 0.624 0.014 0.347 0.015 0.598 0.014 0.405 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.405",
+    "n": "46",
+    "quote": "Q3 46 0.538 0.012 0.469 0.012 0.479 0.014 0.550 0.017 0.624 0.014 0.347 0.015 0.598 0.014 0.405 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.519",
+    "n": "29",
+    "quote": "Q4 29 0.519 0.015 0.480 0.016 0.524 0.015 0.469 0.025 0.647 0.023 0.349 0.019 0.622 0.020 0.372 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.480",
+    "n": "29",
+    "quote": "Q4 29 0.519 0.015 0.480 0.016 0.524 0.015 0.469 0.025 0.647 0.023 0.349 0.019 0.622 0.020 0.372 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.524",
+    "n": "29",
+    "quote": "Q4 29 0.519 0.015 0.480 0.016 0.524 0.015 0.469 0.025 0.647 0.023 0.349 0.019 0.622 0.020 0.372 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.469",
+    "n": "29",
+    "quote": "Q4 29 0.519 0.015 0.480 0.016 0.524 0.015 0.469 0.025 0.647 0.023 0.349 0.019 0.622 0.020 0.372 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.647",
+    "n": "29",
+    "quote": "Q4 29 0.519 0.015 0.480 0.016 0.524 0.015 0.469 0.025 0.647 0.023 0.349 0.019 0.622 0.020 0.372 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.349",
+    "n": "29",
+    "quote": "Q4 29 0.519 0.015 0.480 0.016 0.524 0.015 0.469 0.025 0.647 0.023 0.349 0.019 0.622 0.020 0.372 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.622",
+    "n": "29",
+    "quote": "Q4 29 0.519 0.015 0.480 0.016 0.524 0.015 0.469 0.025 0.647 0.023 0.349 0.019 0.622 0.020 0.372 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.372",
+    "n": "29",
+    "quote": "Q4 29 0.519 0.015 0.480 0.016 0.524 0.015 0.469 0.025 0.647 0.023 0.349 0.019 0.622 0.020 0.372 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.534",
+    "n": "197",
+    "quote": "In Club No 197 0.534 0.006 0.474 0.006 0.509 0.007 0.515 0.009 0.638 0.008 0.361 0.007 0.593 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.474",
+    "n": "197",
+    "quote": "In Club No 197 0.534 0.006 0.474 0.006 0.509 0.007 0.515 0.009 0.638 0.008 0.361 0.007 0.593 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.509",
+    "n": "197",
+    "quote": "In Club No 197 0.534 0.006 0.474 0.006 0.509 0.007 0.515 0.009 0.638 0.008 0.361 0.007 0.593 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.515",
+    "n": "197",
+    "quote": "In Club No 197 0.534 0.006 0.474 0.006 0.509 0.007 0.515 0.009 0.638 0.008 0.361 0.007 0.593 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.638",
+    "n": "197",
+    "quote": "In Club No 197 0.534 0.006 0.474 0.006 0.509 0.007 0.515 0.009 0.638 0.008 0.361 0.007 0.593 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.361",
+    "n": "197",
+    "quote": "In Club No 197 0.534 0.006 0.474 0.006 0.509 0.007 0.515 0.009 0.638 0.008 0.361 0.007 0.593 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.593",
+    "n": "197",
+    "quote": "In Club No 197 0.534 0.006 0.474 0.006 0.509 0.007 0.515 0.009 0.638 0.008 0.361 0.007 0.593 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.414",
+    "n": "197",
+    "quote": "In Club No 197 0.534 0.006 0.474 0.006 0.509 0.007 0.515 0.009 0.638 0.008 0.361 0.007 0.593 0.007 0.414 0.008",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.566",
+    "n": "39",
+    "quote": "Politics Liberal 39 0.566 0.013 0.480 0.014 0.488 0.017 0.576 0.017 0.665 0.016 0.364 0.016 0.578 0.019 0.470 0.015",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.480",
+    "n": "39",
+    "quote": "Politics Liberal 39 0.566 0.013 0.480 0.014 0.488 0.017 0.576 0.017 0.665 0.016 0.364 0.016 0.578 0.019 0.470 0.015",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.488",
+    "n": "39",
+    "quote": "Politics Liberal 39 0.566 0.013 0.480 0.014 0.488 0.017 0.576 0.017 0.665 0.016 0.364 0.016 0.578 0.019 0.470 0.015",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.576",
+    "n": "39",
+    "quote": "Politics Liberal 39 0.566 0.013 0.480 0.014 0.488 0.017 0.576 0.017 0.665 0.016 0.364 0.016 0.578 0.019 0.470 0.015",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.665",
+    "n": "39",
+    "quote": "Politics Liberal 39 0.566 0.013 0.480 0.014 0.488 0.017 0.576 0.017 0.665 0.016 0.364 0.016 0.578 0.019 0.470 0.015",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.364",
+    "n": "39",
+    "quote": "Politics Liberal 39 0.566 0.013 0.480 0.014 0.488 0.017 0.576 0.017 0.665 0.016 0.364 0.016 0.578 0.019 0.470 0.015",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.578",
+    "n": "39",
+    "quote": "Politics Liberal 39 0.566 0.013 0.480 0.014 0.488 0.017 0.576 0.017 0.665 0.016 0.364 0.016 0.578 0.019 0.470 0.015",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.470",
+    "n": "39",
+    "quote": "Politics Liberal 39 0.566 0.013 0.480 0.014 0.488 0.017 0.576 0.017 0.665 0.016 0.364 0.016 0.578 0.019 0.470 0.015",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.540",
+    "n": "36",
+    "quote": "4 36 0.540 0.015 0.460 0.012 0.482 0.016 0.541 0.020 0.614 0.016 0.371 0.019 0.592 0.015 0.403 0.020",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.460",
+    "n": "36",
+    "quote": "4 36 0.540 0.015 0.460 0.012 0.482 0.016 0.541 0.020 0.614 0.016 0.371 0.019 0.592 0.015 0.403 0.020",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.482",
+    "n": "36",
+    "quote": "4 36 0.540 0.015 0.460 0.012 0.482 0.016 0.541 0.020 0.614 0.016 0.371 0.019 0.592 0.015 0.403 0.020",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.614",
+    "n": "36",
+    "quote": "4 36 0.540 0.015 0.460 0.012 0.482 0.016 0.541 0.020 0.614 0.016 0.371 0.019 0.592 0.015 0.403 0.020",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.371",
+    "n": "36",
+    "quote": "4 36 0.540 0.015 0.460 0.012 0.482 0.016 0.541 0.020 0.614 0.016 0.371 0.019 0.592 0.015 0.403 0.020",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.592",
+    "n": "36",
+    "quote": "4 36 0.540 0.015 0.460 0.012 0.482 0.016 0.541 0.020 0.614 0.016 0.371 0.019 0.592 0.015 0.403 0.020",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.403",
+    "n": "36",
+    "quote": "4 36 0.540 0.015 0.460 0.012 0.482 0.016 0.541 0.020 0.614 0.016 0.371 0.019 0.592 0.015 0.403 0.020",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.504",
+    "n": "30",
+    "quote": "6 30 0.504 0.014 0.477 0.014 0.512 0.017 0.468 0.021 0.615 0.015 0.355 0.017 0.611 0.014 0.368 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.477",
+    "n": "30",
+    "quote": "6 30 0.504 0.014 0.477 0.014 0.512 0.017 0.468 0.021 0.615 0.015 0.355 0.017 0.611 0.014 0.368 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.512",
+    "n": "30",
+    "quote": "6 30 0.504 0.014 0.477 0.014 0.512 0.017 0.468 0.021 0.615 0.015 0.355 0.017 0.611 0.014 0.368 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.468",
+    "n": "30",
+    "quote": "6 30 0.504 0.014 0.477 0.014 0.512 0.017 0.468 0.021 0.615 0.015 0.355 0.017 0.611 0.014 0.368 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.615",
+    "n": "30",
+    "quote": "6 30 0.504 0.014 0.477 0.014 0.512 0.017 0.468 0.021 0.615 0.015 0.355 0.017 0.611 0.014 0.368 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.355",
+    "n": "30",
+    "quote": "6 30 0.504 0.014 0.477 0.014 0.512 0.017 0.468 0.021 0.615 0.015 0.355 0.017 0.611 0.014 0.368 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.611",
+    "n": "30",
+    "quote": "6 30 0.504 0.014 0.477 0.014 0.512 0.017 0.468 0.021 0.615 0.015 0.355 0.017 0.611 0.014 0.368 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.368",
+    "n": "30",
+    "quote": "6 30 0.504 0.014 0.477 0.014 0.512 0.017 0.468 0.021 0.615 0.015 0.355 0.017 0.611 0.014 0.368 0.019",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.486",
+    "n": "15",
+    "quote": "Conservative 15 0.486 0.023 0.485 0.025 0.565 0.020 0.394 0.037 0.603 0.029 0.353 0.038 0.617 0.026 0.374 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.485",
+    "n": "15",
+    "quote": "Conservative 15 0.486 0.023 0.485 0.025 0.565 0.020 0.394 0.037 0.603 0.029 0.353 0.038 0.617 0.026 0.374 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.565",
+    "n": "15",
+    "quote": "Conservative 15 0.486 0.023 0.485 0.025 0.565 0.020 0.394 0.037 0.603 0.029 0.353 0.038 0.617 0.026 0.374 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.394",
+    "n": "15",
+    "quote": "Conservative 15 0.486 0.023 0.485 0.025 0.565 0.020 0.394 0.037 0.603 0.029 0.353 0.038 0.617 0.026 0.374 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.603",
+    "n": "15",
+    "quote": "Conservative 15 0.486 0.023 0.485 0.025 0.565 0.020 0.394 0.037 0.603 0.029 0.353 0.038 0.617 0.026 0.374 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.353",
+    "n": "15",
+    "quote": "Conservative 15 0.486 0.023 0.485 0.025 0.565 0.020 0.394 0.037 0.603 0.029 0.353 0.038 0.617 0.026 0.374 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.617",
+    "n": "15",
+    "quote": "Conservative 15 0.486 0.023 0.485 0.025 0.565 0.020 0.394 0.037 0.603 0.029 0.353 0.038 0.617 0.026 0.374 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.374",
+    "n": "15",
+    "quote": "Conservative 15 0.486 0.023 0.485 0.025 0.565 0.020 0.394 0.037 0.603 0.029 0.353 0.038 0.617 0.026 0.374 0.026",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.528",
+    "n": "23",
+    "quote": "Voted No 23 0.528 0.016 0.481 0.015 0.531 0.014 0.476 0.024 0.637 0.022 0.356 0.024 0.630 0.018 0.390 0.029",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.481",
+    "n": "23",
+    "quote": "Voted No 23 0.528 0.016 0.481 0.015 0.531 0.014 0.476 0.024 0.637 0.022 0.356 0.024 0.630 0.018 0.390 0.029",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.531",
+    "n": "23",
+    "quote": "Voted No 23 0.528 0.016 0.481 0.015 0.531 0.014 0.476 0.024 0.637 0.022 0.356 0.024 0.630 0.018 0.390 0.029",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.476",
+    "n": "23",
+    "quote": "Voted No 23 0.528 0.016 0.481 0.015 0.531 0.014 0.476 0.024 0.637 0.022 0.356 0.024 0.630 0.018 0.390 0.029",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.637",
+    "n": "23",
+    "quote": "Voted No 23 0.528 0.016 0.481 0.015 0.531 0.014 0.476 0.024 0.637 0.022 0.356 0.024 0.630 0.018 0.390 0.029",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.356",
+    "n": "23",
+    "quote": "Voted No 23 0.528 0.016 0.481 0.015 0.531 0.014 0.476 0.024 0.637 0.022 0.356 0.024 0.630 0.018 0.390 0.029",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.630",
+    "n": "23",
+    "quote": "Voted No 23 0.528 0.016 0.481 0.015 0.531 0.014 0.476 0.024 0.637 0.022 0.356 0.024 0.630 0.018 0.390 0.029",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.390",
+    "n": "23",
+    "quote": "Voted No 23 0.528 0.016 0.481 0.015 0.531 0.014 0.476 0.024 0.637 0.022 0.356 0.024 0.630 0.018 0.390 0.029",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.522",
+    "n": "34",
+    "quote": "Education High school 34 0.522 0.015 0.452 0.011 0.509 0.018 0.490 0.024 0.611 0.016 0.355 0.017 0.563 0.018 0.402 0.017",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.452",
+    "n": "34",
+    "quote": "Education High school 34 0.522 0.015 0.452 0.011 0.509 0.018 0.490 0.024 0.611 0.016 0.355 0.017 0.563 0.018 0.402 0.017",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.509",
+    "n": "34",
+    "quote": "Education High school 34 0.522 0.015 0.452 0.011 0.509 0.018 0.490 0.024 0.611 0.016 0.355 0.017 0.563 0.018 0.402 0.017",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.490",
+    "n": "34",
+    "quote": "Education High school 34 0.522 0.015 0.452 0.011 0.509 0.018 0.490 0.024 0.611 0.016 0.355 0.017 0.563 0.018 0.402 0.017",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.611",
+    "n": "34",
+    "quote": "Education High school 34 0.522 0.015 0.452 0.011 0.509 0.018 0.490 0.024 0.611 0.016 0.355 0.017 0.563 0.018 0.402 0.017",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.355",
+    "n": "34",
+    "quote": "Education High school 34 0.522 0.015 0.452 0.011 0.509 0.018 0.490 0.024 0.611 0.016 0.355 0.017 0.563 0.018 0.402 0.017",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.563",
+    "n": "34",
+    "quote": "Education High school 34 0.522 0.015 0.452 0.011 0.509 0.018 0.490 0.024 0.611 0.016 0.355 0.017 0.563 0.018 0.402 0.017",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.402",
+    "n": "34",
+    "quote": "Education High school 34 0.522 0.015 0.452 0.011 0.509 0.018 0.490 0.024 0.611 0.016 0.355 0.017 0.563 0.018 0.402 0.017",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.689",
+    "n": "1",
+    "quote": "Technical C. 1 0.689 0.000 0.458 0.000 0.624 0.000 0.553 0.000 0.659 0.000 0.459 0.000 0.609 0.000 0.524 0.000",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.458",
+    "n": "1",
+    "quote": "Technical C. 1 0.689 0.000 0.458 0.000 0.624 0.000 0.553 0.000 0.659 0.000 0.459 0.000 0.609 0.000 0.524 0.000",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.624",
+    "n": "1",
+    "quote": "Technical C. 1 0.689 0.000 0.458 0.000 0.624 0.000 0.553 0.000 0.659 0.000 0.459 0.000 0.609 0.000 0.524 0.000",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.553",
+    "n": "1",
+    "quote": "Technical C. 1 0.689 0.000 0.458 0.000 0.624 0.000 0.553 0.000 0.659 0.000 0.459 0.000 0.609 0.000 0.524 0.000",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.659",
+    "n": "1",
+    "quote": "Technical C. 1 0.689 0.000 0.458 0.000 0.624 0.000 0.553 0.000 0.659 0.000 0.459 0.000 0.609 0.000 0.524 0.000",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.459",
+    "n": "1",
+    "quote": "Technical C. 1 0.689 0.000 0.458 0.000 0.624 0.000 0.553 0.000 0.659 0.000 0.459 0.000 0.609 0.000 0.524 0.000",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.609",
+    "n": "1",
+    "quote": "Technical C. 1 0.689 0.000 0.458 0.000 0.624 0.000 0.553 0.000 0.659 0.000 0.459 0.000 0.609 0.000 0.524 0.000",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.524",
+    "n": "1",
+    "quote": "Technical C. 1 0.689 0.000 0.458 0.000 0.624 0.000 0.553 0.000 0.659 0.000 0.459 0.000 0.609 0.000 0.524 0.000",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.536",
+    "n": "88",
+    "quote": "Some C. 88 0.536 0.010 0.482 0.009 0.505 0.010 0.525 0.012 0.645 0.012 0.361 0.012 0.608 0.011 0.417 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.482",
+    "n": "88",
+    "quote": "Some C. 88 0.536 0.010 0.482 0.009 0.505 0.010 0.525 0.012 0.645 0.012 0.361 0.012 0.608 0.011 0.417 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.505",
+    "n": "88",
+    "quote": "Some C. 88 0.536 0.010 0.482 0.009 0.505 0.010 0.525 0.012 0.645 0.012 0.361 0.012 0.608 0.011 0.417 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.525",
+    "n": "88",
+    "quote": "Some C. 88 0.536 0.010 0.482 0.009 0.505 0.010 0.525 0.012 0.645 0.012 0.361 0.012 0.608 0.011 0.417 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.645",
+    "n": "88",
+    "quote": "Some C. 88 0.536 0.010 0.482 0.009 0.505 0.010 0.525 0.012 0.645 0.012 0.361 0.012 0.608 0.011 0.417 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.361",
+    "n": "88",
+    "quote": "Some C. 88 0.536 0.010 0.482 0.009 0.505 0.010 0.525 0.012 0.645 0.012 0.361 0.012 0.608 0.011 0.417 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.608",
+    "n": "88",
+    "quote": "Some C. 88 0.536 0.010 0.482 0.009 0.505 0.010 0.525 0.012 0.645 0.012 0.361 0.012 0.608 0.011 0.417 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.417",
+    "n": "88",
+    "quote": "Some C. 88 0.536 0.010 0.482 0.009 0.505 0.010 0.525 0.012 0.645 0.012 0.361 0.012 0.608 0.011 0.417 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.528",
+    "n": "101",
+    "quote": "Bachelor 101 0.528 0.008 0.468 0.007 0.501 0.010 0.510 0.013 0.626 0.010 0.354 0.009 0.590 0.010 0.409 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.468",
+    "n": "101",
+    "quote": "Bachelor 101 0.528 0.008 0.468 0.007 0.501 0.010 0.510 0.013 0.626 0.010 0.354 0.009 0.590 0.010 0.409 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.501",
+    "n": "101",
+    "quote": "Bachelor 101 0.528 0.008 0.468 0.007 0.501 0.010 0.510 0.013 0.626 0.010 0.354 0.009 0.590 0.010 0.409 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.010",
+    "n": "101",
+    "quote": "Bachelor 101 0.528 0.008 0.468 0.007 0.501 0.010 0.510 0.013 0.626 0.010 0.354 0.009 0.590 0.010 0.409 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.510",
+    "n": "101",
+    "quote": "Bachelor 101 0.528 0.008 0.468 0.007 0.501 0.010 0.510 0.013 0.626 0.010 0.354 0.009 0.590 0.010 0.409 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.013",
+    "n": "101",
+    "quote": "Bachelor 101 0.528 0.008 0.468 0.007 0.501 0.010 0.510 0.013 0.626 0.010 0.354 0.009 0.590 0.010 0.409 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.590",
+    "n": "101",
+    "quote": "Bachelor 101 0.528 0.008 0.468 0.007 0.501 0.010 0.510 0.013 0.626 0.010 0.354 0.009 0.590 0.010 0.409 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.010",
+    "n": "101",
+    "quote": "Bachelor 101 0.528 0.008 0.468 0.007 0.501 0.010 0.510 0.013 0.626 0.010 0.354 0.009 0.590 0.010 0.409 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.409",
+    "n": "101",
+    "quote": "Bachelor 101 0.528 0.008 0.468 0.007 0.501 0.010 0.510 0.013 0.626 0.010 0.354 0.009 0.590 0.010 0.409 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.012",
+    "n": "101",
+    "quote": "Bachelor 101 0.528 0.008 0.468 0.007 0.501 0.010 0.510 0.013 0.626 0.010 0.354 0.009 0.590 0.010 0.409 0.012",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.541",
+    "n": "31",
+    "quote": "Graduate S. 31 0.541 0.016 0.476 0.015 0.504 0.018 0.511 0.025 0.623 0.019 0.379 0.020 0.605 0.015 0.403 0.021",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.476",
+    "n": "31",
+    "quote": "Graduate S. 31 0.541 0.016 0.476 0.015 0.504 0.018 0.511 0.025 0.623 0.019 0.379 0.020 0.605 0.015 0.403 0.021",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.504",
+    "n": "31",
+    "quote": "Graduate S. 31 0.541 0.016 0.476 0.015 0.504 0.018 0.511 0.025 0.623 0.019 0.379 0.020 0.605 0.015 0.403 0.021",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.016",
+    "n": "31",
+    "quote": "Graduate S. 31 0.541 0.016 0.476 0.015 0.504 0.018 0.511 0.025 0.623 0.019 0.379 0.020 0.605 0.015 0.403 0.021",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.511",
+    "n": "31",
+    "quote": "Graduate S. 31 0.541 0.016 0.476 0.015 0.504 0.018 0.511 0.025 0.623 0.019 0.379 0.020 0.605 0.015 0.403 0.021",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.018",
+    "n": "31",
+    "quote": "Graduate S. 31 0.541 0.016 0.476 0.015 0.504 0.018 0.511 0.025 0.623 0.019 0.379 0.020 0.605 0.015 0.403 0.021",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.623",
+    "n": "31",
+    "quote": "Graduate S. 31 0.541 0.016 0.476 0.015 0.504 0.018 0.511 0.025 0.623 0.019 0.379 0.020 0.605 0.015 0.403 0.021",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.019",
+    "n": "31",
+    "quote": "Graduate S. 31 0.541 0.016 0.476 0.015 0.504 0.018 0.511 0.025 0.623 0.019 0.379 0.020 0.605 0.015 0.403 0.021",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.379",
+    "n": "31",
+    "quote": "Graduate S. 31 0.541 0.016 0.476 0.015 0.504 0.018 0.511 0.025 0.623 0.019 0.379 0.020 0.605 0.015 0.403 0.021",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.020",
+    "n": "31",
+    "quote": "Graduate S. 31 0.541 0.016 0.476 0.015 0.504 0.018 0.511 0.025 0.623 0.019 0.379 0.020 0.605 0.015 0.403 0.021",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.605",
+    "n": "31",
+    "quote": "Graduate S. 31 0.541 0.016 0.476 0.015 0.504 0.018 0.511 0.025 0.623 0.019 0.379 0.020 0.605 0.015 0.403 0.021",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.015",
+    "n": "31",
+    "quote": "Graduate S. 31 0.541 0.016 0.476 0.015 0.504 0.018 0.511 0.025 0.623 0.019 0.379 0.020 0.605 0.015 0.403 0.021",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.403",
+    "n": "31",
+    "quote": "Graduate S. 31 0.541 0.016 0.476 0.015 0.504 0.018 0.511 0.025 0.623 0.019 0.379 0.020 0.605 0.015 0.403 0.021",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.021",
+    "n": "31",
+    "quote": "Graduate S. 31 0.541 0.016 0.476 0.015 0.504 0.018 0.511 0.025 0.623 0.019 0.379 0.020 0.605 0.015 0.403 0.021",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.529",
+    "n": "78",
+    "quote": "Age bracket 18\u201339 78 0.529 0.011 0.465 0.010 0.499 0.011 0.502 0.016 0.630 0.013 0.353 0.011 0.594 0.013 0.407 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.465",
+    "n": "78",
+    "quote": "Age bracket 18\u201339 78 0.529 0.011 0.465 0.010 0.499 0.011 0.502 0.016 0.630 0.013 0.353 0.011 0.594 0.013 0.407 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.499",
+    "n": "78",
+    "quote": "Age bracket 18\u201339 78 0.529 0.011 0.465 0.010 0.499 0.011 0.502 0.016 0.630 0.013 0.353 0.011 0.594 0.013 0.407 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.502",
+    "n": "78",
+    "quote": "Age bracket 18\u201339 78 0.529 0.011 0.465 0.010 0.499 0.011 0.502 0.016 0.630 0.013 0.353 0.011 0.594 0.013 0.407 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.630",
+    "n": "78",
+    "quote": "Age bracket 18\u201339 78 0.529 0.011 0.465 0.010 0.499 0.011 0.502 0.016 0.630 0.013 0.353 0.011 0.594 0.013 0.407 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.353",
+    "n": "78",
+    "quote": "Age bracket 18\u201339 78 0.529 0.011 0.465 0.010 0.499 0.011 0.502 0.016 0.630 0.013 0.353 0.011 0.594 0.013 0.407 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.594",
+    "n": "78",
+    "quote": "Age bracket 18\u201339 78 0.529 0.011 0.465 0.010 0.499 0.011 0.502 0.016 0.630 0.013 0.353 0.011 0.594 0.013 0.407 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.407",
+    "n": "78",
+    "quote": "Age bracket 18\u201339 78 0.529 0.011 0.465 0.010 0.499 0.011 0.502 0.016 0.630 0.013 0.353 0.011 0.594 0.013 0.407 0.013",
+    "page_hint": 13
+   },
+   {
+    "kind": "mean",
+    "mean": "0.528",
+    "n": "19.536",
+    "quote": "Intercept 0.528 0.027 19.536 0",
+    "page_hint": 14
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "19.536",
+    "df1": null,
+    "df2": null,
+    "p": "= 0.000",
+    "quote": "Intercept 0.528 0.027 19.536 0",
+    "page_hint": 14
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-3.710",
+    "df1": null,
+    "df2": null,
+    "p": "= 0.0002",
+    "quote": "Politics \u22120.007 0.002 \u22123.710 0.0002",
+    "page_hint": 14
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "7.086",
+    "df1": null,
+    "df2": null,
+    "p": "= 1.43E-12",
+    "quote": "Gender 0.050 0.007 7.086 1.43E-12",
+    "page_hint": 14
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "7.366",
+    "df1": null,
+    "df2": null,
+    "p": "= 1.84E-13",
+    "quote": "Race 0.067 0.009 7.366 1.84E-13",
+    "page_hint": 14
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-17.564",
+    "df1": null,
+    "df2": null,
+    "p": "= 0",
+    "quote": "Emotion \u22120.160 0.009 \u221217.564 0",
+    "page_hint": 14
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-6.070",
+    "df1": null,
+    "df2": null,
+    "p": "= 1.30E-09",
+    "quote": "Dress \u22120.055 0.009 \u22126.070 1.30E-09",
+    "page_hint": 14
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-3.254",
+    "df1": null,
+    "df2": null,
+    "p": "= .001",
+    "quote": "Politics: Gender \u22120.006 0.002 \u22123.254 0.001",
+    "page_hint": 14
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-7.664",
+    "df1": null,
+    "df2": null,
+    "p": "= 1.89E-14",
+    "quote": "Politics: Race \u22120.018 0.002 \u22127.664 1.89E-14",
+    "page_hint": 14
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.943",
+    "df1": null,
+    "df2": null,
+    "p": "= .003",
+    "quote": "Politics: Emotion 0.007 0.002 2.943 0.003",
+    "page_hint": 14
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-4.346",
+    "df1": null,
+    "df2": null,
+    "p": "= 1.39E-05",
+    "quote": "Politics: Dress \u22120.010 0.002 \u22124.346 1.39E-05",
+    "page_hint": 14
+   }
+  ],
+  "s03": [
+   {
+    "kind": "mean",
+    "mean": "40.82",
+    "n": "297",
+    "quote": "Study 297 40.82 46.46 52.19 1.01 0.34 76.77 10.44 10.10 6.06 0.34 1.01 0.67",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "46.46",
+    "n": "297",
+    "quote": "Study 297 40.82 46.46 52.19 1.01 0.34 76.77 10.44 10.10 6.06 0.34 1.01 0.67",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "52.19",
+    "n": "297",
+    "quote": "Study 297 40.82 46.46 52.19 1.01 0.34 76.77 10.44 10.10 6.06 0.34 1.01 0.67",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "1.01",
+    "n": "297",
+    "quote": "Study 297 40.82 46.46 52.19 1.01 0.34 76.77 10.44 10.10 6.06 0.34 1.01 0.67",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "0.34",
+    "n": "297",
+    "quote": "Study 297 40.82 46.46 52.19 1.01 0.34 76.77 10.44 10.10 6.06 0.34 1.01 0.67",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "76.77",
+    "n": "297",
+    "quote": "Study 297 40.82 46.46 52.19 1.01 0.34 76.77 10.44 10.10 6.06 0.34 1.01 0.67",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "10.44",
+    "n": "297",
+    "quote": "Study 297 40.82 46.46 52.19 1.01 0.34 76.77 10.44 10.10 6.06 0.34 1.01 0.67",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "10.10",
+    "n": "297",
+    "quote": "Study 297 40.82 46.46 52.19 1.01 0.34 76.77 10.44 10.10 6.06 0.34 1.01 0.67",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "6.06",
+    "n": "297",
+    "quote": "Study 297 40.82 46.46 52.19 1.01 0.34 76.77 10.44 10.10 6.06 0.34 1.01 0.67",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "0.34",
+    "n": "297",
+    "quote": "Study 297 40.82 46.46 52.19 1.01 0.34 76.77 10.44 10.10 6.06 0.34 1.01 0.67",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "1.01",
+    "n": "297",
+    "quote": "Study 297 40.82 46.46 52.19 1.01 0.34 76.77 10.44 10.10 6.06 0.34 1.01 0.67",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "0.67",
+    "n": "297",
+    "quote": "Study 297 40.82 46.46 52.19 1.01 0.34 76.77 10.44 10.10 6.06 0.34 1.01 0.67",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "40.13",
+    "n": "48.84",
+    "quote": "Study 602 40.13 48.84 48.84 3.49 2.16 78.57 12.13 7.97 7.81 1.83 0.66 0.33",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "2.16",
+    "n": "78.57",
+    "quote": "Study 602 40.13 48.84 48.84 3.49 2.16 78.57 12.13 7.97 7.81 1.83 0.66 0.33",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "3.49",
+    "n": "12.13",
+    "quote": "Study 602 40.13 48.84 48.84 3.49 2.16 78.57 12.13 7.97 7.81 1.83 0.66 0.33",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "1.83",
+    "n": "0.66",
+    "quote": "Study 602 40.13 48.84 48.84 3.49 2.16 78.57 12.13 7.97 7.81 1.83 0.66 0.33",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "0.33",
+    "n": "7.97",
+    "quote": "Study 602 40.13 48.84 48.84 3.49 2.16 78.57 12.13 7.97 7.81 1.83 0.66 0.33",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "43.97",
+    "n": "588",
+    "quote": "Study 588 43.97 57.47 40.65 0.51 0.85 82.31 8.84 6.80 5.10 1.36 0.68 0.85",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "57.47",
+    "n": "588",
+    "quote": "Study 588 43.97 57.47 40.65 0.51 0.85 82.31 8.84 6.80 5.10 1.36 0.68 0.85",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "40.65",
+    "n": "588",
+    "quote": "Study 588 43.97 57.47 40.65 0.51 0.85 82.31 8.84 6.80 5.10 1.36 0.68 0.85",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "0.51",
+    "n": "588",
+    "quote": "Study 588 43.97 57.47 40.65 0.51 0.85 82.31 8.84 6.80 5.10 1.36 0.68 0.85",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "0.85",
+    "n": "588",
+    "quote": "Study 588 43.97 57.47 40.65 0.51 0.85 82.31 8.84 6.80 5.10 1.36 0.68 0.85",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "82.31",
+    "n": "588",
+    "quote": "Study 588 43.97 57.47 40.65 0.51 0.85 82.31 8.84 6.80 5.10 1.36 0.68 0.85",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "8.84",
+    "n": "588",
+    "quote": "Study 588 43.97 57.47 40.65 0.51 0.85 82.31 8.84 6.80 5.10 1.36 0.68 0.85",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "6.80",
+    "n": "588",
+    "quote": "Study 588 43.97 57.47 40.65 0.51 0.85 82.31 8.84 6.80 5.10 1.36 0.68 0.85",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "5.10",
+    "n": "588",
+    "quote": "Study 588 43.97 57.47 40.65 0.51 0.85 82.31 8.84 6.80 5.10 1.36 0.68 0.85",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "1.36",
+    "n": "588",
+    "quote": "Study 588 43.97 57.47 40.65 0.51 0.85 82.31 8.84 6.80 5.10 1.36 0.68 0.85",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "0.68",
+    "n": "588",
+    "quote": "Study 588 43.97 57.47 40.65 0.51 0.85 82.31 8.84 6.80 5.10 1.36 0.68 0.85",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "0.85",
+    "n": "588",
+    "quote": "Study 588 43.97 57.47 40.65 0.51 0.85 82.31 8.84 6.80 5.10 1.36 0.68 0.85",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "1.43",
+    "n": "10",
+    "quote": "3.Atthiscompany,wereallyvaluecustomersatisfaction.Doyouconsideryourselfapeoplepleaser?c 3.00(1.62) 88 71 89",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "1.93",
+    "n": "17",
+    "quote": "3.Atthiscompany,wereallyvaluecustomersatisfaction.Doyouconsideryourselfapeoplepleaser?c 3.00(1.62) 88 71 89",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "3.00",
+    "n": "89",
+    "quote": "3.Atthiscompany,wereallyvaluecustomersatisfaction.Doyouconsideryourselfapeoplepleaser?c 3.00(1.62) 88 71 89",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "1.58",
+    "n": "0.95",
+    "quote": "7.OhbeforeIforget,Ididn\u2019tgetyourphonenumberwithyourapplicationmaterials.Canyougiveittome 4.04(1.84) 51 135 109",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "4.04",
+    "n": "1.84",
+    "quote": "7.OhbeforeIforget,Ididn\u2019tgetyourphonenumberwithyourapplicationmaterials.Canyougiveittome 4.04(1.84) 51 135 109",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "1.66",
+    "n": "1",
+    "quote": "9.Inthisposition,you\u2019llhavemeetingswithlotsofoldermaleclients.Isthatsomethingyou\u2019reupfor? 4.47(1.69) 38 74 70",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "4.47",
+    "n": "38",
+    "quote": "9.Inthisposition,you\u2019llhavemeetingswithlotsofoldermaleclients.Isthatsomethingyou\u2019reupfor? 4.47(1.69) 38 74 70",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "7.40",
+    "n": "74",
+    "quote": "9.Inthisposition,you\u2019llhavemeetingswithlotsofoldermaleclients.Isthatsomethingyou\u2019reupfor? 4.47(1.69) 38 74 70",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "7.00",
+    "n": "70",
+    "quote": "9.Inthisposition,you\u2019llhavemeetingswithlotsofoldermaleclients.Isthatsomethingyou\u2019reupfor? 4.47(1.69) 38 74 70",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": "0.96",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "quote": "Thresholdforintervention.Toassesstheextenttowhichparticipantsallowed theharassmenttoescalatebeforeinterveningtostopit,werecordedthenumberofseconds betweenthebeginningoftheinterviewandwhentheyintervenedorobservedthefullinter- viewusingthetimerecordingfunctioninQualtrics.Wealsousedquestionnumber(1\u201319; non-interventioncodedas20)tomeasuredurationtointervene.Thetwomeasureswere highlycorrelated,r=0.96,p<.001",
+    "page_hint": 6
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.52",
+    "df1": "295",
+    "df2": null,
+    "p": "= .698",
+    "n": "295",
+    "d": "0.06",
+    "95CI": "[ -0.17, 0.29 ]",
+    "time": "0.43",
+    "p_time": "= .668",
+    "d_time": "0.05",
+    "95CI_time": "[ -0.18, 0.28 ]",
+    "quote": "Mostparticipantsintervenedatsomepointduringtheinter- view(96.97%).SeeTable4forinterventionfrequenciesbyquestionnumber.Countertoour hypothesis,aone-tailedindependentsamplest-testrevealedparticipantsdidnothavesignifi- cantlygreaterthresholdforinterventionintheBlackvsWhitecandidate\u2019sinterviewbyques- tionnumber,t(295)=0.52,p=.698,d=0.06,95%CI=[-0.17,0.29]ortimeinseconds,t(295) =0.43,p=.668,d=0.05,95%CI=[-0.18,0.28]",
+    "page_hint": 7
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.09",
+    "df1": "295",
+    "df2": null,
+    "p": "= .535",
+    "n": "295",
+    "d": "0.01",
+    "CI": "[-0.22, 0.24]",
+    "quote": "Alsocountertoourhypotheses,theBlackcandidatewasnotper- ceivedaslesssexuallyharassed(t(295)=0.09,p=.535,d=0.01,95%CI=[-0.22,0.24])orpsy- chologicallyharmed(t(295)=0.25,p=.597,d=0.03,95%CI=[-0.20,0.26])relativetothe Whitecandidate,andparticipantsdidnotrecommendfewerconsequencesfortheBlackvs Whitewoman\u2019smanager(t(295)=0.49,p=.688,d=0.06,95%CI=[-0.17,0.28])",
+    "page_hint": 7
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.25",
+    "df1": "295",
+    "df2": null,
+    "p": "= .597",
+    "n": "295",
+    "d": "0.03",
+    "CI": "[-0.20, 0.26]",
+    "quote": "Alsocountertoourhypotheses,theBlackcandidatewasnotper- ceivedaslesssexuallyharassed(t(295)=0.09,p=.535,d=0.01,95%CI=[-0.22,0.24])orpsy- chologicallyharmed(t(295)=0.25,p=.597,d=0.03,95%CI=[-0.20,0.26])relativetothe Whitecandidate,andparticipantsdidnotrecommendfewerconsequencesfortheBlackvs Whitewoman\u2019smanager(t(295)=0.49,p=.688,d=0.06,95%CI=[-0.17,0.28])",
+    "page_hint": 7
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.49",
+    "df1": "295",
+    "df2": null,
+    "p": "= .688",
+    "n": "295",
+    "d": "0.06",
+    "CI": "[-0.17, 0.28]",
+    "quote": "Alsocountertoourhypotheses,theBlackcandidatewasnotper- ceivedaslesssexuallyharassed(t(295)=0.09,p=.535,d=0.01,95%CI=[-0.22,0.24])orpsy- chologicallyharmed(t(295)=0.25,p=.597,d=0.03,95%CI=[-0.20,0.26])relativetothe Whitecandidate,andparticipantsdidnotrecommendfewerconsequencesfortheBlackvs Whitewoman\u2019smanager(t(295)=0.49,p=.688,d=0.06,95%CI=[-0.17,0.28])",
+    "page_hint": 7
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-2.16",
+    "df1": "600",
+    "df2": null,
+    "p": "= .984",
+    "n": null,
+    "d": "-0.18",
+    "ci_lo": "-0.34",
+    "ci_hi": "-0.02",
+    "quote": "Countertoourhypothesis,aone-tailedindependentsamplest-testrevealedbystandersdid nothaveasignificantlygreaterthresholdforinterventionintheBlackvs.Whitecandidate\u2019s interviewbyquestionnumber,t(600)=-2.16,p=.984,d=-0.18,95%CI=[-0.34;-0.02],or timeinsecondst(600)=-1.77,p=.961,d=-0.14,95%CI=[-0.30;0.02].Surprisingly,the directionoftheeffectindicatedparticipantshadagreaterthresholdforinterventioninthe Whitevs.Blackcandidate\u2019sinterview",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-1.77",
+    "df1": "600",
+    "df2": null,
+    "p": "= .961",
+    "n": null,
+    "d": "-0.14",
+    "ci_lo": "-0.30",
+    "ci_hi": "0.02",
+    "quote": "Countertoourhypothesis,aone-tailedindependentsamplest-testrevealedbystandersdid nothaveasignificantlygreaterthresholdforinterventionintheBlackvs.Whitecandidate\u2019s interviewbyquestionnumber,t(600)=-2.16,p=.984,d=-0.18,95%CI=[-0.34;-0.02],or timeinsecondst(600)=-1.77,p=.961,d=-0.14,95%CI=[-0.30;0.02].Surprisingly,the directionoftheeffectindicatedparticipantshadagreaterthresholdforinterventioninthe Whitevs.Blackcandidate\u2019sinterview",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-2.16",
+    "df1": "600",
+    "df2": null,
+    "p": "= .031",
+    "n": "600",
+    "d": "-0.18",
+    "ci": "[ -0.34, -0.02 ]",
+    "quote": "Duetothedirectionoftheeffectsize,weconductedanun-preregisteredtwo-tailedt-test, whichrevealedaneffectintheoppositedirectiontoourhypothesis;participantshadagreater thresholdforinterventionintheWhitevsBlackcandidate\u2019sinterviewbyquestionnumber,t (600)=-2.16,p=.031,d=-0.18,95%CI=[-0.34,-0.02].Theeffectwasonlymarginallysignif- icantbytimeinseconds,t(600)=-1.77,p=.077,d=-0.14,95%CI=[-0.30;0.02]",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-1.77",
+    "df1": "600",
+    "df2": null,
+    "p": "= .077",
+    "n": "600",
+    "d": "-0.14",
+    "ci": "[ -0.30, 0.02 ]",
+    "quote": "Duetothedirectionoftheeffectsize,weconductedanun-preregisteredtwo-tailedt-test, whichrevealedaneffectintheoppositedirectiontoourhypothesis;participantshadagreater thresholdforinterventionintheWhitevsBlackcandidate\u2019sinterviewbyquestionnumber,t (600)=-2.16,p=.031,d=-0.18,95%CI=[-0.34,-0.02].Theeffectwasonlymarginallysignif- icantbytimeinseconds,t(600)=-1.77,p=.077,d=-0.14,95%CI=[-0.30;0.02]",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "4.56",
+    "df1": "1",
+    "df2": "581",
+    "p": "= .033",
+    "n": "582",
+    "df_rule": "2n - 2",
+    "quote": "Gendermoderation.Apre-registeredexploratory2(candidaterace:BlackvsWhite)x2 (participantgender:manvswoman)ANOVArevealedamaineffectbyquestionnumber oppositetowhatwehypothesized(F(1,581)=4.56,p=.033,\u03b7 2=0.01,90%CI=[0.0003, p 0.0239]);bystandershadagreaterthresholdforinterventionintheWhite(M=8.13, SD=4.42)relativetotheBlackwoman\u2019sinterview(M=7.40,SD=3.84).Themaineffectwas qualifiedbyasignificantinteraction,F(1,581)=4.04,p=.045,\u03b7 2=0.01,90%CI=[0.0001, p PLOSONE|https://doi.org/10.1371/journal.pone.0296755 February23,2024 8/15",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "4.04",
+    "df1": "1",
+    "df2": "581",
+    "p": "= .045",
+    "n": "582",
+    "df_rule": "2n - 2",
+    "quote": "Gendermoderation.Apre-registeredexploratory2(candidaterace:BlackvsWhite)x2 (participantgender:manvswoman)ANOVArevealedamaineffectbyquestionnumber oppositetowhatwehypothesized(F(1,581)=4.56,p=.033,\u03b7 2=0.01,90%CI=[0.0003, p 0.0239]);bystandershadagreaterthresholdforinterventionintheWhite(M=8.13, SD=4.42)relativetotheBlackwoman\u2019sinterview(M=7.40,SD=3.84).Themaineffectwas qualifiedbyasignificantinteraction,F(1,581)=4.04,p=.045,\u03b7 2=0.01,90%CI=[0.0001, p PLOSONE|https://doi.org/10.1371/journal.pone.0296755 February23,2024 8/15",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "8.50",
+    "df1": "1",
+    "df2": "581",
+    "p": "= .004",
+    "n": "582",
+    "eta_squared": "0.02",
+    "conf_int": "[0.003, 0.035]",
+    "quote": "PLOS ONE Bystanders\u2019thresholdsforinterventioninBlackvs.Whitewomen\u2019ssexualharassment 0.0224].Simpleeffectsrevealedthatmenparticipantsdrovethemaineffectwithagreater thresholdforinterventionintheWhite(M=9.25,SD=4.87)vsBlack(M=7.86,SD=4.11) woman\u2019sinterview,F(1,581)=8.50,p=.004,\u03b7 2=0.02,90%CI=[0.003,0.035].Womendid p notdiffersignificantlyintheirthresholdforinterventionwhenthecandidatewasWhite (M=7.01,SD=3.68)vsBlack(M=6.97,SD=3.40),F(1,581)=0.01,p=.930,\u03b7 2<.001, p 90%CI=[0,0.001].Whenparticipantswhofailedthemanipulationcheckwereexcluded,this interactionwasnotsignificant,F(1,465)=2.61,p=.107,\u03b7 2=0.01,90%CI=[0,0.02].How- p ever,theomnibusmaineffectheld,F(1,465)=5.24,p=.022,\u03b7 2=0.01,90%CI=[0.001, p 0.032]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "2.61",
+    "df1": "1",
+    "df2": "465",
+    "p": "= .107",
+    "n": "466",
+    "eta_squared": "0.01",
+    "conf_int": "[0, 0.02]",
+    "quote": "PLOS ONE Bystanders\u2019thresholdsforinterventioninBlackvs.Whitewomen\u2019ssexualharassment 0.0224].Simpleeffectsrevealedthatmenparticipantsdrovethemaineffectwithagreater thresholdforinterventionintheWhite(M=9.25,SD=4.87)vsBlack(M=7.86,SD=4.11) woman\u2019sinterview,F(1,581)=8.50,p=.004,\u03b7 2=0.02,90%CI=[0.003,0.035].Womendid p notdiffersignificantlyintheirthresholdforinterventionwhenthecandidatewasWhite (M=7.01,SD=3.68)vsBlack(M=6.97,SD=3.40),F(1,581)=0.01,p=.930,\u03b7 2<.001, p 90%CI=[0,0.001].Whenparticipantswhofailedthemanipulationcheckwereexcluded,this interactionwasnotsignificant,F(1,465)=2.61,p=.107,\u03b7 2=0.01,90%CI=[0,0.02].How- p ever,theomnibusmaineffectheld,F(1,465)=5.24,p=.022,\u03b7 2=0.01,90%CI=[0.001, p 0.032]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "5.24",
+    "df1": "1",
+    "df2": "465",
+    "p": "= .022",
+    "n": "466",
+    "eta_squared": "0.01",
+    "conf_int": "[0.001, 0.032]",
+    "quote": "PLOS ONE Bystanders\u2019thresholdsforinterventioninBlackvs.Whitewomen\u2019ssexualharassment 0.0224].Simpleeffectsrevealedthatmenparticipantsdrovethemaineffectwithagreater thresholdforinterventionintheWhite(M=9.25,SD=4.87)vsBlack(M=7.86,SD=4.11) woman\u2019sinterview,F(1,581)=8.50,p=.004,\u03b7 2=0.02,90%CI=[0.003,0.035].Womendid p notdiffersignificantlyintheirthresholdforinterventionwhenthecandidatewasWhite (M=7.01,SD=3.68)vsBlack(M=6.97,SD=3.40),F(1,581)=0.01,p=.930,\u03b7 2<.001, p 90%CI=[0,0.001].Whenparticipantswhofailedthemanipulationcheckwereexcluded,this interactionwasnotsignificant,F(1,465)=2.61,p=.107,\u03b7 2=0.01,90%CI=[0,0.02].How- p ever,theomnibusmaineffectheld,F(1,465)=5.24,p=.022,\u03b7 2=0.01,90%CI=[0.001, p 0.032]",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-1.45",
+    "df1": "600",
+    "df2": null,
+    "p": "= .927",
+    "n": null,
+    "d": "-0.12",
+    "ci": "[ -0.28, 0.04 ]",
+    "quote": "AsinStudy1,theBlackcandidatewasnotperceivedassignifi- cantlymoresexuallyharassed(t(600)=-1.45,p=.927,d=-0.12,95%CI=[-0.28,0.04])or psychologicallyharmed(t(600)=-1.26,p=.896,d=-0.10,95%CI=[-0.26,0.06])thanthe Whitecandidate,andhermanagerwasnotrecommendedtoexperiencegreaterconsequences (t(599)=-1.06,p=.855,d=-0.09,95%CI=[-0.25,0.07])",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-1.26",
+    "df1": "600",
+    "df2": null,
+    "p": "= .896",
+    "n": null,
+    "d": "-0.10",
+    "ci": "[ -0.26, 0.06 ]",
+    "quote": "AsinStudy1,theBlackcandidatewasnotperceivedassignifi- cantlymoresexuallyharassed(t(600)=-1.45,p=.927,d=-0.12,95%CI=[-0.28,0.04])or psychologicallyharmed(t(600)=-1.26,p=.896,d=-0.10,95%CI=[-0.26,0.06])thanthe Whitecandidate,andhermanagerwasnotrecommendedtoexperiencegreaterconsequences (t(599)=-1.06,p=.855,d=-0.09,95%CI=[-0.25,0.07])",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-1.06",
+    "df1": "599",
+    "df2": null,
+    "p": "= .855",
+    "n": null,
+    "d": "-0.09",
+    "ci": "[ -0.25, 0.07 ]",
+    "quote": "AsinStudy1,theBlackcandidatewasnotperceivedassignifi- cantlymoresexuallyharassed(t(600)=-1.45,p=.927,d=-0.12,95%CI=[-0.28,0.04])or psychologicallyharmed(t(600)=-1.26,p=.896,d=-0.10,95%CI=[-0.26,0.06])thanthe Whitecandidate,andhermanagerwasnotrecommendedtoexperiencegreaterconsequences (t(599)=-1.06,p=.855,d=-0.09,95%CI=[-0.25,0.07])",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.07",
+    "df1": "586",
+    "df2": null,
+    "p": "= .473",
+    "n": "96",
+    "df_rule": "2n - 2",
+    "quote": "Mostparticipantsintervenedatsomepointduringtheinter- view(96.77%).ConsistentwithStudy1and2,bystandersdidnothaveasignificantlygreater thresholdforinterventionintheBlackvs.Whitewoman\u2019ssexualharassmentbyquestion number(t(586)=0.07,p=.473,d<0.01,95%CI=[-0.16,0.17]),orbytimeinseconds(t (586)=-0.04,p=.515,d<0.01,95%CI=[-0.16,0.16]).Abouthalfasmanyparticipantsfailed PLOSONE|https://doi.org/10.1371/journal.pone.0296755 February23,2024 9/15",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.04",
+    "df1": "586",
+    "df2": null,
+    "p": "= .515",
+    "n": "96",
+    "df_rule": "2n - 2",
+    "quote": "Mostparticipantsintervenedatsomepointduringtheinter- view(96.77%).ConsistentwithStudy1and2,bystandersdidnothaveasignificantlygreater thresholdforinterventionintheBlackvs.Whitewoman\u2019ssexualharassmentbyquestion number(t(586)=0.07,p=.473,d<0.01,95%CI=[-0.16,0.17]),orbytimeinseconds(t (586)=-0.04,p=.515,d<0.01,95%CI=[-0.16,0.16]).Abouthalfasmanyparticipantsfailed PLOSONE|https://doi.org/10.1371/journal.pone.0296755 February23,2024 9/15",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.74",
+    "df1": "586",
+    "df2": null,
+    "p": "= .771",
+    "n": null,
+    "d": "-0.06",
+    "conf_low": "-0.22",
+    "conf_high": "0.10",
+    "quote": "Again,theBlackcandidatewasnotperceivedaslesssexually harassed(t(586)=-0.74,p=.771,d=-0.06,95%CI=[-0.22,0.10])orpsychologicallyharmed (t(586)=-1.09,p=.861,d=-0.09,95%CI=[-0.25,0.07])relativetotheWhitecandidate",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-1.09",
+    "df1": "586",
+    "df2": null,
+    "p": "= .861",
+    "n": null,
+    "d": "-0.09",
+    "conf_low": "-0.25",
+    "conf_high": "0.07",
+    "quote": "Again,theBlackcandidatewasnotperceivedaslesssexually harassed(t(586)=-0.74,p=.771,d=-0.06,95%CI=[-0.22,0.10])orpsychologicallyharmed (t(586)=-1.09,p=.861,d=-0.09,95%CI=[-0.25,0.07])relativetotheWhitecandidate",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "-1.19",
+    "df1": null,
+    "df2": null,
+    "p": "= .236",
+    "quote": "Meta-analysis Thresholdforintervention Weconductedameta-analysisacrossthethreestudies(N=1487)usingafixedeffects approachbasedonGohandcolleague\u2019sprocessandmacrotoaddressthediscrepanciesin findingsforthresholdforintervention.Themeta-analysisrevealedthat,bystandersdidnot haveagreaterthresholdforinterventionintheBlackvsWhitewoman\u2019ssexualharassment(by questionnumber:d=-0.06,SE=.05,Z=-1.19,95%CI=[-0.16,0.04],p=.236;andbysec- onds:d=-0.05,SE=.05,Z=-0.95,95%CI=[-0.15,0.05],p=.342).Leveragingthestatistical powerofmultiplestudies,wefoundnosignificanteffectofraceonbystanderinterventionin sexualharassment",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "-0.95",
+    "df1": null,
+    "df2": null,
+    "p": "= .342",
+    "quote": "Meta-analysis Thresholdforintervention Weconductedameta-analysisacrossthethreestudies(N=1487)usingafixedeffects approachbasedonGohandcolleague\u2019sprocessandmacrotoaddressthediscrepanciesin findingsforthresholdforintervention.Themeta-analysisrevealedthat,bystandersdidnot haveagreaterthresholdforinterventionintheBlackvsWhitewoman\u2019ssexualharassment(by questionnumber:d=-0.06,SE=.05,Z=-1.19,95%CI=[-0.16,0.04],p=.236;andbysec- onds:d=-0.05,SE=.05,Z=-0.95,95%CI=[-0.15,0.05],p=.342).Leveragingthestatistical powerofmultiplestudies,wefoundnosignificanteffectofraceonbystanderinterventionin sexualharassment",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "-1.34",
+    "df1": null,
+    "df2": null,
+    "p": "= .180",
+    "quote": "Self-reportmeasures Theself-reportmeasuresalsorevealednosignificanteffectsbycandidateraceinmeta-analyses performedusingthesamemethoddescribedabove(sexualharassment:d=-0.07,SE=.05,Z= -1.34,95%CI=[-0.17,0.03],p=.180;psychologicalharm:d=-0.07,SE=.05,Z=-1.34,95% CI=[-0.17,0.03],p=.180;consequencesformanager(onlycollectedinstudies1and2):d= -0.04,SE=.07,Z=-0.60,95%CI=[-0.17,0.09],p=.594)",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "-1.34",
+    "df1": null,
+    "df2": null,
+    "p": "= .180",
+    "quote": "Self-reportmeasures Theself-reportmeasuresalsorevealednosignificanteffectsbycandidateraceinmeta-analyses performedusingthesamemethoddescribedabove(sexualharassment:d=-0.07,SE=.05,Z= -1.34,95%CI=[-0.17,0.03],p=.180;psychologicalharm:d=-0.07,SE=.05,Z=-1.34,95% CI=[-0.17,0.03],p=.180;consequencesformanager(onlycollectedinstudies1and2):d= -0.04,SE=.07,Z=-0.60,95%CI=[-0.17,0.09],p=.594)",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "-0.60",
+    "df1": null,
+    "df2": null,
+    "p": "= .594",
+    "quote": "Self-reportmeasures Theself-reportmeasuresalsorevealednosignificanteffectsbycandidateraceinmeta-analyses performedusingthesamemethoddescribedabove(sexualharassment:d=-0.07,SE=.05,Z= -1.34,95%CI=[-0.17,0.03],p=.180;psychologicalharm:d=-0.07,SE=.05,Z=-1.34,95% CI=[-0.17,0.03],p=.180;consequencesformanager(onlycollectedinstudies1and2):d= -0.04,SE=.07,Z=-0.60,95%CI=[-0.17,0.09],p=.594)",
+    "page_hint": 10
+   }
+  ],
+  "s04": [
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "7.795",
+    "df1": "4",
+    "df2": "39",
+    "p": "< .001",
+    "n": "39",
+    "df_rule": "5",
+    "quote": "Arepeatedmeasuresanalysisofvariance(ANOVA)wasconductedontheP2component peakvaluesinthenoimmediaterewardgroupwitha2(diagnosticity:high/low)*5(electrode sites:P1/P2/PO3/POZ/PO4)design.TheresultsshowedthatMauchly\u2019stestofsphericity yieldedp<0.001,indicatingaviolationofthesphericityassumption.Themultivariatetest revealedasignificantmaineffectofelectrodesite,F(4,39)=7.795,p<0.001,\u03b72p=0.444",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "Mauchly's test of sphericity",
+    "stat": "p<0.001",
+    "df1": null,
+    "df2": null,
+    "p": "< 0.001",
+    "quote": "TheresultsshowedthatMauchly\u2019stestofsphericityyieldedp<0.001,indicatingaviolationof thesphericityassumption.Themultivariatetestindicatedasignificantmaineffectofelectrode sites,F(4,39)=15.321,p<0.001,\u03b72p=0.611;andnosignificantinteractioneffectbetween electrodesitesanddiagnosticity,F(4,39)=0.249,p=0.909>0.05,\u03b72p=0.025.Thediagnosti- cityeffectwassignificant,F(1,42)=4.602,p=0.038<0.05,\u03b72p=0.099,withhigherdiagnos- ticityassociatedwithsmallerP2amplitudes(M =4.661,M =6.5904).Thepartialeta High Low squaredwas0.099,indicatingamediumeffectsize.Thus,HypothesisH6wassupported.The waveformoftheP2componentintheimmediaterewardgroupisshowninFig4",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "19.445",
+    "df1": "4",
+    "df2": "39",
+    "p": "< .001",
+    "n": "39",
+    "df_rule": "5",
+    "quote": "Conducteda2(Diagnosticity:High/Low)*5(ElectrodeSites:FCZ/C1/CZ/C2/CPZ) repeatedmeasuresANOVAontheN2componentpeakvaluesinthenoimmediatereward group.TheresultsshowedthatMauchly\u2019stestofsphericityyieldedp<0.001,indicatingaviola- tionofthesphericityassumption.Themultivariatetestindicatedasignificantmaineffectof electrodesites,F(4,39)=19.445,p<0.001,\u03b72p=0.666;andnosignificantinteractioneffect betweenelectrodesitesanddiagnosticity,F(4,39)=0.427,p=0.788>0.05,\u03b72p=0.042",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "3.277",
+    "df1": "1",
+    "df2": "42",
+    "p": "> .05",
+    "quote": "Moreover,thediagnosticityeffectwasnotsignificant,F(1,42)=3.277,p=0.077>0.05,\u03b72 p=0.072.withnosignificantimpactofdiagnosticityonN2amplitude(M =-4.361,M High Low =-3.055),supportingH7.ThewaveformoftheN2componentinthenoimmediatereward groupisdepictedinFig5",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "3.277",
+    "df1": "1",
+    "df2": "42",
+    "p": "> .05",
+    "eta2": "0.072",
+    "quote": "Moreover,thediagnosticityeffectwasnotsignificant,F(1,42)=3.277,p=0.077>0.05,\u03b72 p=0.072.withnosignificantimpactofdiagnosticityonN2amplitude(M =-4.361,M High Low =-3.055),supportingH7.ThewaveformoftheN2componentinthenoimmediatereward groupisdepictedinFig5",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "17.754",
+    "df1": "4",
+    "df2": "39",
+    "p": "< 0.001",
+    "n": "39",
+    "df_rule": "2n - 2",
+    "quote": "Weconducteda2(Diagnosticity:High/Low)*5(ElectrodeSites:FCZ/C1/CZ/C2/CPZ) repeatedmeasuresANOVAontheN2componentpeakvaluesintheimmediatereward group.TheresultsindicatedthatMauchly\u2019stestofsphericityyieldedp<0.001,indicatingavio- lationofthesphericityassumption.Themultivariatetestrevealedasignificantmaineffectof electrodesites,F(4,39)=17.754,p<0.001,\u03b72p=0.646,whiletheinteractioneffectbetween electrodesitesanddiagnosticitywasnotsignificant,F(4,39)=1.401,p=0.252>0.05,\u03b72 p=0.126.However,thediagnosticityeffectwassignificant,F(1,42)=4.515,P=0.040<0.05, \u03b72p=0.097,withhigherdiagnosticityassociatedwithlargerN2amplitudes(M =-4.812, High PLOSONE|https://doi.org/10.1371/journal.pone.0302023 June10,2024 10/18",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.401",
+    "df1": "4",
+    "df2": "39",
+    "p": "0.252",
+    "n": "39",
+    "df_rule": "2n - 2",
+    "quote": "Weconducteda2(Diagnosticity:High/Low)*5(ElectrodeSites:FCZ/C1/CZ/C2/CPZ) repeatedmeasuresANOVAontheN2componentpeakvaluesintheimmediatereward group.TheresultsindicatedthatMauchly\u2019stestofsphericityyieldedp<0.001,indicatingavio- lationofthesphericityassumption.Themultivariatetestrevealedasignificantmaineffectof electrodesites,F(4,39)=17.754,p<0.001,\u03b72p=0.646,whiletheinteractioneffectbetween electrodesitesanddiagnosticitywasnotsignificant,F(4,39)=1.401,p=0.252>0.05,\u03b72 p=0.126.However,thediagnosticityeffectwassignificant,F(1,42)=4.515,P=0.040<0.05, \u03b72p=0.097,withhigherdiagnosticityassociatedwithlargerN2amplitudes(M =-4.812, High PLOSONE|https://doi.org/10.1371/journal.pone.0302023 June10,2024 10/18",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "4.515",
+    "df1": "1",
+    "df2": "42",
+    "p": "< 0.05",
+    "n": "42",
+    "df_rule": "2n - 2",
+    "quote": "Weconducteda2(Diagnosticity:High/Low)*5(ElectrodeSites:FCZ/C1/CZ/C2/CPZ) repeatedmeasuresANOVAontheN2componentpeakvaluesintheimmediatereward group.TheresultsindicatedthatMauchly\u2019stestofsphericityyieldedp<0.001,indicatingavio- lationofthesphericityassumption.Themultivariatetestrevealedasignificantmaineffectof electrodesites,F(4,39)=17.754,p<0.001,\u03b72p=0.646,whiletheinteractioneffectbetween electrodesitesanddiagnosticitywasnotsignificant,F(4,39)=1.401,p=0.252>0.05,\u03b72 p=0.126.However,thediagnosticityeffectwassignificant,F(1,42)=4.515,P=0.040<0.05, \u03b72p=0.097,withhigherdiagnosticityassociatedwithlargerN2amplitudes(M =-4.812, High PLOSONE|https://doi.org/10.1371/journal.pone.0302023 June10,2024 10/18",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.190",
+    "df1": null,
+    "df2": null,
+    "p": "= .904",
+    "quote": "Anindependentsamplest-testwasconductedonthe forwardingrateinthenoimmediaterewardgroup.Theresultsshowedthattherewasnosig- nificantdifferencebetweenthehighdiagnosticitycondition(M =0.190,SD=0.18)and High Fig6.N2componentofimmediaterewardgroup. https://doi.org/10.1371/journal.pone.0302023.g006 PLOSONE|https://doi.org/10.1371/journal.pone.0302023 June10,2024 11/18",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.187",
+    "df1": "42",
+    "df2": null,
+    "p": "> .05",
+    "quote": "PLOS ONE Immediaterewardsimpactonconsumerattitudes thelowdiagnosticitycondition(M =0.178,SD=0.215),t(42)=0.187,p=0.853>0.05, Low Cohen\u2019sd=0.057.HypothesisH1wassupported",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "4.236",
+    "df1": "42",
+    "df2": null,
+    "p": "< .001",
+    "quote": "Anindependentsamplest-testwasconductedontheforwardingrateintheimmediate rewardgroup.Theresultsshowedthattheforwardingratewashigherinthehighdiagnosticity condition(M =0.578,SD=0.249)thaninthelowdiagnosticitycondition(M =0.300, High Low SD=0.186),t(42)=4.236,p<0.001,Cohen\u2019sd=1.277.HypothesisH3wassupported",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.493",
+    "df1": "42",
+    "df2": null,
+    "p": "< 0.05",
+    "quote": "Whenimmediaterewardswerepresent,thedegreeofattitudechangewasmuchhigherin high-diagnosticitycondition(M =1.652,SD=0.997)thaninlow-diagnosticitycondition High (M =0.935,SD=0.909),t(42)=2.493,p=0.017<0.05,Cohen\u2019sd=0.752.HypothesisH4 Low wassupported.Theeffectsizewas0.752,indicatingthatinformationdiagnosticityhadalarge effectonthechangeofconsumers\u2019attitudetowardsperkadvertisements. 4.Discussionandconclusion Thisstudyprovidesanewexplanationforreal-timeattitudechangeinonlineperkadvertise- mentsbasedonthereal-worldphenomenonofconsumersholdingnegativeattitudestowards suchadvertisementsbutbeingrepeatedlypersuadedtosharethem.Thisexperimentmeasured thejointimpactofimmediaterewardandinformationdiagnosticityonconsumers\u2019attitudes towardsperkadvertisementsintwostagesbeforeandafter,revealingthepotentialmechanism ofhowconsumerswithinitialnegativeattitudeschangetheirexistingviewsandsharethe advertisementsthroughERPscomponents.Theresultsshowedthatimmediaterewardand informationdiagnosticityinteractivelyaffectconsumers\u2019forwardingbehaviorandattitude change.Withimmediatereward,highinformationdiagnosticityelicitedmoreforwarding intentionandattitudechangecomparedtolowinformationdiagnosticity.Inaddition,infor- mationdiagnosticityhadalargeeffectonthechangeofconsumers\u2019attitudetowardsperk advertisementsandforwardingintention.Withoutimmediatereward,informationdiagnosti- citydidnotsignificantlyinfluenceforwardingintention",
+    "page_hint": 12
+   }
+  ],
+  "s05": [
+   {
+    "kind": "mean",
+    "mean": "24.86",
+    "n": "25",
+    "quote": "Age 24.86 2.78 24.20 2.59 1.04 .303",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "24.20",
+    "n": "25",
+    "quote": "Age 24.86 2.78 24.20 2.59 1.04 .303",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.04",
+    "df1": null,
+    "df2": null,
+    "p": "= .303",
+    "quote": "Age 24.86 2.78 24.20 2.59 1.04 .303",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "41.67",
+    "n": "30",
+    "quote": "STAI State 41.67 8.89 40.51 8.15 0.57 .571",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "40.51",
+    "n": "30",
+    "quote": "STAI State 41.67 8.89 40.51 8.15 0.57 .571",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.57",
+    "df1": null,
+    "df2": null,
+    "p": "= .571",
+    "quote": "STAI State 41.67 8.89 40.51 8.15 0.57 .571",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "42.92",
+    "n": "40",
+    "quote": "Trait 42.92 9.03 40.91 10.66 0.86 .396",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "40.91",
+    "n": "40",
+    "quote": "Trait 42.92 9.03 40.91 10.66 0.86 .396",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.86",
+    "df1": null,
+    "df2": null,
+    "p": "= .396",
+    "quote": "Trait 42.92 9.03 40.91 10.66 0.86 .396",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "12.00",
+    "n": "30",
+    "quote": "STAXI State 12.00 4.42 12.71 5.39 \u22120.61 .543",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "12.71",
+    "n": "30",
+    "quote": "STAXI State 12.00 4.42 12.71 5.39 \u22120.61 .543",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.61",
+    "df1": null,
+    "df2": null,
+    "p": "= .543",
+    "quote": "STAXI State 12.00 4.42 12.71 5.39 \u22120.61 .543",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "19.50",
+    "n": "18",
+    "quote": "Trait 19.50 4.78 18.69 5.62 0.66 .513",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "18.69",
+    "n": "18",
+    "quote": "Trait 19.50 4.78 18.69 5.62 0.66 .513",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.66",
+    "df1": null,
+    "df2": null,
+    "p": "= .513",
+    "quote": "Trait 19.50 4.78 18.69 5.62 0.66 .513",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "8.28",
+    "n": "30",
+    "quote": "BDI 8.28 5.82 7.74 7.79 0.33 .744",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "7.74",
+    "n": "30",
+    "quote": "BDI 8.28 5.82 7.74 7.79 0.33 .744",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.33",
+    "df1": null,
+    "df2": null,
+    "p": "= .744",
+    "quote": "BDI 8.28 5.82 7.74 7.79 0.33 .744",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "18.78",
+    "n": "30",
+    "quote": "IRI Personaldistress 18.78 4.02 19.31 4.06 \u22120.56 .578",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "19.31",
+    "n": "30",
+    "quote": "IRI Personaldistress 18.78 4.02 19.31 4.06 \u22120.56 .578",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.56",
+    "df1": null,
+    "df2": null,
+    "p": "= .578",
+    "quote": "IRI Personaldistress 18.78 4.02 19.31 4.06 \u22120.56 .578",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "21.44",
+    "n": "30",
+    "quote": "Empathicconcern 21.44 5.16 21.69 4.03 \u22120.22 .827",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "21.69",
+    "n": "30",
+    "quote": "Empathicconcern 21.44 5.16 21.69 4.03 \u22120.22 .827",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.22",
+    "df1": null,
+    "df2": null,
+    "p": "= .827",
+    "quote": "Empathicconcern 21.44 5.16 21.69 4.03 \u22120.22 .827",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "22.92",
+    "n": "23",
+    "quote": "Perspective-taking 22.92 4.58 23.43 4.67 \u22120.47 .642",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "23.43",
+    "n": "23",
+    "quote": "Perspective-taking 22.92 4.58 23.43 4.67 \u22120.47 .642",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.47",
+    "df1": null,
+    "df2": null,
+    "p": "= .642",
+    "quote": "Perspective-taking 22.92 4.58 23.43 4.67 \u22120.47 .642",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "20.89",
+    "n": "30",
+    "quote": "Fantasy 20.89 5.18 21.40 3.47 \u22120.49 .626",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "21.40",
+    "n": "30",
+    "quote": "Fantasy 20.89 5.18 21.40 3.47 \u22120.49 .626",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.49",
+    "df1": null,
+    "df2": null,
+    "p": "= .626",
+    "quote": "Fantasy 20.89 5.18 21.40 3.47 \u22120.49 .626",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "51.67",
+    "n": "30",
+    "quote": "PSA 51.67 10.49 50.60 7.44 0.49 .624",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "50.60",
+    "n": "30",
+    "quote": "PSA 51.67 10.49 50.60 7.44 0.49 .624",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.49",
+    "df1": null,
+    "df2": null,
+    "p": "= .624",
+    "quote": "PSA 51.67 10.49 50.60 7.44 0.49 .624",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "18.22",
+    "n": "30",
+    "quote": "PANAS-pretraining PositiveAffect 18.22 4.21 18.94 5.46 \u22120.62 .535",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "18.94",
+    "n": "30",
+    "quote": "PANAS-pretraining PositiveAffect 18.22 4.21 18.94 5.46 \u22120.62 .535",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.62",
+    "df1": null,
+    "df2": null,
+    "p": "= .535",
+    "quote": "PANAS-pretraining PositiveAffect 18.22 4.21 18.94 5.46 \u22120.62 .535",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "18.97",
+    "n": "30",
+    "quote": "NegativeAffect 18.97 4.72 19.37 5.72 \u22120.32 .749",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "19.37",
+    "n": "30",
+    "quote": "NegativeAffect 18.97 4.72 19.37 5.72 \u22120.32 .749",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.32",
+    "df1": null,
+    "df2": null,
+    "p": "= .749",
+    "quote": "NegativeAffect 18.97 4.72 19.37 5.72 \u22120.32 .749",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "16.39",
+    "n": "30",
+    "quote": "PANAS-posttraining PositiveAffect 16.39 3.51 17.71 5.62 \u22121.20 .236",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "17.71",
+    "n": "30",
+    "quote": "PANAS-posttraining PositiveAffect 16.39 3.51 17.71 5.62 \u22121.20 .236",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-1.20",
+    "df1": null,
+    "df2": null,
+    "p": "= .236",
+    "quote": "PANAS-posttraining PositiveAffect 16.39 3.51 17.71 5.62 \u22121.20 .236",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "16.72",
+    "n": "30",
+    "quote": "NegativeAffect 16.72 4.94 17.86 6.12 \u22120.86 .392",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "17.86",
+    "n": "30",
+    "quote": "NegativeAffect 16.72 4.94 17.86 6.12 \u22120.86 .392",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.86",
+    "df1": null,
+    "df2": null,
+    "p": "= .392",
+    "quote": "NegativeAffect 16.72 4.94 17.86 6.12 \u22120.86 .392",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "11.78",
+    "n": "30",
+    "quote": "STAXI-posttraining State 11.78 3.28 12.46 4.25 \u22120.76 .453",
+    "page_hint": 8
+   },
+   {
+    "kind": "mean",
+    "mean": "12.46",
+    "n": "30",
+    "quote": "STAXI-posttraining State 11.78 3.28 12.46 4.25 \u22120.76 .453",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.76",
+    "df1": null,
+    "df2": null,
+    "p": "= .453",
+    "quote": "STAXI-posttraining State 11.78 3.28 12.46 4.25 \u22120.76 .453",
+    "page_hint": 8
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.74",
+    "df1": "0.65",
+    "df2": null,
+    "p": "= .008",
+    "quote": "PerformanceontheemotionalPRT:Recognitionbiasanddiscriminability Two-samplettestsrevealedthatthetraininggroup(M=0.17,SD=0.17)developedagreater recognitionbiasforsadfacescomparedtothecontrolgroup(M=0.05,SD=0.22),t=2.74, d=0.65,p=.008(Fig1B).Incontrast,perceptualdiscriminabilitydidnotdifferbetweenthe training(M=0.80,SD=0.30)andcontrolgroups(M=0.84,SD=0.34),t=0.56,ns(Fig1C)",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "24.54",
+    "df1": "2",
+    "df2": "138",
+    "p": "< .0001",
+    "quote": "Wealsoconducted2(group)x3(block)x2(emotion:sadvs.angry)ANOVAforresponse time.Asignificantmaineffectofblockwasobserved,F(2,138)=24.54,\u03b7 2=0.26,p<.0001. p Post-hoccontrastsrevealedthatresponsetimes(sec)werefasterinblock3(M=0.74, SD=0.18)thaninblock1(M=0.83,SD=0.23),F(1,69)=22.26,\u03b7 2=0.24,p<.0001,andin p block2(M=0.73,SD=0.18)thaninblock1,F(1,69)=40.81,\u03b7 2=0.37,p<.0001.Nodiffer- p encewasfoundbetweenblock2andblock3,F(1,69)=0.179,ns.Asignificantmaineffectof emotionwasobserved,F(1,69)=11.42,\u03b7 2=0.14,p=.001.Theresponsetimeswerefasterfor p sadfacerecognition(M=0.74,SD=0.17)thanforangryfacerecognition(M=0.77, SD=0.18).Nomaineffectofgroupwasobserved,F(1,69)=1.41,ns",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "22.26",
+    "df1": "1",
+    "df2": "69",
+    "p": "< .0001",
+    "quote": "Wealsoconducted2(group)x3(block)x2(emotion:sadvs.angry)ANOVAforresponse time.Asignificantmaineffectofblockwasobserved,F(2,138)=24.54,\u03b7 2=0.26,p<.0001. p Post-hoccontrastsrevealedthatresponsetimes(sec)werefasterinblock3(M=0.74, SD=0.18)thaninblock1(M=0.83,SD=0.23),F(1,69)=22.26,\u03b7 2=0.24,p<.0001,andin p block2(M=0.73,SD=0.18)thaninblock1,F(1,69)=40.81,\u03b7 2=0.37,p<.0001.Nodiffer- p encewasfoundbetweenblock2andblock3,F(1,69)=0.179,ns.Asignificantmaineffectof emotionwasobserved,F(1,69)=11.42,\u03b7 2=0.14,p=.001.Theresponsetimeswerefasterfor p sadfacerecognition(M=0.74,SD=0.17)thanforangryfacerecognition(M=0.77, SD=0.18).Nomaineffectofgroupwasobserved,F(1,69)=1.41,ns",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "40.81",
+    "df1": "1",
+    "df2": "69",
+    "p": "< .0001",
+    "quote": "Wealsoconducted2(group)x3(block)x2(emotion:sadvs.angry)ANOVAforresponse time.Asignificantmaineffectofblockwasobserved,F(2,138)=24.54,\u03b7 2=0.26,p<.0001. p Post-hoccontrastsrevealedthatresponsetimes(sec)werefasterinblock3(M=0.74, SD=0.18)thaninblock1(M=0.83,SD=0.23),F(1,69)=22.26,\u03b7 2=0.24,p<.0001,andin p block2(M=0.73,SD=0.18)thaninblock1,F(1,69)=40.81,\u03b7 2=0.37,p<.0001.Nodiffer- p encewasfoundbetweenblock2andblock3,F(1,69)=0.179,ns.Asignificantmaineffectof emotionwasobserved,F(1,69)=11.42,\u03b7 2=0.14,p=.001.Theresponsetimeswerefasterfor p sadfacerecognition(M=0.74,SD=0.17)thanforangryfacerecognition(M=0.77, SD=0.18).Nomaineffectofgroupwasobserved,F(1,69)=1.41,ns",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "11.42",
+    "df1": "1",
+    "df2": "69",
+    "p": "< .001",
+    "quote": "Wealsoconducted2(group)x3(block)x2(emotion:sadvs.angry)ANOVAforresponse time.Asignificantmaineffectofblockwasobserved,F(2,138)=24.54,\u03b7 2=0.26,p<.0001. p Post-hoccontrastsrevealedthatresponsetimes(sec)werefasterinblock3(M=0.74, SD=0.18)thaninblock1(M=0.83,SD=0.23),F(1,69)=22.26,\u03b7 2=0.24,p<.0001,andin p block2(M=0.73,SD=0.18)thaninblock1,F(1,69)=40.81,\u03b7 2=0.37,p<.0001.Nodiffer- p encewasfoundbetweenblock2andblock3,F(1,69)=0.179,ns.Asignificantmaineffectof emotionwasobserved,F(1,69)=11.42,\u03b7 2=0.14,p=.001.Theresponsetimeswerefasterfor p sadfacerecognition(M=0.74,SD=0.17)thanforangryfacerecognition(M=0.77, SD=0.18).Nomaineffectofgroupwasobserved,F(1,69)=1.41,ns",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "4.68",
+    "df1": "2",
+    "df2": "138",
+    "p": "= .011",
+    "n": "138",
+    "df_rule": "2n - 2",
+    "quote": "Therewasasignificantthree-wayinteraction,F(2,138)=4.68,\u03b7 2=0.06,p=.011.Todisen- p tangletheinteractioneffect,2(group)x2(emotion)ANOVAswereconductedseparatelyfor eachblock.Forblock1,therewasnomaineffectofemotion,F(1,69)=1.90,orgroup,F(1,69) =0.69,andnointeractioneffect,F(1,69)=0.02.Forblock2,therewasamaineffectofemo- tion,F(1,69)=16.96,\u03b7 2=0.20,p<.0001,withfasterresponsetimesforsadfaces(M=0.70, p SD=0.16)thanforangryfaces(M=0.75,SD=0.19).Wefoundnomaineffectofgroup,F (1,69)=1.39,orinteractioneffect,F(1,69)=0.22.Forblock3,wefoundasignificantinterac- tioneffectofgroupandemotion,F(1,69)=7.64,\u03b7 2=0.10,p=.007(Fig2).Post-hocttests p revealedthatsadrecognitionwasfasterinthetraininggroup(M=0.67,SD=0.16)thaninthe controlgroup(M=0.75,SD=0.18),t=2.15,d=0.51,p=.035.Theresponsetimeforanger Fig2.Meansandstandarderrorsofthemeanresponsetimesbygroupandblock.Theerrorbarsrepresentthestandard errorsofthemeans. https://doi.org/10.1371/journal.pone.0291979.g002 PLOSONE|https://doi.org/10.1371/journal.pone.0291979 November7,2024 9/16",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "16.96",
+    "df1": "1",
+    "df2": "69",
+    "p": "< .0001",
+    "n": "69",
+    "df_rule": "n - 1",
+    "quote": "Therewasasignificantthree-wayinteraction,F(2,138)=4.68,\u03b7 2=0.06,p=.011.Todisen- p tangletheinteractioneffect,2(group)x2(emotion)ANOVAswereconductedseparatelyfor eachblock.Forblock1,therewasnomaineffectofemotion,F(1,69)=1.90,orgroup,F(1,69) =0.69,andnointeractioneffect,F(1,69)=0.02.Forblock2,therewasamaineffectofemo- tion,F(1,69)=16.96,\u03b7 2=0.20,p<.0001,withfasterresponsetimesforsadfaces(M=0.70, p SD=0.16)thanforangryfaces(M=0.75,SD=0.19).Wefoundnomaineffectofgroup,F (1,69)=1.39,orinteractioneffect,F(1,69)=0.22.Forblock3,wefoundasignificantinterac- tioneffectofgroupandemotion,F(1,69)=7.64,\u03b7 2=0.10,p=.007(Fig2).Post-hocttests p revealedthatsadrecognitionwasfasterinthetraininggroup(M=0.67,SD=0.16)thaninthe controlgroup(M=0.75,SD=0.18),t=2.15,d=0.51,p=.035.Theresponsetimeforanger Fig2.Meansandstandarderrorsofthemeanresponsetimesbygroupandblock.Theerrorbarsrepresentthestandard errorsofthemeans. https://doi.org/10.1371/journal.pone.0291979.g002 PLOSONE|https://doi.org/10.1371/journal.pone.0291979 November7,2024 9/16",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "7.64",
+    "df1": "1",
+    "df2": "69",
+    "p": "= .007",
+    "n": "69",
+    "df_rule": "n - 1",
+    "quote": "Therewasasignificantthree-wayinteraction,F(2,138)=4.68,\u03b7 2=0.06,p=.011.Todisen- p tangletheinteractioneffect,2(group)x2(emotion)ANOVAswereconductedseparatelyfor eachblock.Forblock1,therewasnomaineffectofemotion,F(1,69)=1.90,orgroup,F(1,69) =0.69,andnointeractioneffect,F(1,69)=0.02.Forblock2,therewasamaineffectofemo- tion,F(1,69)=16.96,\u03b7 2=0.20,p<.0001,withfasterresponsetimesforsadfaces(M=0.70, p SD=0.16)thanforangryfaces(M=0.75,SD=0.19).Wefoundnomaineffectofgroup,F (1,69)=1.39,orinteractioneffect,F(1,69)=0.22.Forblock3,wefoundasignificantinterac- tioneffectofgroupandemotion,F(1,69)=7.64,\u03b7 2=0.10,p=.007(Fig2).Post-hocttests p revealedthatsadrecognitionwasfasterinthetraininggroup(M=0.67,SD=0.16)thaninthe controlgroup(M=0.75,SD=0.18),t=2.15,d=0.51,p=.035.Theresponsetimeforanger Fig2.Meansandstandarderrorsofthemeanresponsetimesbygroupandblock.Theerrorbarsrepresentthestandard errorsofthemeans. https://doi.org/10.1371/journal.pone.0291979.g002 PLOSONE|https://doi.org/10.1371/journal.pone.0291979 November7,2024 9/16",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "3.60",
+    "n": "13",
+    "quote": "Orienting Angryface 3.60 13.16 4.86 17.44",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "13.16",
+    "n": "13",
+    "quote": "Orienting Angryface 3.60 13.16 4.86 17.44",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "4.86",
+    "n": "17",
+    "quote": "Orienting Angryface 3.60 13.16 4.86 17.44",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "17.44",
+    "n": "17",
+    "quote": "Orienting Angryface 3.60 13.16 4.86 17.44",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "0.70",
+    "n": "10.90",
+    "quote": "Fearfulface 0.70 10.90 0.50 16.43",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "0.50",
+    "n": "16.43",
+    "quote": "Fearfulface 0.70 10.90 0.50 16.43",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "5.80",
+    "n": "14.90",
+    "quote": "Happyface 5.80 14.90 6.99 15.26",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "6.99",
+    "n": "15.26",
+    "quote": "Happyface 5.80 14.90 6.99 15.26",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "-1.89",
+    "n": "12",
+    "quote": "Sadface \u22121.89 12.71 \u22121.24 18.62",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "12.71",
+    "n": "12",
+    "quote": "Sadface \u22121.89 12.71 \u22121.24 18.62",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "-1.24",
+    "n": "18",
+    "quote": "Sadface \u22121.89 12.71 \u22121.24 18.62",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "18.62",
+    "n": "18",
+    "quote": "Sadface \u22121.89 12.71 \u22121.24 18.62",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "-0.54",
+    "n": "14",
+    "quote": "Disengagement Angryface \u22120.54 14.72 0.29 17.54",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "14.72",
+    "n": "14",
+    "quote": "Disengagement Angryface \u22120.54 14.72 0.29 17.54",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "0.29",
+    "n": "17",
+    "quote": "Disengagement Angryface \u22120.54 14.72 0.29 17.54",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "17.54",
+    "n": "17",
+    "quote": "Disengagement Angryface \u22120.54 14.72 0.29 17.54",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "-1.00",
+    "n": "13.39",
+    "quote": "Fearfulface \u22121.00 13.39 1.26 18.89",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "1.26",
+    "n": "18.89",
+    "quote": "Fearfulface \u22121.00 13.39 1.26 18.89",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "-9.63",
+    "n": "null",
+    "quote": "Happyface \u22129.63 10.69 \u22126.63 17.71",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "10.69",
+    "n": "null",
+    "quote": "Happyface \u22129.63 10.69 \u22126.63 17.71",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "-6.63",
+    "n": "null",
+    "quote": "Happyface \u22129.63 10.69 \u22126.63 17.71",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "17.71",
+    "n": "null",
+    "quote": "Happyface \u22129.63 10.69 \u22126.63 17.71",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "-7.03",
+    "n": "12",
+    "quote": "Sadface \u22127.03 12.86 \u22123.40 16.15",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "-3.40",
+    "n": "12",
+    "quote": "Sadface \u22127.03 12.86 \u22123.40 16.15",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.64",
+    "df1": null,
+    "df2": null,
+    "p": "= ns",
+    "quote": "PLOS ONE EmotionalPRTandsadrecognitionbias recognitiondidnotdifferbetweenthetraining(M=0.73,SD=0.17)andcontrolgroups (M=0.76,SD=0.19),t=0.64,ns",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "6.02",
+    "df1": "3",
+    "df2": "207",
+    "p": "= .001",
+    "quote": "Table2showsthemeansandstandarddeviationsoftheattentionalori- entinganddisengagementscoresforeachemotionacrossgroups.A2(group)x4(emotion) ANOVAonattentionalorientingrevealedasignificantmaineffectofemotion,F(3,207)= 6.02,\u03b7 2=0.08,p=.001.Post-hoccontrastsrevealedthatoverallorientingscoresweregreater p forhappyfacesthanforfearfulfaces,F(1,69)=10.42,\u03b7 2=0.13,p=.002,andsadfaces,F p (1,69)=14.19,\u03b7 2=0.17,p<.0001.Theorientingscoresforangryfacesweregreaterthan p thoseforsadfaces,F(1,69)=7.04,\u03b7 2=0.09,p=.010.Therewerenodifferencesbetweensad p andfearfulfaces,F(1,69)=1.10,angryandfearfulfaces,F(1,69)=2.92,orangryandhappy faces,F(1,69)=1.12.Nomaineffectofgrouporinteractioneffectwasrevealed,Fs<0.09",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "8.23",
+    "df1": "3",
+    "df2": "207",
+    "p": "<.0001",
+    "quote": "A2(group)x4(emotion)ANOVAonattentionaldisengagementrevealedasignificant maineffectofemotion,F(3,207)=8.23,\u03b7 2=0.11,p<.0001.Post-hoccontrastsrevealedthat p disengagementscoresweregreaterforangryfacesthanforhappyfaces,F(1,69)=14.54,\u03b7 2= p 0.17,p<.0001,andsadfaces,F(1,69)=5.19,\u03b7 2=0.07,p=.026.Thedisengagementscores p forfearfulfacesweregreaterthanforhappy,F(1,69)=22.74,\u03b7 2=0.25,p<.0001,andsad p faces,F(1,69)=7.50,\u03b7 2=0.10,p=.008.Nodifferenceswerefoundbetweensadandhappy p faces,F(1,69)=2.62,orbetweenangryandfearfulfaces,F(1,69)=0.02.Therewasnomain effectofgrouporgroupxemotioninteraction,Fs<0.8",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "13.16",
+    "n": "30",
+    "quote": "ThisapproachwaschosenbecausethedatafromBlock3moreaccuratelyreflectstherecogni- tionbiasacquiredthroughtheintervention.Withorientingscoresforsadfacesasthedepen- dentvariable,resultsindicatedthepresenceofamoderationeffectoftraining,b=13.16, SE=6.66,t=1.97,p=.052.Simpleslopeanalysesrevealedthatrecognitionbiaspredicted fasterorientingtosadfacesinthetraininggroup,b=23.13,SE=9.47,95%CI[4.23,42.04], t=2.44,p=.017,butnotinthecontrolgroup,b=\u22123.18,SE=9.38,95%CI[\u221221.91,15.54],t= \u22120.34,ns(Fig3A).Withthedisengagementscoresforsadfacesasthedependentvariable,we Traininggroup Controlgroup https://doi.org/10.1371/journal.pone.0291979.t002 PLOSONE|https://doi.org/10.1371/journal.pone.0291979 November7,2024 10/16",
+    "page_hint": 10
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.97",
+    "df1": null,
+    "df2": null,
+    "p": "= .052",
+    "quote": "ThisapproachwaschosenbecausethedatafromBlock3moreaccuratelyreflectstherecogni- tionbiasacquiredthroughtheintervention.Withorientingscoresforsadfacesasthedepen- dentvariable,resultsindicatedthepresenceofamoderationeffectoftraining,b=13.16, SE=6.66,t=1.97,p=.052.Simpleslopeanalysesrevealedthatrecognitionbiaspredicted fasterorientingtosadfacesinthetraininggroup,b=23.13,SE=9.47,95%CI[4.23,42.04], t=2.44,p=.017,butnotinthecontrolgroup,b=\u22123.18,SE=9.38,95%CI[\u221221.91,15.54],t= \u22120.34,ns(Fig3A).Withthedisengagementscoresforsadfacesasthedependentvariable,we Traininggroup Controlgroup https://doi.org/10.1371/journal.pone.0291979.t002 PLOSONE|https://doi.org/10.1371/journal.pone.0291979 November7,2024 10/16",
+    "page_hint": 10
+   },
+   {
+    "kind": "mean",
+    "mean": "6.44",
+    "n": "null",
+    "quote": "Distress Emotionalclip 6.44 1.48 6.42 1.25",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "6.42",
+    "n": "null",
+    "quote": "Distress Emotionalclip 6.44 1.48 6.42 1.25",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "1.82",
+    "n": "null",
+    "quote": "Neutralclip 1.82 0.72 1.59 0.63",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "1.59",
+    "n": "null",
+    "quote": "Neutralclip 1.82 0.72 1.59 0.63",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "7.30",
+    "n": "null",
+    "quote": "Concern Emotionalclip 7.30 1.05 7.46 0.95",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "7.46",
+    "n": "null",
+    "quote": "Concern Emotionalclip 7.30 1.05 7.46 0.95",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "1.85",
+    "n": "null",
+    "quote": "Neutralclip 1.85 0.70 1.64 0.58",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "1.64",
+    "n": "null",
+    "quote": "Neutralclip 1.85 0.70 1.64 0.58",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "6.62",
+    "n": "30",
+    "quote": "Helpingintentions Emotionalclip 6.62 1.42 7.17 1.09",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "7.17",
+    "n": "30",
+    "quote": "Helpingintentions Emotionalclip 6.62 1.42 7.17 1.09",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-1.57",
+    "df1": null,
+    "df2": null,
+    "p": "= ns",
+    "n": null,
+    "df_rule": null,
+    "quote": "Scatterplotsshowingasignificantpositiveassociationbetweenrecognitionbiasandorientingtosadfaces(A)and empathicconcern(B)inthetraininggroupbutnotinthecontrolgroup. https://doi.org/10.1371/journal.pone.0291979.g003 didnotfindsignificantmoderationeffect,b=\u22129.85,SE=6.26,t=\u22121.57,ns.Similarly,moder- ationanalyseswiththeorientinganddisengagementscoresforangryfacesrevealednostatisti- callysignificantmoderationeffects,b=3.22,SE=6.67,t=.48,p=.63fororienting,andb= \u22129.50,SE=6.91,t=\u22121.37,p=.17fordisengagement,respectively",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": ".48",
+    "df1": null,
+    "df2": null,
+    "p": "= .63",
+    "n": null,
+    "df_rule": null,
+    "quote": "Scatterplotsshowingasignificantpositiveassociationbetweenrecognitionbiasandorientingtosadfaces(A)and empathicconcern(B)inthetraininggroupbutnotinthecontrolgroup. https://doi.org/10.1371/journal.pone.0291979.g003 didnotfindsignificantmoderationeffect,b=\u22129.85,SE=6.26,t=\u22121.57,ns.Similarly,moder- ationanalyseswiththeorientinganddisengagementscoresforangryfacesrevealednostatisti- callysignificantmoderationeffects,b=3.22,SE=6.67,t=.48,p=.63fororienting,andb= \u22129.50,SE=6.91,t=\u22121.37,p=.17fordisengagement,respectively",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-1.37",
+    "df1": null,
+    "df2": null,
+    "p": "= .17",
+    "n": null,
+    "df_rule": null,
+    "quote": "Scatterplotsshowingasignificantpositiveassociationbetweenrecognitionbiasandorientingtosadfaces(A)and empathicconcern(B)inthetraininggroupbutnotinthecontrolgroup. https://doi.org/10.1371/journal.pone.0291979.g003 didnotfindsignificantmoderationeffect,b=\u22129.85,SE=6.26,t=\u22121.57,ns.Similarly,moder- ationanalyseswiththeorientinganddisengagementscoresforangryfacesrevealednostatisti- callysignificantmoderationeffects,b=3.22,SE=6.67,t=.48,p=.63fororienting,andb= \u22129.50,SE=6.91,t=\u22121.37,p=.17fordisengagement,respectively",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.66",
+    "df1": null,
+    "df2": null,
+    "p": "= ns",
+    "n": "30",
+    "quote": "Table3presentsthemeansandstandarddeviationsofempathic distress,empathicconcern,andhelpingintentionsacrossgroups.Independentsamplest-tests revealednogroupdifferencesintheadjustedempathicdistress(traininggroup,M=4.63, SD=1.42;controlgroup,M=4.84,SD=1.21),t=0.66,ns,adjustedempathicconcern(train- ing,M=5.45,SD=1.25;control,M=5.82,SD=1.02),t=1.39,ns,andhelpingintentions scores(training,M=6.62,SD=1.42;control,M=7.17,SD=1.09),t=1.85,ns",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.39",
+    "df1": null,
+    "df2": null,
+    "p": "= ns",
+    "n": "30",
+    "quote": "Table3presentsthemeansandstandarddeviationsofempathic distress,empathicconcern,andhelpingintentionsacrossgroups.Independentsamplest-tests revealednogroupdifferencesintheadjustedempathicdistress(traininggroup,M=4.63, SD=1.42;controlgroup,M=4.84,SD=1.21),t=0.66,ns,adjustedempathicconcern(train- ing,M=5.45,SD=1.25;control,M=5.82,SD=1.02),t=1.39,ns,andhelpingintentions scores(training,M=6.62,SD=1.42;control,M=7.17,SD=1.09),t=1.85,ns",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.85",
+    "df1": null,
+    "df2": null,
+    "p": "= ns",
+    "n": "30",
+    "quote": "Table3presentsthemeansandstandarddeviationsofempathic distress,empathicconcern,andhelpingintentionsacrossgroups.Independentsamplest-tests revealednogroupdifferencesintheadjustedempathicdistress(traininggroup,M=4.63, SD=1.42;controlgroup,M=4.84,SD=1.21),t=0.66,ns,adjustedempathicconcern(train- ing,M=5.45,SD=1.25;control,M=5.82,SD=1.02),t=1.39,ns,andhelpingintentions scores(training,M=6.62,SD=1.42;control,M=7.17,SD=1.09),t=1.85,ns",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.17",
+    "df1": null,
+    "df2": null,
+    "p": "= .03",
+    "quote": "PLOS ONE EmotionalPRTandsadrecognitionbias empathicdistressratingsenteredasthedependentvariables,andgroupasthemoderator.We foundasignificantinteractioneffectwithempathicconcernscores,b=1.04,SE=.48,t=2.17, p=.03,indicatingthepresenceofamoderationeffectoftraining(Fig3B).Simpleslopeanaly- sesrevealedthatrecognitionbiaspredictedincreasedempathicconcernratingsinthetraining group,b=1.43,SE=.69,95%CI[.06,2.80],t=2.09,p=.04,butnotinthecontrolgroup,b= \u2212.66,SE=.68,95%CI[\u22122.01,.69],t=\u22120.97,ns.Whereas,therewasnomoderationeffectwith empathicdistressratings,b=.62,SE=.56,t=1.10,ns",
+    "page_hint": 12
+   }
+  ],
+  "s06": [
+   {
+    "kind": "mean",
+    "mean": "1.48",
+    "n": "85",
+    "quote": "1.Anxious 1.48 2.59 3.35 37.14 <.001 .227 .37*** -.001 -.11\u2020 -.29***",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "2.59",
+    "n": "88",
+    "quote": "1.Anxious 1.48 2.59 3.35 37.14 <.001 .227 .37*** -.001 -.11\u2020 -.29***",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "3.35",
+    "n": "83",
+    "quote": "1.Anxious 1.48 2.59 3.35 37.14 <.001 .227 .37*** -.001 -.11\u2020 -.29***",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "34.15",
+    "df1": "1",
+    "df2": null,
+    "p": "< .001",
+    "n": "34",
+    "quote": "2.Angry 3.25 5.28 4.64 34.15 <.001 .213 .12\u2020 .07 -.13*",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": ".213",
+    "df1": "1",
+    "df2": "1",
+    "p": ".12\u2020",
+    "n": "256",
+    "quote": "2.Angry 3.25 5.28 4.64 34.15 <.001 .213 .12\u2020 .07 -.13*",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": ".12",
+    "df1": "1",
+    "df2": "1",
+    "p": ".07",
+    "n": "256",
+    "quote": "2.Angry 3.25 5.28 4.64 34.15 <.001 .213 .12\u2020 .07 -.13*",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": "-.13",
+    "df1": "1",
+    "df2": "1",
+    "p": ".13*",
+    "n": "256",
+    "quote": "2.Angry 3.25 5.28 4.64 34.15 <.001 .213 .12\u2020 .07 -.13*",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "5.00",
+    "n": "256",
+    "quote": "3.IER 5.00 5.15 5.04 0.44 .648 .003 .14* .07",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "5.15",
+    "n": "256",
+    "quote": "3.IER 5.00 5.15 5.04 0.44 .648 .003 .14* .07",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "5.04",
+    "n": "256",
+    "quote": "3.IER 5.00 5.15 5.04 0.44 .648 .003 .14* .07",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "(1.85)",
+    "df1": null,
+    "df2": null,
+    "p": "= .139",
+    "n": "256",
+    "df_rule": "2n - 2",
+    "quote": "3.IER 5.00 5.15 5.04 0.44 .648 .003 .14* .07",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "(1.42)",
+    "df1": null,
+    "df2": null,
+    "p": "= .279",
+    "n": "256",
+    "df_rule": "2n - 2",
+    "quote": "3.IER 5.00 5.15 5.04 0.44 .648 .003 .14* .07",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": ".14*",
+    "df1": null,
+    "df2": null,
+    "p": "= .003",
+    "n": "256",
+    "quote": "3.IER 5.00 5.15 5.04 0.44 .648 .003 .14* .07",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "5.15",
+    "n": "256",
+    "quote": "4.Sympathy 5.15 5.29 5.07 0.85 .428 .007 .62***",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "5.29",
+    "n": "256",
+    "quote": "4.Sympathy 5.15 5.29 5.07 0.85 .428 .007 .62***",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "5.07",
+    "n": "256",
+    "quote": "4.Sympathy 5.15 5.29 5.07 0.85 .428 .007 .62***",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": "0.85",
+    "df1": null,
+    "df2": null,
+    "p": "= .007",
+    "n": "256",
+    "df_rule": "N=256",
+    "quote": "4.Sympathy 5.15 5.29 5.07 0.85 .428 .007 .62***",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "5.20",
+    "n": "256",
+    "quote": "5.Support. 5.20 4.89 4.93 2.62 .074 .020 -",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.62",
+    "df1": null,
+    "df2": null,
+    "p": "= .074",
+    "quote": "5.Support. 5.20 4.89 4.93 2.62 .074 .020 -",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.21",
+    "df1": null,
+    "df2": null,
+    "p": "= .028",
+    "n": "256",
+    "LL": "0.07",
+    "UL": "0.14",
+    "quote": "Sympathy IER 0.16 0.07 0.14 2.21 .028 0.02 0.29",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "0.04",
+    "n": "256",
+    "quote": "DesirabilityCon. 0.004 0.05 0.01 0.09 .929 -0.09 0.10",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "0.09",
+    "n": "256",
+    "quote": "DesirabilityCon. 0.004 0.05 0.01 0.09 .929 -0.09 0.10",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "-0.09",
+    "n": "256",
+    "quote": "DesirabilityCon. 0.004 0.05 0.01 0.09 .929 -0.09 0.10",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "0.10",
+    "n": "256",
+    "quote": "DesirabilityCon. 0.004 0.05 0.01 0.09 .929 -0.09 0.10",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.20",
+    "df1": null,
+    "df2": null,
+    "p": "= .230",
+    "n": "256",
+    "LL": "0.09",
+    "UL": "0.10",
+    "quote": "ResidualContrast 0.10 0.09 0.08 1.20 .230 -0.07 0.27",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "-0.05",
+    "n": "256",
+    "quote": "IERxDes.Con. -0.05 0.05 -0.07 -1.05 .295 -0.15 0.04",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "0.05",
+    "n": "256",
+    "quote": "IERxDes.Con. -0.05 0.05 -0.07 -1.05 .295 -0.15 0.04",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "-0.07",
+    "n": "256",
+    "quote": "IERxDes.Con. -0.05 0.05 -0.07 -1.05 .295 -0.15 0.04",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "-1.05",
+    "n": "256",
+    "quote": "IERxDes.Con. -0.05 0.05 -0.07 -1.05 .295 -0.15 0.04",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "0.04",
+    "n": "256",
+    "quote": "IERxDes.Con. -0.05 0.05 -0.07 -1.05 .295 -0.15 0.04",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.03",
+    "df1": null,
+    "df2": null,
+    "p": "= .647",
+    "quote": "IERxRes.Con -0.04 0.09 -0.03 -0.46 .647 -0.21 0.13",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.21",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "quote": "IERxRes.Con -0.04 0.09 -0.03 -0.46 .647 -0.21 0.13",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.13",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "quote": "IERxRes.Con -0.04 0.09 -0.03 -0.46 .647 -0.21 0.13",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.29",
+    "df1": null,
+    "df2": null,
+    "p": "= .198",
+    "n": "256",
+    "LL": "0.06",
+    "UL": "0.08",
+    "quote": "Supportiveness IER 0.08 0.06 0.08 1.29 .198 -0.04 0.20",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-2.31",
+    "df1": null,
+    "df2": null,
+    "p": "= .021",
+    "quote": "DesirabilityCon. -0.10 0.04 -0.14 -2.31 .021 -0.18 -0.02",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.03",
+    "df1": null,
+    "df2": null,
+    "p": "= .703",
+    "quote": "ResidualContrast -0.03 0.07 -0.02 -0.38 .703 -0.17 0.12",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.07",
+    "df1": null,
+    "df2": null,
+    "p": "= .703",
+    "quote": "ResidualContrast -0.03 0.07 -0.02 -0.38 .703 -0.17 0.12",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.02",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "quote": "ResidualContrast -0.03 0.07 -0.02 -0.38 .703 -0.17 0.12",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.38",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "quote": "ResidualContrast -0.03 0.07 -0.02 -0.38 .703 -0.17 0.12",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.17",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "quote": "ResidualContrast -0.03 0.07 -0.02 -0.38 .703 -0.17 0.12",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.12",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "quote": "ResidualContrast -0.03 0.07 -0.02 -0.38 .703 -0.17 0.12",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "0.04",
+    "n": "256",
+    "quote": "IERxDes.Con. 0.04 0.04 0.07 1.05 .294 -0.04 0.13",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "0.07",
+    "n": "256",
+    "quote": "IERxDes.Con. 0.04 0.04 0.07 1.05 .294 -0.04 0.13",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.05",
+    "df1": null,
+    "df2": null,
+    "p": "= .294",
+    "n": "256",
+    "df_rule": "2n - 2",
+    "quote": "IERxDes.Con. 0.04 0.04 0.07 1.05 .294 -0.04 0.13",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.01",
+    "df1": null,
+    "df2": null,
+    "p": "= .865",
+    "quote": "IERxRes.Con -0.01 0.08 -0.01 -0.17 .865 -0.16 0.14",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.08",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "quote": "IERxRes.Con -0.01 0.08 -0.01 -0.17 .865 -0.16 0.14",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.01",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "quote": "IERxRes.Con -0.01 0.08 -0.01 -0.17 .865 -0.16 0.14",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.17",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "quote": "IERxRes.Con -0.01 0.08 -0.01 -0.17 .865 -0.16 0.14",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.14",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "quote": "IERxRes.Con -0.01 0.08 -0.01 -0.17 .865 -0.16 0.14",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.00",
+    "df1": null,
+    "df2": null,
+    "p": "= .001",
+    "quote": "Aone-factorialANOVAshowedthat,asexpected,theclipsreporting undesiredbehaviourelicitedmorenegativeemotionsthanthecontrolclip(fordescriptives, correlations,andstatisticsonaconditionmaineffect,seeTable1).Specifically,theterrorclip elicitedmoreanxietythanthefraud(p=.001)andthecontrolclip(p<.001)andthefraud clipelicitedmoreangerthantheterrorclip(p=.011).Moreover,thefraudclipelicitedmore anxiety(p<.001)andtheterrorclipmoreanger(p<.001)thanthecontrolclip.Thus,our behaviourmanipulationappearstohavebeensuccessful",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.00",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "quote": "Aone-factorialANOVAshowedthat,asexpected,theclipsreporting undesiredbehaviourelicitedmorenegativeemotionsthanthecontrolclip(fordescriptives, correlations,andstatisticsonaconditionmaineffect,seeTable1).Specifically,theterrorclip elicitedmoreanxietythanthefraud(p=.001)andthecontrolclip(p<.001)andthefraud clipelicitedmoreangerthantheterrorclip(p=.011).Moreover,thefraudclipelicitedmore anxiety(p<.001)andtheterrorclipmoreanger(p<.001)thanthecontrolclip.Thus,our behaviourmanipulationappearstohavebeensuccessful",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.00",
+    "df1": null,
+    "df2": null,
+    "p": "= .011",
+    "quote": "Aone-factorialANOVAshowedthat,asexpected,theclipsreporting undesiredbehaviourelicitedmorenegativeemotionsthanthecontrolclip(fordescriptives, correlations,andstatisticsonaconditionmaineffect,seeTable1).Specifically,theterrorclip elicitedmoreanxietythanthefraud(p=.001)andthecontrolclip(p<.001)andthefraud clipelicitedmoreangerthantheterrorclip(p=.011).Moreover,thefraudclipelicitedmore anxiety(p<.001)andtheterrorclipmoreanger(p<.001)thanthecontrolclip.Thus,our behaviourmanipulationappearstohavebeensuccessful",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.00",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "quote": "Aone-factorialANOVAshowedthat,asexpected,theclipsreporting undesiredbehaviourelicitedmorenegativeemotionsthanthecontrolclip(fordescriptives, correlations,andstatisticsonaconditionmaineffect,seeTable1).Specifically,theterrorclip elicitedmoreanxietythanthefraud(p=.001)andthecontrolclip(p<.001)andthefraud clipelicitedmoreangerthantheterrorclip(p=.011).Moreover,thefraudclipelicitedmore anxiety(p<.001)andtheterrorclipmoreanger(p<.001)thanthecontrolclip.Thus,our behaviourmanipulationappearstohavebeensuccessful",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.00",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "quote": "Aone-factorialANOVAshowedthat,asexpected,theclipsreporting undesiredbehaviourelicitedmorenegativeemotionsthanthecontrolclip(fordescriptives, correlations,andstatisticsonaconditionmaineffect,seeTable1).Specifically,theterrorclip elicitedmoreanxietythanthefraud(p=.001)andthecontrolclip(p<.001)andthefraud clipelicitedmoreangerthantheterrorclip(p=.011).Moreover,thefraudclipelicitedmore anxiety(p<.001)andtheterrorclipmoreanger(p<.001)thanthecontrolclip.Thus,our behaviourmanipulationappearstohavebeensuccessful",
+    "page_hint": 9
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.00",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "quote": "Aone-factorialANOVAshowedthat,asexpected,theclipsreporting undesiredbehaviourelicitedmorenegativeemotionsthanthecontrolclip(fordescriptives, correlations,andstatisticsonaconditionmaineffect,seeTable1).Specifically,theterrorclip elicitedmoreanxietythanthefraud(p=.001)andthecontrolclip(p<.001)andthefraud clipelicitedmoreangerthantheterrorclip(p=.011).Moreover,thefraudclipelicitedmore anxiety(p<.001)andtheterrorclipmoreanger(p<.001)thanthecontrolclip.Thus,our behaviourmanipulationappearstohavebeensuccessful",
+    "page_hint": 9
+   },
+   {
+    "kind": "mean",
+    "mean": "4.82",
+    "n": "92",
+    "quote": "IER 4.82(1.14) 4.73(1.12) 0.54 .593 0.09 -0.24 0.43 .32*** .37***",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "4.73",
+    "n": "86",
+    "quote": "IER 4.82(1.14) 4.73(1.12) 0.54 .593 0.09 -0.24 0.43 .32*** .37***",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.54",
+    "df1": "92",
+    "df2": "86",
+    "p": "= .593",
+    "quote": "IER 4.82(1.14) 4.73(1.12) 0.54 .593 0.09 -0.24 0.43 .32*** .37***",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.09",
+    "df1": "92",
+    "df2": "86",
+    "p": "= .43",
+    "quote": "IER 4.82(1.14) 4.73(1.12) 0.54 .593 0.09 -0.24 0.43 .32*** .37***",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.24",
+    "df1": "92",
+    "df2": "86",
+    "p": "= .37***",
+    "quote": "IER 4.82(1.14) 4.73(1.12) 0.54 .593 0.09 -0.24 0.43 .32*** .37***",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "4.78",
+    "n": "92",
+    "quote": "sympathy 4.78(1.19) 4.33(1.09) 2.62 .010 0.45 0.11 0.79 .52***",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "4.33",
+    "n": "86",
+    "quote": "sympathy 4.78(1.19) 4.33(1.09) 2.62 .010 0.45 0.11 0.79 .52***",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.62",
+    "df1": null,
+    "df2": null,
+    "p": "= .010",
+    "n1": "92",
+    "n2": "86",
+    "df_rule": "n1 + n2 - 4",
+    "quote": "sympathy 4.78(1.19) 4.33(1.09) 2.62 .010 0.45 0.11 0.79 .52***",
+    "page_hint": 11
+   },
+   {
+    "kind": "r",
+    "r": "0.45",
+    "n1": "92",
+    "n2": "86",
+    "quote": "sympathy 4.78(1.19) 4.33(1.09) 2.62 .010 0.45 0.11 0.79 .52***",
+    "page_hint": 11
+   },
+   {
+    "kind": "r",
+    "r": "0.11",
+    "n1": "92",
+    "n2": "86",
+    "quote": "sympathy 4.78(1.19) 4.33(1.09) 2.62 .010 0.45 0.11 0.79 .52***",
+    "page_hint": 11
+   },
+   {
+    "kind": "r",
+    "r": "0.79",
+    "n1": "92",
+    "n2": "86",
+    "quote": "sympathy 4.78(1.19) 4.33(1.09) 2.62 .010 0.45 0.11 0.79 .52***",
+    "page_hint": 11
+   },
+   {
+    "kind": "r",
+    "r": "0.52",
+    "n1": "92",
+    "n2": "86",
+    "p": "***",
+    "quote": "sympathy 4.78(1.19) 4.33(1.09) 2.62 .010 0.45 0.11 0.79 .52***",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "4.58",
+    "n": "92",
+    "quote": "supportiveness 4.58(1.15) 4.40(1.10) 1.03 .306 0.17 -0.16 0.51 -",
+    "page_hint": 11
+   },
+   {
+    "kind": "mean",
+    "mean": "4.40",
+    "n": "86",
+    "quote": "supportiveness 4.58(1.15) 4.40(1.10) 1.03 .306 0.17 -0.16 0.51 -",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.03",
+    "df1": null,
+    "df2": null,
+    "p": "= .306",
+    "quote": "supportiveness 4.58(1.15) 4.40(1.10) 1.03 .306 0.17 -0.16 0.51 -",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": "0.17",
+    "df1": null,
+    "df2": null,
+    "p": "= .51",
+    "quote": "supportiveness 4.58(1.15) 4.40(1.10) 1.03 .306 0.17 -0.16 0.51 -",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": "-0.16",
+    "df1": null,
+    "df2": null,
+    "p": "= .16",
+    "quote": "supportiveness 4.58(1.15) 4.40(1.10) 1.03 .306 0.17 -0.16 0.51 -",
+    "page_hint": 11
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "4.48",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "n": "178",
+    "df_rule": "LL - UL",
+    "quote": "Sympathy IER 0.37 0.08 0.32 4.48 <.001 0.21 0.53",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.18",
+    "df1": null,
+    "df2": null,
+    "p": "= .011",
+    "n": "178",
+    "df_rule": "LL - UL",
+    "quote": "Behaviour -0.21 0.08 -0.18 -2.57 .011 -0.37 -0.05",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-2.57",
+    "df1": null,
+    "df2": null,
+    "p": "= .011",
+    "n": "178",
+    "df_rule": "LL - UL",
+    "quote": "Behaviour -0.21 0.08 -0.18 -2.57 .011 -0.37 -0.05",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.75",
+    "df1": null,
+    "df2": null,
+    "p": "= .456",
+    "n": "178",
+    "LL": "-0.05",
+    "UL": "0.10",
+    "quote": "IERxBehaviour -0.06 0.08 -0.05 -0.75 .456 -0.22 0.10",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "5.24",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "n": "178",
+    "df_rule": "LL - UL",
+    "quote": "Supportiveness IER 0.41 0.08 0.37 5.24 <.001 0.26 0.57",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "-0.07",
+    "n": "178",
+    "quote": "Behaviour -0.07 0.08 -0.06 -0.89 .375 -0.23 0.09",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "0.08",
+    "n": "178",
+    "quote": "Behaviour -0.07 0.08 -0.06 -0.89 .375 -0.23 0.09",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "-0.06",
+    "n": "178",
+    "quote": "Behaviour -0.07 0.08 -0.06 -0.89 .375 -0.23 0.09",
+    "page_hint": 12
+   },
+   {
+    "kind": "mean",
+    "mean": "0.09",
+    "n": "178",
+    "quote": "Behaviour -0.07 0.08 -0.06 -0.89 .375 -0.23 0.09",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.03",
+    "df1": null,
+    "df2": null,
+    "p": "= .629",
+    "n": "178",
+    "LL": "-0.03",
+    "UL": "-0.48",
+    "quote": "IERxBehaviour -0.04 0.08 -0.03 -0.48 .629 -0.19 0.12",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.19",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "n": "178",
+    "LL": "-0.48",
+    "UL": "0.12",
+    "quote": "IERxBehaviour -0.04 0.08 -0.03 -0.48 .629 -0.19 0.12",
+    "page_hint": 12
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "31.44",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "quote": "Anger Behaviour 1.55 0.05 31.44 <.001 1.45 1.64",
+    "page_hint": 15
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "11.47",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "quote": "Anxiety Behaviour 0.40 0.03 11.47 <.001 0.33 0.46",
+    "page_hint": 15
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-1.46",
+    "df1": null,
+    "df2": null,
+    "p": "= .146",
+    "quote": "Sympathy Behaviour -0.06 0.04 -1.46 .146 -0.15 0.02",
+    "page_hint": 15
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.32",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "n": "176",
+    "df_rule": "LL-UL",
+    "quote": "IER 0.32 0.08 3.99 <.001 0.16 0.47",
+    "page_hint": 15
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.16",
+    "df1": null,
+    "df2": null,
+    "p": null,
+    "n": "176",
+    "df_rule": "LL-UL",
+    "quote": "IER 0.32 0.08 3.99 <.001 0.16 0.47",
+    "page_hint": 15
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.47",
+    "df1": null,
+    "df2": null,
+    "p": null,
+    "n": "176",
+    "df_rule": "LL-UL",
+    "quote": "IER 0.32 0.08 3.99 <.001 0.16 0.47",
+    "page_hint": 15
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.02",
+    "df1": null,
+    "df2": null,
+    "p": "= .631",
+    "quote": "IERxBehaviour -0.02 0.05 -0.48 .631 -0.12 0.07",
+    "page_hint": 15
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.05",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "quote": "IERxBehaviour -0.02 0.05 -0.48 .631 -0.12 0.07",
+    "page_hint": 15
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.48",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "quote": "IERxBehaviour -0.02 0.05 -0.48 .631 -0.12 0.07",
+    "page_hint": 15
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.12",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "quote": "IERxBehaviour -0.02 0.05 -0.48 .631 -0.12 0.07",
+    "page_hint": 15
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.06",
+    "df1": null,
+    "df2": null,
+    "p": "= .021",
+    "n": "176",
+    "df_rule": "df not provided",
+    "quote": "Supportiveness Behaviour -0.06 0.03 -2.31 .021 -0.11 -0.01",
+    "page_hint": 15
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.03",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "n": "176",
+    "df_rule": "df not provided",
+    "quote": "Supportiveness Behaviour -0.06 0.03 -2.31 .021 -0.11 -0.01",
+    "page_hint": 15
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-2.31",
+    "df1": null,
+    "df2": null,
+    "p": "= .021",
+    "n": "176",
+    "df_rule": "df not provided",
+    "quote": "Supportiveness Behaviour -0.06 0.03 -2.31 .021 -0.11 -0.01",
+    "page_hint": 15
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.12",
+    "df1": null,
+    "df2": null,
+    "p": "= .002",
+    "n": "176",
+    "df_rule": "LL - UL",
+    "quote": "IER 0.22 0.07 3.12 .002 0.08 0.36",
+    "page_hint": 15
+   },
+   {
+    "kind": "mean",
+    "mean": "0.001",
+    "n": "176",
+    "quote": "IERxBehaviour 0.001 0.03 0.05 .963 -0.05 0.05",
+    "page_hint": 15
+   },
+   {
+    "kind": "mean",
+    "mean": "0.05",
+    "n": "176",
+    "quote": "IERxBehaviour 0.001 0.03 0.05 .963 -0.05 0.05",
+    "page_hint": 15
+   },
+   {
+    "kind": "mean",
+    "mean": "-0.05",
+    "n": "176",
+    "quote": "IERxBehaviour 0.001 0.03 0.05 .963 -0.05 0.05",
+    "page_hint": 15
+   },
+   {
+    "kind": "mean",
+    "mean": "4.87",
+    "n": "374",
+    "quote": "sympathy 4.87(1.22) 4.56(1.23) 2.42 .016 0.31 0.06 0.56 .54***",
+    "page_hint": 17
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.42",
+    "df1": null,
+    "df2": null,
+    "p": "= .016",
+    "quote": "sympathy 4.87(1.22) 4.56(1.23) 2.42 .016 0.31 0.06 0.56 .54***",
+    "page_hint": 17
+   },
+   {
+    "kind": "mean",
+    "mean": "4.88",
+    "n": "374",
+    "quote": "supportiveness 4.88(0.91) 4.52(0.97) 3.70 <.001 0.36 0.17 0.55",
+    "page_hint": 17
+   },
+   {
+    "kind": "mean",
+    "mean": "4.52",
+    "n": "374",
+    "quote": "supportiveness 4.88(0.91) 4.52(0.97) 3.70 <.001 0.36 0.17 0.55",
+    "page_hint": 17
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.70",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "n": "374",
+    "df_rule": null,
+    "quote": "supportiveness 4.88(0.91) 4.52(0.97) 3.70 <.001 0.36 0.17 0.55",
+    "page_hint": 17
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-4.23",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "n": "374",
+    "df_rule": null,
+    "quote": "supportiveness 4.88(0.91) 4.52(0.97) 3.70 <.001 0.36 0.17 0.55",
+    "page_hint": 17
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-4.46",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "n": "374",
+    "df_rule": null,
+    "quote": "supportiveness 4.88(0.91) 4.52(0.97) 3.70 <.001 0.36 0.17 0.55",
+    "page_hint": 17
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-4.00",
+    "df1": null,
+    "df2": null,
+    "p": ".03",
+    "n": "374",
+    "df_rule": null,
+    "quote": "supportiveness 4.88(0.91) 4.52(0.97) 3.70 <.001 0.36 0.17 0.55",
+    "page_hint": 17
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-4.23",
+    "df1": null,
+    "df2": null,
+    "p": "* .20",
+    "n": "374",
+    "df_rule": null,
+    "quote": "supportiveness 4.88(0.91) 4.52(0.97) 3.70 <.001 0.36 0.17 0.55",
+    "page_hint": 17
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-4.46",
+    "df1": null,
+    "df2": null,
+    "p": "** .12",
+    "n": "374",
+    "df_rule": null,
+    "quote": "supportiveness 4.88(0.91) 4.52(0.97) 3.70 <.001 0.36 0.17 0.55",
+    "page_hint": 17
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "4.17",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "n": "374",
+    "LL": "0.06",
+    "UL": "0.21",
+    "coef": "0.26",
+    "quote": "Sympathy IER 0.26 0.06 0.21 4.17 <.001 0.14 0.38",
+    "page_hint": 17
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-2.63",
+    "df1": null,
+    "df2": null,
+    "p": "= .009",
+    "quote": "Behaviour -0.16 0.06 -0.13 -2.63 .009 -0.29 -0.04",
+    "page_hint": 17
+   },
+   {
+    "kind": "mean",
+    "mean": "-0.004",
+    "n": "374",
+    "quote": "IERxBehaviour -0.004 0.06 -0.003 -0.06 .951 -0.13 0.12",
+    "page_hint": 17
+   },
+   {
+    "kind": "mean",
+    "mean": "0.06",
+    "n": "374",
+    "quote": "IERxBehaviour -0.004 0.06 -0.003 -0.06 .951 -0.13 0.12",
+    "page_hint": 17
+   },
+   {
+    "kind": "mean",
+    "mean": "-0.003",
+    "n": "374",
+    "quote": "IERxBehaviour -0.004 0.06 -0.003 -0.06 .951 -0.13 0.12",
+    "page_hint": 17
+   },
+   {
+    "kind": "mean",
+    "mean": "-0.06",
+    "n": "374",
+    "quote": "IERxBehaviour -0.004 0.06 -0.003 -0.06 .951 -0.13 0.12",
+    "page_hint": 17
+   },
+   {
+    "kind": "mean",
+    "mean": ".951",
+    "n": "374",
+    "quote": "IERxBehaviour -0.004 0.06 -0.003 -0.06 .951 -0.13 0.12",
+    "page_hint": 17
+   },
+   {
+    "kind": "mean",
+    "mean": "-0.13",
+    "n": "374",
+    "quote": "IERxBehaviour -0.004 0.06 -0.003 -0.06 .951 -0.13 0.12",
+    "page_hint": 17
+   },
+   {
+    "kind": "mean",
+    "mean": "0.12",
+    "n": "374",
+    "quote": "IERxBehaviour -0.004 0.06 -0.003 -0.06 .951 -0.13 0.12",
+    "page_hint": 17
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "4.32",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "n": "374",
+    "df_rule": "LL - UL",
+    "quote": "Supportiveness IER 0.21 0.05 0.22 4.32 <.001 0.11 0.30",
+    "page_hint": 17
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-3.95",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "n": "374",
+    "df_rule": "N - 2",
+    "quote": "Behaviour -0.19 0.05 -0.20 -3.95 <.001 -0.28 -0.09",
+    "page_hint": 17
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.01",
+    "df1": "0.05",
+    "df2": "0.01",
+    "p": "= .803",
+    "n": "374",
+    "df_rule": "LL - UL",
+    "quote": "IERxBehaviour 0.01 0.05 0.01 0.25 .803 -0.08 0.11",
+    "page_hint": 17
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.08",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "n": "374",
+    "df_rule": "LL - UL",
+    "quote": "IERxBehaviour 0.01 0.05 0.01 0.25 .803 -0.08 0.11",
+    "page_hint": 17
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": "-0.04",
+    "df1": null,
+    "df2": null,
+    "p": "= .277",
+    "n": null,
+    "CI": "[0.10, 0.03]",
+    "quote": "Meta-analyticalinteractioneffectassuggestedbythePerson-Situation InteractionHypothesis Forsympathy(seeFig1,left),themeta-analyticaleffectsizeoftheIERxBehaviourinteraction (-1=control,1=undesiredbehaviour)wasr=-0.04,SE=0.03,z=-1.09,p=.277,CI [- 95% 0.10,0.03].Forsupportiveness(seeFig1,right),theIERxBehaviourinteractioneffectwas equallynegligible,r=0.02,SE=0.03,z=0.51,p=.613,CI [-0.05,0.08].BayesFactoranaly- 95% ses,usingtheprocedureandcodeproposedbyWetzelsandWagenmakers[53]tocompute BF10suggestedthatourdataprovideverystrongevidencethatthereisnoIERxBehaviour Fig1",
+    "page_hint": 18
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": "0.02",
+    "df1": null,
+    "df2": null,
+    "p": "= .613",
+    "n": null,
+    "CI": "[-0.05, 0.08]",
+    "quote": "Meta-analyticalinteractioneffectassuggestedbythePerson-Situation InteractionHypothesis Forsympathy(seeFig1,left),themeta-analyticaleffectsizeoftheIERxBehaviourinteraction (-1=control,1=undesiredbehaviour)wasr=-0.04,SE=0.03,z=-1.09,p=.277,CI [- 95% 0.10,0.03].Forsupportiveness(seeFig1,right),theIERxBehaviourinteractioneffectwas equallynegligible,r=0.02,SE=0.03,z=0.51,p=.613,CI [-0.05,0.08].BayesFactoranaly- 95% ses,usingtheprocedureandcodeproposedbyWetzelsandWagenmakers[53]tocompute BF10suggestedthatourdataprovideverystrongevidencethatthereisnoIERxBehaviour Fig1",
+    "page_hint": 18
+   }
+  ]
+ }
+}
