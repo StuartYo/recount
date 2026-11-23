@@ -1,0 +1,1409 @@
+{
+ "meta": {
+  "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "endpoint": "llama.cpp llama-server (local)",
+  "temperature": 0,
+  "seed": 7,
+  "recorded": "2026-11-24 03:59",
+  "seconds": 153.9
+ },
+ "docs": {
+  "r01": [
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "77",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "quote": "No use, by a human than by a computer (77%, p < 0.001)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "138.7",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "quote": "ChatGPT\u2019s responses were distribution or reproduction is permitted which longer than those produced by the advice columnists (mean 280.9 words vs. 142.2 does not comply with these terms. words, p < 0.001)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.0",
+    "df1": null,
+    "df2": null,
+    "p": "= .95",
+    "quote": "In a second pre-registered survey, each ChatGPT answer was constrained to be approximately the same length as that of the advice columnist (mean 143.2 vs. 142.2 words, p = 0.95)",
+    "page_hint": 1
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "9.12",
+    "df1": "88.9",
+    "df2": null,
+    "p": "< .001",
+    "quote": "This difference was statistically significant, t(88.9) = 9.12, p < 0.001",
+    "page_hint": 3
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.06",
+    "df1": "97.7",
+    "df2": null,
+    "p": "= .95",
+    "quote": "Despite the binary 143.2 words for the official answer and ChatGPT\u2019s answer, respectively. nature of the dependent variables, we opted for linear models to gain This difference was not statistically different, t(97.7) = 0.06, p = 0.95. unbiased estimates of our predictor variables\u2019 causal effects (Gomila, As before, participants felt that the answers given by ChatGPT 2021)",
+    "page_hint": 3
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "14.1",
+    "df1": "49.9",
+    "df2": null,
+    "p": "< 0.001",
+    "quote": "Howe et al. 10.3389/fpsyg.2023.1281255 Question Survey 1 Survey 2 Which answer do you think was more balanced? t(49.9) = 14.1, p < 0.001 t(399) = 11.8, p < 0.001 Which answer do you think was more complete? t(49.2) = 15.5, p < 0.001 t(399) = 12.8, p < 0.001 Which answer do you think was more empathetic? t(48.3) = 12.1, p < 0.001 t(399) = 8.2, p < 0.001 Which answer do you think was more helpful? t(47.1) = 13.2, p < 0.001 t(399) = 10.8, p < 0.001 Which answer do you think was better? t(49.6) = 12.6, p < 0.001 t(399) = 10.2, p < 0.001 One of these answers was written by a computer",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "11.8",
+    "df1": "399",
+    "df2": null,
+    "p": "< 0.001",
+    "quote": "Howe et al. 10.3389/fpsyg.2023.1281255 Question Survey 1 Survey 2 Which answer do you think was more balanced? t(49.9) = 14.1, p < 0.001 t(399) = 11.8, p < 0.001 Which answer do you think was more complete? t(49.2) = 15.5, p < 0.001 t(399) = 12.8, p < 0.001 Which answer do you think was more empathetic? t(48.3) = 12.1, p < 0.001 t(399) = 8.2, p < 0.001 Which answer do you think was more helpful? t(47.1) = 13.2, p < 0.001 t(399) = 10.8, p < 0.001 Which answer do you think was better? t(49.6) = 12.6, p < 0.001 t(399) = 10.2, p < 0.001 One of these answers was written by a computer",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "15.5",
+    "df1": "48.3",
+    "df2": null,
+    "p": "< 0.001",
+    "quote": "Howe et al. 10.3389/fpsyg.2023.1281255 Question Survey 1 Survey 2 Which answer do you think was more balanced? t(49.9) = 14.1, p < 0.001 t(399) = 11.8, p < 0.001 Which answer do you think was more complete? t(49.2) = 15.5, p < 0.001 t(399) = 12.8, p < 0.001 Which answer do you think was more empathetic? t(48.3) = 12.1, p < 0.001 t(399) = 8.2, p < 0.001 Which answer do you think was more helpful? t(47.1) = 13.2, p < 0.001 t(399) = 10.8, p < 0.001 Which answer do you think was better? t(49.6) = 12.6, p < 0.001 t(399) = 10.2, p < 0.001 One of these answers was written by a computer",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "12.8",
+    "df1": "399",
+    "df2": null,
+    "p": "< 0.001",
+    "quote": "Howe et al. 10.3389/fpsyg.2023.1281255 Question Survey 1 Survey 2 Which answer do you think was more balanced? t(49.9) = 14.1, p < 0.001 t(399) = 11.8, p < 0.001 Which answer do you think was more complete? t(49.2) = 15.5, p < 0.001 t(399) = 12.8, p < 0.001 Which answer do you think was more empathetic? t(48.3) = 12.1, p < 0.001 t(399) = 8.2, p < 0.001 Which answer do you think was more helpful? t(47.1) = 13.2, p < 0.001 t(399) = 10.8, p < 0.001 Which answer do you think was better? t(49.6) = 12.6, p < 0.001 t(399) = 10.2, p < 0.001 One of these answers was written by a computer",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "13.2",
+    "df1": "47.1",
+    "df2": null,
+    "p": "< 0.001",
+    "quote": "Howe et al. 10.3389/fpsyg.2023.1281255 Question Survey 1 Survey 2 Which answer do you think was more balanced? t(49.9) = 14.1, p < 0.001 t(399) = 11.8, p < 0.001 Which answer do you think was more complete? t(49.2) = 15.5, p < 0.001 t(399) = 12.8, p < 0.001 Which answer do you think was more empathetic? t(48.3) = 12.1, p < 0.001 t(399) = 8.2, p < 0.001 Which answer do you think was more helpful? t(47.1) = 13.2, p < 0.001 t(399) = 10.8, p < 0.001 Which answer do you think was better? t(49.6) = 12.6, p < 0.001 t(399) = 10.2, p < 0.001 One of these answers was written by a computer",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "12.6",
+    "df1": "49.6",
+    "df2": null,
+    "p": "< 0.001",
+    "quote": "Howe et al. 10.3389/fpsyg.2023.1281255 Question Survey 1 Survey 2 Which answer do you think was more balanced? t(49.9) = 14.1, p < 0.001 t(399) = 11.8, p < 0.001 Which answer do you think was more complete? t(49.2) = 15.5, p < 0.001 t(399) = 12.8, p < 0.001 Which answer do you think was more empathetic? t(48.3) = 12.1, p < 0.001 t(399) = 8.2, p < 0.001 Which answer do you think was more helpful? t(47.1) = 13.2, p < 0.001 t(399) = 10.8, p < 0.001 Which answer do you think was better? t(49.6) = 12.6, p < 0.001 t(399) = 10.2, p < 0.001 One of these answers was written by a computer",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.08",
+    "df1": "48.4",
+    "df2": null,
+    "p": "= 0.29",
+    "quote": "Which one do you think it was? t(48.4) = 1.08, p = 0.29 t(399) = 0.5, p = 0.62 Assuming you had a social dilemma question and to get it answered you would need to put it in t(49.0) = 11.3, p < 0.001 t(399) = 19.0, p < 0.001 writing and receive a written response, would you prefer your question to be answered by a human or by a computer? This table shows the results of the t-test for each question, for both Survey 1 and Survey 2",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.5",
+    "df1": "399",
+    "df2": null,
+    "p": "= 0.62",
+    "quote": "Which one do you think it was? t(48.4) = 1.08, p = 0.29 t(399) = 0.5, p = 0.62 Assuming you had a social dilemma question and to get it answered you would need to put it in t(49.0) = 11.3, p < 0.001 t(399) = 19.0, p < 0.001 writing and receive a written response, would you prefer your question to be answered by a human or by a computer? This table shows the results of the t-test for each question, for both Survey 1 and Survey 2",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "11.3",
+    "df1": null,
+    "df2": null,
+    "p": "< 0.001",
+    "quote": "Which one do you think it was? t(48.4) = 1.08, p = 0.29 t(399) = 0.5, p = 0.62 Assuming you had a social dilemma question and to get it answered you would need to put it in t(49.0) = 11.3, p < 0.001 t(399) = 19.0, p < 0.001 writing and receive a written response, would you prefer your question to be answered by a human or by a computer? This table shows the results of the t-test for each question, for both Survey 1 and Survey 2",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "19.0",
+    "df1": null,
+    "df2": null,
+    "p": "< 0.001",
+    "quote": "Which one do you think it was? t(48.4) = 1.08, p = 0.29 t(399) = 0.5, p = 0.62 Assuming you had a social dilemma question and to get it answered you would need to put it in t(49.0) = 11.3, p < 0.001 t(399) = 19.0, p < 0.001 writing and receive a written response, would you prefer your question to be answered by a human or by a computer? This table shows the results of the t-test for each question, for both Survey 1 and Survey 2",
+    "page_hint": 4
+   }
+  ],
+  "r02": [
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "3.02",
+    "df1": "1",
+    "df2": "158",
+    "p": "= 0.084",
+    "eta2": "0.02",
+    "quote": "Separate means for positive and negative time factor, F(1, 158) = 3.02, p = 0.084, \u03b72 p = 0.02",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "5.76",
+    "df1": "1",
+    "df2": "158",
+    "p": "= 0.018",
+    "quote": "For NA, again a effects were computed. significant main effect of condition was observed, F(1, 158) = 5.76, p = 0.018, \u03b72 p = 0.04",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "71.16",
+    "df1": "1",
+    "df2": "Subjects responded to three items based on the research of Peters 158",
+    "p": "< .001",
+    "quote": "Moreover, the main effect of time was significant, F(1, Subjects responded to three items based on the research of Peters 158) = 71.16, p < 0.001, \u03b72 p = 0.31",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "38.04",
+    "n": "null",
+    "quote": "Subjects death condition was M = 38.04 (SD = 11.25) at the first and M = 37.55 were instructed to report how many words they saw in the word task (SD = 11.47) at the second time point \u2013 in the pain condition, per trial",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "37.55",
+    "n": "null",
+    "quote": "Subjects death condition was M = 38.04 (SD = 11.25) at the first and M = 37.55 were instructed to report how many words they saw in the word task (SD = 11.47) at the second time point \u2013 in the pain condition, per trial",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "36.75",
+    "n": "null",
+    "quote": "If they said they saw more than two words, they had to name M = 36.75 (SD = 10.42) at the first and M = 36.14 (SD = 10.94) at the the word",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "36.14",
+    "n": "null",
+    "quote": "If they said they saw more than two words, they had to name M = 36.75 (SD = 10.42) at the first and M = 36.14 (SD = 10.94) at the the word",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "2.41",
+    "df1": "2",
+    "df2": null,
+    "p": "= 0.299",
+    "quote": "In the first step, the LR-test led to removal of the by-subject random slope for time, \u03c72 (2) = 2.41, p = 0.299, resulting in 2.3 Design and statistical analysis an intercept only model",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "0.18",
+    "df1": "1",
+    "df2": null,
+    "p": "= .673",
+    "quote": "Statistical analyses were performed in R (version individuals show a strength increase following MS. However, the 4.0.3; R Core Team, 2020) using lme4 package for the linear models result of the LR-test was not significant, \u03c72 (1) = 0.18, p = 0.673",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "0.151",
+    "df1": "1",
+    "df2": null,
+    "p": "= 0.698",
+    "quote": "Data for the main hypotheses were analyzed with linear without the three-way interaction of strength self-esteem x condition mixed models building on Matuschek et al. (2017) with maximum x time, analyzing the profound effect from previous studies, also likelihood estimation and the optimx package (version 2022-4.30; resulted in a zero effect of the same, \u03c72 (1) = 0.151, p = 0.698",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "1.62",
+    "df1": "4",
+    "df2": null,
+    "p": "= .805",
+    "quote": "Finally, the low marginal R2 (0.368) compared to the high conditional R2 (0.971) A Pearson chi-square test revealed no different frequencies in suggests that variation in grip strength is largely explained by naming the words between the conditions, \u03c72 (4) = 1.62, p = 0.805. individual differences",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "5.23",
+    "df1": "1",
+    "df2": "158",
+    "p": "= 0.024",
+    "quote": "For PA, a main effect of rating their physical strength as important for their self-worth. condition emerged, F(1, 158) = 5.23, p = 0.024, \u03b72 p = 0.32",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "46.96",
+    "df1": "15",
+    "df2": null,
+    "p": "= .003",
+    "quote": "SSE 46.96 15.49 3.03 0.003",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "15.49",
+    "df1": "3",
+    "df2": null,
+    "p": null,
+    "quote": "SSE 46.96 15.49 3.03 0.003",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "3.03",
+    "df1": null,
+    "df2": null,
+    "p": "= .003",
+    "quote": "SSE 46.96 15.49 3.03 0.003",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.99",
+    "df1": "26",
+    "df2": null,
+    "p": "= .003",
+    "quote": "Mindfulness 79.56 26.61 2.99 0.003",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "27.92",
+    "df1": "67.73",
+    "df2": null,
+    "p": "= .680",
+    "quote": "Condition*time 27.92 67.73 0.41 0.680",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "32.29",
+    "df1": "1",
+    "df2": null,
+    "p": "= .294",
+    "quote": "Condition*SSE 32.29 30.68 1.05 0.294",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "30.68",
+    "df1": "1",
+    "df2": null,
+    "p": "> .001",
+    "quote": "Condition*SSE 32.29 30.68 1.05 0.294",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.57",
+    "df1": "141.03",
+    "df2": null,
+    "p": "= .567",
+    "quote": "Condition*SEI 80.93 141.03 0.57 0.567",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "5.03",
+    "df1": "1",
+    "df2": "2",
+    "p": "= .057",
+    "quote": "SSE*mindfulness*SEI 5.03 2.63 1.91 0.057",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "2.63",
+    "df1": "1",
+    "df2": "2",
+    "p": "> .1",
+    "quote": "SSE*mindfulness*SEI 5.03 2.63 1.91 0.057",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.91",
+    "df1": "1",
+    "df2": "2",
+    "p": "> .1",
+    "quote": "SSE*mindfulness*SEI 5.03 2.63 1.91 0.057",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "4.67",
+    "df1": null,
+    "df2": null,
+    "p": null,
+    "quote": "Condition*time*SSE*SEI 4.67 6.56 0.71 0.477",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "6.56",
+    "df1": null,
+    "df2": null,
+    "p": null,
+    "quote": "Condition*time*SSE*SEI 4.67 6.56 0.71 0.477",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "0.71",
+    "df1": null,
+    "df2": null,
+    "p": null,
+    "quote": "Condition*time*SSE*SEI 4.67 6.56 0.71 0.477",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "0.477",
+    "df1": null,
+    "df2": null,
+    "p": null,
+    "quote": "Condition*time*SSE*SEI 4.67 6.56 0.71 0.477",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "8.66",
+    "n": "10.99",
+    "quote": "Condition*time*mindfulness*SEI 8.66 10.99 0.79 0.432",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "0.79",
+    "df1": null,
+    "df2": null,
+    "p": "= .432",
+    "quote": "Condition*time*mindfulness*SEI 8.66 10.99 0.79 0.432",
+    "page_hint": 5
+   }
+  ],
+  "r03": [
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "0.299",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "quote": "The p < 0.001, partial \u03b72 = 0.299",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "6.663",
+    "df1": "122",
+    "df2": null,
+    "p": "< 0.001",
+    "quote": "For both types of trials, the recording of reaction time participants scored higher on the object-visualizer subscale (M = 3.44) started at the onset of the cue for the second modality. than on the verbalizer subscale [M = 2.95, t (122) = 6.663, p < 0.001] or In the experimental conditions with interference, participants the spatial-visualizer subscale [M = 2.67, t (122) = 9.485, p < 0.001], completed trials as described above with the addition of either which was also significantly lower than their score on the verbalizer visual or verbal distractors throughout the experiment",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "9.485",
+    "df1": "122",
+    "df2": null,
+    "p": "< 0.001",
+    "quote": "For both types of trials, the recording of reaction time participants scored higher on the object-visualizer subscale (M = 3.44) started at the onset of the cue for the second modality. than on the verbalizer subscale [M = 2.95, t (122) = 6.663, p < 0.001] or In the experimental conditions with interference, participants the spatial-visualizer subscale [M = 2.67, t (122) = 9.485, p < 0.001], completed trials as described above with the addition of either which was also significantly lower than their score on the verbalizer visual or verbal distractors throughout the experiment",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.610",
+    "df1": "122",
+    "df2": null,
+    "p": "< .001",
+    "quote": "Before the scale [t (122) = 3.610, p < 0.001]",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "3.44",
+    "n": null,
+    "quote": "The BF for this model was 1.866 \u00d7 10104, 10 higher on the object-visualizer subscale (M = 3.44) than on the suggesting that these data were 1.866 \u00d7 10104 times more likely to occur verbalizer subscale (M = 2.95, BF = 1.157 \u00d7 107) or the spatial-visualizer under the model where only these effects/interactions were present, 10 subscale (M = 2.67, BF = 2.370 \u00d7 1013), which was also significantly providing very strong evidence for the alternative hypothesis. 10 lower than their score on the verbalizer scale, BF = 42.837",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "2.95",
+    "n": null,
+    "quote": "The BF for this model was 1.866 \u00d7 10104, 10 higher on the object-visualizer subscale (M = 3.44) than on the suggesting that these data were 1.866 \u00d7 10104 times more likely to occur verbalizer subscale (M = 2.95, BF = 1.157 \u00d7 107) or the spatial-visualizer under the model where only these effects/interactions were present, 10 subscale (M = 2.67, BF = 2.370 \u00d7 1013), which was also significantly providing very strong evidence for the alternative hypothesis. 10 lower than their score on the verbalizer scale, BF = 42.837",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "2.67",
+    "n": null,
+    "quote": "The BF for this model was 1.866 \u00d7 10104, 10 higher on the object-visualizer subscale (M = 3.44) than on the suggesting that these data were 1.866 \u00d7 10104 times more likely to occur verbalizer subscale (M = 2.95, BF = 1.157 \u00d7 107) or the spatial-visualizer under the model where only these effects/interactions were present, 10 subscale (M = 2.67, BF = 2.370 \u00d7 1013), which was also significantly providing very strong evidence for the alternative hypothesis. 10 lower than their score on the verbalizer scale, BF = 42.837",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.512",
+    "df1": "80",
+    "df2": null,
+    "p": "= .014",
+    "n": "80",
+    "df_rule": "congruent - incongruent",
+    "quote": "In distractors recognized more distractors (Mean recall = 3.91/4) than contrast, for HV trials, there was a difference of approximately 200 ms participants presented with visual distractors (Mean recall = 3.75/4), t between congruent (Mean RT = 1758 ms) and incongruent (Mean (80) = 2.512, p = 0.014, Cohen\u2019s d = 0.229",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "136.427",
+    "df1": "1",
+    "df2": "120",
+    "p": "< .001",
+    "partial_eta2": "325",
+    "quote": "The analysis revealed a main effect of congruence, F X 2 (modality order) X 3 (distractor type) mixed ANOVA where the (1,120) = 136.427, p < 0.001, partial \u03b72 =. 325; a main effect of modality distractor type was the only between subject factor",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "413.287",
+    "df1": "1",
+    "df2": "120",
+    "p": "< 0.001",
+    "quote": "The analysis order, F (1,120) = 413.287, p < 0.001, partial \u03b72 = 0.775, and an revealed a main effect of modality order F (1,120) = 4.326, p < 0.05, interaction between the two variables, F (1,120) = 32.047, p < 0.001, partial \u03b72 = 0.035, and an interaction between the congruence and partial \u03b72 = 0.211",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "4.326",
+    "df1": "1",
+    "df2": "120",
+    "p": "< 0.05",
+    "quote": "The analysis order, F (1,120) = 413.287, p < 0.001, partial \u03b72 = 0.775, and an revealed a main effect of modality order F (1,120) = 4.326, p < 0.05, interaction between the two variables, F (1,120) = 32.047, p < 0.001, partial \u03b72 = 0.035, and an interaction between the congruence and partial \u03b72 = 0.211",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "32.047",
+    "df1": "1",
+    "df2": "120",
+    "p": "< 0.001",
+    "partial_eta2": "0.211",
+    "quote": "The analysis order, F (1,120) = 413.287, p < 0.001, partial \u03b72 = 0.775, and an revealed a main effect of modality order F (1,120) = 4.326, p < 0.05, interaction between the two variables, F (1,120) = 32.047, p < 0.001, partial \u03b72 = 0.035, and an interaction between the congruence and partial \u03b72 = 0.211",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "39.826",
+    "df1": "1",
+    "df2": "120",
+    "p": "< .001",
+    "partial_eta2": "0.249",
+    "quote": "The complementary Bayesian ANOVA\u2019s strongest modality order, F (1,120) = 39.826, p < 0.001, partial \u03b72 = 0.249",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "2.68",
+    "df1": "4",
+    "df2": "118",
+    "p": "= .035",
+    "quote": "However, in our study trials F (4, 118) = 2.68, p = 0.035 and accounted for 8.3% of the variability neither distractors interfered with participants\u2019 matching performance. in reaction time",
+    "page_hint": 6
+   },
+   {
+    "kind": "mean",
+    "mean": "4.20",
+    "n": "30",
+    "quote": "The model included two significant predictors: scores It is possible that the matching task engaged participants\u2019 working on the verbalizer scale (b = \u2212325.49, SE = 133.61, p = 0.016) and scores memory while the distractors were being stored in long-term memory, on the spatial visualizer scale (b = \u2212244.51, SE = 106.72, p = 0.024). minimizing the impact of those distractors on performance",
+    "page_hint": 6
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "2.74",
+    "df1": "4",
+    "df2": "118",
+    "p": "= 0.032",
+    "quote": "In the Likewise, the model was significant for VH congruent trials F (4, matching task, there were only a few seconds before the two objects 118) = 2.74, p = 0.032 and accounted for 8.5% of the variability in had to be compared, while the distractors had to be held in memory reaction time",
+    "page_hint": 6
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-772.03",
+    "df1": "250.54",
+    "df2": null,
+    "p": "= 0.003",
+    "quote": "Though predictors of performance (b = \u2212772.03, SE = 250.54, p = 0.003)",
+    "page_hint": 6
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.96",
+    "df1": "4",
+    "df2": "118",
+    "p": "= .106",
+    "quote": "The we expected letter rehearsal to interfere with matching, the transfer model was not significant for HV incongruent trials F (4, 118) = 1.96, into long-term memory could explain the lack of impact. p = 0.106 and accounted for 6.2% of the variability in reaction time",
+    "page_hint": 6
+   },
+   {
+    "kind": "mean",
+    "mean": "4.20",
+    "n": "30",
+    "quote": "Though Lacey and Campbell (2006) used a matching task similar However, scores on the verbalizer scale were significant predictors of to ours, they used an audio recording as a verbal distractor presented performance (b = \u2212297.67, SE = 119.53, p = 0.014)",
+    "page_hint": 6
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "2.22",
+    "df1": "4",
+    "df2": "118",
+    "p": "= 0.071",
+    "quote": "Though participants did not need to was only marginally significant for VH incongruent trials F (4, attend to the distractors, processing this simultaneous verbal 118) = 2.22, p = 0.071 and accounted for 7% of the variability in reaction information would interfere with the object processing in short-term time",
+    "page_hint": 6
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-549.41",
+    "df1": null,
+    "df2": null,
+    "p": "= 0.007",
+    "quote": "Again, scores on the verbalizer scale significantly predicted memory, and perhaps serve as competition for the object information performance (b = \u2212549.41, SE = 201.43, p = 0.007)",
+    "page_hint": 6
+   }
+  ],
+  "r04": [
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "8.98",
+    "df1": "1",
+    "df2": "40",
+    "p": "= 0.005",
+    "eta_squared": "0.18",
+    "quote": "The other experimenter monitored the Robot-type both as within-subject factors revealed a significant main room via a web camera, and upon the arrival of the participant, she effect for Digit-type: F (1, 40) = 8.98, p = 0.005, \u03b7p 2 = 0.18, but the main would control the two robots to make one of them turn to look at the effect for Robot (F [1, 40] = 2.58, p = 0.116) and the interaction effect participant and wave hands, while the other looked down towards the (F [1, 40] = 0.14, p = 0.712) were not significant (see Figure 3). the experimenter would then introduce the robot\u2019s names to the Reaction time participant",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "39.88",
+    "df1": "1",
+    "df2": "40",
+    "p": "< .001",
+    "eta2": "0.50",
+    "quote": "Each trial began effect for Digit-type: F (1, 40) = 39.88, p < 0.001, \u03b7p 2 = 0.50, but the with a \u2018+\u2019 focus presented for 300 ms, then a normal or mirror- main effect for Robot was not significant (F [1, 40] = 0.07, p = 0.793). reversed digit would be displayed until the participant presses a key, Critically, results showed a significant interaction effect between the or until 3,000 ms if no keypress was detected (Figure 2)",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "5.03",
+    "df1": "1",
+    "df2": "40",
+    "p": "= 0.031",
+    "eta_squared": "0.112",
+    "quote": "Participants two factors (F [1, 40] = 5.03, p = 0.031, \u03b7p 2 = 0.112, Figure 3). were instructed to make a response as fast and as accurately as Nevertheless, paired-sample t-tests indicated no significant difference possible",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-1.56",
+    "df1": "40",
+    "df2": null,
+    "p": "= .127",
+    "quote": "The whole social mental interactive and noninteractive robot (t [40] = \u22121.56, p = 0.127); or rotation task lasted for about 3 ~ 5 min. between conditions for mirror-reversed digits (t [40] = 1.50, p = 0.142)",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "1.50",
+    "df1": "40",
+    "df2": null,
+    "p": "= .142",
+    "quote": "The whole social mental interactive and noninteractive robot (t [40] = \u22121.56, p = 0.127); or rotation task lasted for about 3 ~ 5 min. between conditions for mirror-reversed digits (t [40] = 1.50, p = 0.142)",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "82.77",
+    "df1": "1",
+    "df2": "40",
+    "p": "< .001",
+    "quote": "Only the main effect of Digit-type reached the significant level (F (1, 40) = 82.77, p < 0.001, \u03b7p 2 = 0.674)",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.18",
+    "df1": "1",
+    "df2": "40",
+    "p": "= 0.285",
+    "quote": "Neither the main effect of Consistent with our previous study (Ye et al., 2021), we analyzed Robot-type (F [1, 40] = 1.18, p = 0.285) nor the interaction of these two both the accuracy and the reaction time data for each participant. factors (F [1, 40] = 0.328, p = 0.570) was significant",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "0.328",
+    "df1": "1",
+    "df2": "40",
+    "p": "= 0.570",
+    "quote": "Neither the main effect of Consistent with our previous study (Ye et al., 2021), we analyzed Robot-type (F [1, 40] = 1.18, p = 0.285) nor the interaction of these two both the accuracy and the reaction time data for each participant. factors (F [1, 40] = 0.328, p = 0.570) was significant",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "35.85",
+    "n": "null",
+    "quote": "Intrinsic Motivation Inventory 35.85 8.03 32.80 6.70",
+    "page_hint": 6
+   },
+   {
+    "kind": "mean",
+    "mean": "32.80",
+    "n": "null",
+    "quote": "Intrinsic Motivation Inventory 35.85 8.03 32.80 6.70",
+    "page_hint": 6
+   },
+   {
+    "kind": "mean",
+    "mean": "13.27",
+    "n": "51",
+    "quote": "Group Identification Questionnaire 13.27 5.17 11.05 3.79",
+    "page_hint": 6
+   },
+   {
+    "kind": "mean",
+    "mean": "11.05",
+    "n": "51",
+    "quote": "Group Identification Questionnaire 13.27 5.17 11.05 3.79",
+    "page_hint": 6
+   },
+   {
+    "kind": "mean",
+    "mean": "70.46",
+    "n": "null",
+    "quote": "Godspeed Questionnaire 70.46 16.32 60.51 11.65",
+    "page_hint": 6
+   },
+   {
+    "kind": "mean",
+    "mean": "60.51",
+    "n": "null",
+    "quote": "Godspeed Questionnaire 70.46 16.32 60.51 11.65",
+    "page_hint": 6
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.42",
+    "df1": "40",
+    "df2": null,
+    "p": "= 0.02",
+    "n": "40",
+    "df_rule": "3",
+    "quote": "However, this effect would On all three questionnaires used in our study, participants gave not survive a correction for multiple comparisons (with higher ratings to the interactive robot than the noninteractive one Bonferroni correction). (Intrinsic Motivation Inventory: t (40) = 2.42, p = 0.02, cohen\u2019s d = 0.41; Group Identification Questionnaire: t (40) = 3.06, p = 0.004, cohen\u2019s Discussion d = 0.49; Godspeed Questionnaire: t (40) = 3.78, p = 0.001, cohen\u2019s d = 0.70)",
+    "page_hint": 6
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.06",
+    "df1": "40",
+    "df2": null,
+    "p": "= 0.004",
+    "n": "40",
+    "df_rule": "3",
+    "quote": "However, this effect would On all three questionnaires used in our study, participants gave not survive a correction for multiple comparisons (with higher ratings to the interactive robot than the noninteractive one Bonferroni correction). (Intrinsic Motivation Inventory: t (40) = 2.42, p = 0.02, cohen\u2019s d = 0.41; Group Identification Questionnaire: t (40) = 3.06, p = 0.004, cohen\u2019s Discussion d = 0.49; Godspeed Questionnaire: t (40) = 3.78, p = 0.001, cohen\u2019s d = 0.70)",
+    "page_hint": 6
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.78",
+    "df1": "40",
+    "df2": null,
+    "p": "= 0.001",
+    "n": "40",
+    "df_rule": "3",
+    "quote": "However, this effect would On all three questionnaires used in our study, participants gave not survive a correction for multiple comparisons (with higher ratings to the interactive robot than the noninteractive one Bonferroni correction). (Intrinsic Motivation Inventory: t (40) = 2.42, p = 0.02, cohen\u2019s d = 0.41; Group Identification Questionnaire: t (40) = 3.06, p = 0.004, cohen\u2019s Discussion d = 0.49; Godspeed Questionnaire: t (40) = 3.78, p = 0.001, cohen\u2019s d = 0.70)",
+    "page_hint": 6
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": "0.315",
+    "df1": null,
+    "df2": null,
+    "p": "= .045",
+    "quote": "Results revealed that the correlation robot, which would be reflected in faster and more accurate between the IMI differential score and RT differential score for performance when the digits were oriented towards that particular normal digits is significant (r = 0.315, p = 0.045), suggesting that robot",
+    "page_hint": 6
+   }
+  ],
+  "r05": [
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "2.18",
+    "df1": "5",
+    "df2": "35",
+    "p": "= 0.079",
+    "quote": "In the reward and significantly among target faces in the visual search task punishment conditions, one face from each pair was designated as the [F(5,35) = 2.18, p = 0.079 for male faces; F(5,30) = 1.05, p = 0.41 for target; choosing the target face yielded a monetary reward (20 yen female faces]. increase for each trial) in the reward condition or incurred a monetary loss (20 yen decrease for each trial) in the punishment condition, with 2.2.3 Procedure high validity (80% probability, otherwise, 20% zero outcomes)",
+    "page_hint": 3
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.05",
+    "df1": "5",
+    "df2": "30",
+    "p": "= 0.41",
+    "quote": "In the reward and significantly among target faces in the visual search task punishment conditions, one face from each pair was designated as the [F(5,35) = 2.18, p = 0.079 for male faces; F(5,30) = 1.05, p = 0.41 for target; choosing the target face yielded a monetary reward (20 yen female faces]. increase for each trial) in the reward condition or incurred a monetary loss (20 yen decrease for each trial) in the punishment condition, with 2.2.3 Procedure high validity (80% probability, otherwise, 20% zero outcomes)",
+    "page_hint": 3
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-1.72",
+    "df1": null,
+    "df2": null,
+    "p": "= .046",
+    "pr": "-0.24",
+    "quote": "Because a depressive state could be a confounding revealed a significant negative association between the ATs and RT factor in the investigation of AT, the Japanese version of the Beck difference scores [\u03b2 \u00b1 SE = \u22127.09 \u00b1 4.13, standardized \u03b2 = \u22120.26, Depression Inventory-II (BDI-II) (Nihon Bunka Kagakusha, Tokyo, t = \u22121.72, p = 0.046, pr = \u22120.24] (Figure 2)",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.05",
+    "df1": null,
+    "df2": null,
+    "p": "= .480",
+    "quote": "Analysis of the RT Japan) was administered. difference scores between the no-value and reward conditions showed no significant association [\u03b2 \u00b1 SE = \u22120.22 \u00b1 4.22, standardized \u03b2 = \u22120.01, t = \u22120.05, p = 0.480, pr = \u22120.01] (Figure 2)",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "1.22",
+    "df1": "1",
+    "df2": "107",
+    "p": "= .272",
+    "eta2": "0.01",
+    "quote": "For the [F(1,107) = 1.22, p = 0.272, \u03b72 = 0.01]. learning task, selecting optimal faces in the last block (i.e., targets in To supplement the frequentist method analysis (Baldwin and the reward and non-targets in the punishment conditions) on >65% Larson, 2017), the multiple regression models noted above were of trials of the block was considered to indicate task success, following analyzed using Bayesian methods",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.00",
+    "df1": null,
+    "df2": null,
+    "p": "> .05",
+    "quote": "Our preliminary evaluation showed that none of the covariates to rapidly detect value-associated neutral faces among young adults reached significance (two-tailed t-test, p > 0.05)",
+    "page_hint": 4
+   }
+  ],
+  "r06": [
+   {
+    "kind": "mean",
+    "mean": "5.93",
+    "n": "null",
+    "quote": "Participants were instructed dispositional, attributions made about negative outgroup behavior to interact with their character\u2019s belongings in front of them, which (M = 5.93, SD = 1.03, Cronbach\u2019s alpha = 0.82). included a Singaporean citizen\u2019s identity card in the ingroup VRPT condition, or a foreign worker\u2019s identity card in the outgroup 2.3.4",
+    "page_hint": 3
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.3",
+    "df1": "2",
+    "df2": "4",
+    "p": "= .026",
+    "quote": "Participants were instructed dispositional, attributions made about negative outgroup behavior to interact with their character\u2019s belongings in front of them, which (M = 5.93, SD = 1.03, Cronbach\u2019s alpha = 0.82). included a Singaporean citizen\u2019s identity card in the ingroup VRPT condition, or a foreign worker\u2019s identity card in the outgroup 2.3.4",
+    "page_hint": 3
+   },
+   {
+    "kind": "mean",
+    "mean": "4.52",
+    "n": "null",
+    "quote": "In both conditions, the narrator prefaced that the protective towards the Chinese PRC\u201d (M = 4.52, SD = 1.74, Cronbach\u2019s participant\u2019s character is fluent in Mandarin Chinese, but may struggle alpha = 0.91). to understand complex orders in English",
+    "page_hint": 3
+   },
+   {
+    "kind": "test",
+    "test": "alpha",
+    "stat": "0.91",
+    "df1": null,
+    "df2": null,
+    "p": null,
+    "quote": "In both conditions, the narrator prefaced that the protective towards the Chinese PRC\u201d (M = 4.52, SD = 1.74, Cronbach\u2019s participant\u2019s character is fluent in Mandarin Chinese, but may struggle alpha = 0.91). to understand complex orders in English",
+    "page_hint": 3
+   },
+   {
+    "kind": "test",
+    "test": "chi2",
+    "stat": "80.05",
+    "df1": "1",
+    "df2": "84",
+    "p": "= 0.000",
+    "quote": "This report embodying the ingroup character, X2 (1, 84) = 80.05, scene was designed to highlight the struggles faced by the participant\u2019s p = 0.000. character in financing their child\u2019s education",
+    "page_hint": 3
+   },
+   {
+    "kind": "mean",
+    "mean": "56.09",
+    "n": "20",
+    "quote": "1. Attitudes 56.09 20.99 0.92 1",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "3.79",
+    "n": "99",
+    "quote": "2. Stereotypes 3.79 0.99 0.87 0.58** 1",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "r",
+    "stat": "0.87",
+    "df1": null,
+    "df2": null,
+    "p": "= .58**",
+    "quote": "2. Stereotypes 3.79 0.99 0.87 0.58** 1",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "61.33",
+    "n": "20",
+    "quote": "3. Attitudes 61.33 20.54 0.95 0.79** 0.51** 1",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "4.52",
+    "n": "1",
+    "quote": "5. Empathy 4.52 1.74 0.91 0.19 0.14 0.42** 0.38** 1",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "5.93",
+    "n": "0.82",
+    "quote": "Attributions 5.93 1.03 0.82 0.35** 0.54** 0.39** 0.59** 0.23* 1 M, mean; SD, standard deviation; \u03b1, Cronbach\u2019s alpha. *p < 0.05; **p < 0.01. 3",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "1.03",
+    "n": "0.82",
+    "quote": "Attributions 5.93 1.03 0.82 0.35** 0.54** 0.39** 0.59** 0.23* 1 M, mean; SD, standard deviation; \u03b1, Cronbach\u2019s alpha. *p < 0.05; **p < 0.01. 3",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "0.82",
+    "n": "0.82",
+    "quote": "Attributions 5.93 1.03 0.82 0.35** 0.54** 0.39** 0.59** 0.23* 1 M, mean; SD, standard deviation; \u03b1, Cronbach\u2019s alpha. *p < 0.05; **p < 0.01. 3",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "5.93",
+    "df1": null,
+    "df2": null,
+    "p": "\u2264 .001",
+    "quote": "Attributions 5.93 1.03 0.82 0.35** 0.54** 0.39** 0.59** 0.23* 1 M, mean; SD, standard deviation; \u03b1, Cronbach\u2019s alpha. *p < 0.05; **p < 0.01. 3",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.82",
+    "df1": null,
+    "df2": null,
+    "p": "\u2264 .001",
+    "quote": "Attributions 5.93 1.03 0.82 0.35** 0.54** 0.39** 0.59** 0.23* 1 M, mean; SD, standard deviation; \u03b1, Cronbach\u2019s alpha. *p < 0.05; **p < 0.01. 3",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.35",
+    "df1": null,
+    "df2": null,
+    "p": "\u2264 .001",
+    "quote": "Attributions 5.93 1.03 0.82 0.35** 0.54** 0.39** 0.59** 0.23* 1 M, mean; SD, standard deviation; \u03b1, Cronbach\u2019s alpha. *p < 0.05; **p < 0.01. 3",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.54",
+    "df1": null,
+    "df2": null,
+    "p": "\u2264 .001",
+    "quote": "Attributions 5.93 1.03 0.82 0.35** 0.54** 0.39** 0.59** 0.23* 1 M, mean; SD, standard deviation; \u03b1, Cronbach\u2019s alpha. *p < 0.05; **p < 0.01. 3",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.39",
+    "df1": null,
+    "df2": null,
+    "p": "\u2264 .001",
+    "quote": "Attributions 5.93 1.03 0.82 0.35** 0.54** 0.39** 0.59** 0.23* 1 M, mean; SD, standard deviation; \u03b1, Cronbach\u2019s alpha. *p < 0.05; **p < 0.01. 3",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.59",
+    "df1": null,
+    "df2": null,
+    "p": "\u2264 .001",
+    "quote": "Attributions 5.93 1.03 0.82 0.35** 0.54** 0.39** 0.59** 0.23* 1 M, mean; SD, standard deviation; \u03b1, Cronbach\u2019s alpha. *p < 0.05; **p < 0.01. 3",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.23",
+    "df1": null,
+    "df2": null,
+    "p": "\u2264 .001",
+    "quote": "Attributions 5.93 1.03 0.82 0.35** 0.54** 0.39** 0.59** 0.23* 1 M, mean; SD, standard deviation; \u03b1, Cronbach\u2019s alpha. *p < 0.05; **p < 0.01. 3",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "44.90",
+    "df1": "4",
+    "df2": "79",
+    "p": "= 0.000",
+    "quote": "Results The overall model predicting feeling thermometer scores was significant, F(4, 79) = 44.90, R2 = 0.69, p = 0.000",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.81",
+    "df1": "82",
+    "df2": null,
+    "p": "= 0.006",
+    "quote": "The total effect of VRPT Two between-subjects ANCOVA tests with a Bonferroni was significant, b = 7.58, SE = 2.70, t(82) = 2.81, p = 0.006, (2.21, 12.96), and post-hoc correction were conducted to assess the effect of outgroup this effect was primarily driven by the indirect effects in the model, as the embodiment on both attitudes and stereotypes (taken from the direct effect of the manipulation was not significant, b = 1.18, SE = 3.38, post-VR questionnaire), controlling for baseline measures t(82) = 0.35, p = 0.73, (7.92, 0.58)",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "26.03",
+    "df1": "4",
+    "df2": "79",
+    "p": "= 0.000",
+    "quote": "An ANCOVA on post-test The model predicting semantic-differential stereotypes was also scores also affords greater power in randomized experimental significant, F(4, 79) = 26.03, R2 = 0.57, p = 0.000",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "2.85",
+    "df1": null,
+    "df2": null,
+    "p": "= .006",
+    "quote": "The total effect of studies than a repeated-measures ANOVA assessing a change in outgroup VRPT was significant, b = 0.45, SE = 0.16, t = 2.85, p = 0.006, scores over time (Van Breukelen, 2006)",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.98",
+    "df1": "82",
+    "df2": null,
+    "p": "= .329",
+    "quote": "By controlling for pre-VR (0.13, 0.76), including a non-significant direct effect, b = 0.18, baseline scores, we are able to rule out the possibility that observed SE = 0.19, t(82) = 0.98, p = 0.329, (\u22120.19, 0.56) and a significant positive differences of our VRPT manipulation are due to baseline indirect effect of empathy, b = 0.24, SE = 0.11, (0.02, 0.47), supporting differences in prejudice",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "7.89",
+    "df1": "1",
+    "df2": "81",
+    "p": "= 0.006",
+    "quote": "The indirect effect of situational attributions was not significant, As predicted by H1, VRPT of an outgroup led to both significantly b = 0.02, SE = 0.06, (\u22120.07, 0.15) (see Figure 2), and empathy produced more positive feeling thermometer scores, F(1, 81) = 7.89, M = 7.58, a significantly greater indirect effect on stereotypes than attributions, diff SE = 2.67, p = 0.006, (2.21, 12.96), \u03b72 = 0.09, and stereotypes directed b = 0.21, SE = 0.11, (0.01, 0.44). p diff towards the outgroup, F(1, 81) = 8.12, M = 0.45, SE = 0.16, p = 0.006, diff (0.13, 0.76), \u03b72 = 0.09. p 4",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "8.12",
+    "df1": "1",
+    "df2": "81",
+    "p": "= 0.006",
+    "quote": "The indirect effect of situational attributions was not significant, As predicted by H1, VRPT of an outgroup led to both significantly b = 0.02, SE = 0.06, (\u22120.07, 0.15) (see Figure 2), and empathy produced more positive feeling thermometer scores, F(1, 81) = 7.89, M = 7.58, a significantly greater indirect effect on stereotypes than attributions, diff SE = 2.67, p = 0.006, (2.21, 12.96), \u03b72 = 0.09, and stereotypes directed b = 0.21, SE = 0.11, (0.01, 0.44). p diff towards the outgroup, F(1, 81) = 8.12, M = 0.45, SE = 0.16, p = 0.006, diff (0.13, 0.76), \u03b72 = 0.09. p 4",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "7.30",
+    "df1": "82",
+    "df2": null,
+    "p": "= 0.000",
+    "quote": "It was Chinese, t(82) = 7.30, M = 2.20, SE = 0.30, p = 0.000, but did not make found that VRPT of an immigrant outgroup, when compared to VRPT diff significantly more situational attributions for negative PRC Chinese of one\u2019s ingroup, contributes to improved attitudes and reduced negative behavior, t(82) = 0.16, M = 0.04, SE = 0.23, p = 0.87. stereotypes toward the outgroup (supporting H1)",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "2.20",
+    "n": "82",
+    "quote": "It was Chinese, t(82) = 7.30, M = 2.20, SE = 0.30, p = 0.000, but did not make found that VRPT of an immigrant outgroup, when compared to VRPT diff significantly more situational attributions for negative PRC Chinese of one\u2019s ingroup, contributes to improved attitudes and reduced negative behavior, t(82) = 0.16, M = 0.04, SE = 0.23, p = 0.87. stereotypes toward the outgroup (supporting H1)",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.16",
+    "df1": "82",
+    "df2": null,
+    "p": "= 0.87",
+    "quote": "It was Chinese, t(82) = 7.30, M = 2.20, SE = 0.30, p = 0.000, but did not make found that VRPT of an immigrant outgroup, when compared to VRPT diff significantly more situational attributions for negative PRC Chinese of one\u2019s ingroup, contributes to improved attitudes and reduced negative behavior, t(82) = 0.16, M = 0.04, SE = 0.23, p = 0.87. stereotypes toward the outgroup (supporting H1)",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "5.91",
+    "n": "30",
+    "quote": "In an earlier study that compared cognitive situational attributions made about outgroup behavior in both the and affective mechanisms underlying VRPT (Chen et al., 2021b), ingroup VRPT (M = 5.91, SD = 5.94) and outgroup VRPT conditions participants were randomly assigned to focus on their own emotions (M = 5.95, SD = 1.08) was relatively high, more than two scale points (affective perspective-taking) or thoughts (cognitive perspective-taking) higher than the midpoint of 3.5",
+    "page_hint": 5
+   }
+  ],
+  "r07": [
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "3.15",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "n": "2n",
+    "df_rule": "high-social - low-social",
+    "quote": "Copyright:\u00a92023Teh,Yap.Thisisanopen accessarticledistributedunderthetermsofthe Results CreativeCommonsAttributionLicense,which permitsunrestricteduse,distribution,and TheTDgroupproducedsignificantlymoresociallanguageinhigh-socialthanlow-socialpic- reproductioninanymedium,providedtheoriginal tureconditions,withalargeeffectsize(d=3.15).TheTDgroupproducedsignificantlymore authorandsourcearecredited. sociallanguagethantheASDgroupunderhigh-socialconditions(p<.001,\u03b72 =0.24),but p DataAvailabilityStatement:Allfilesareavailable werenotsignificantlydifferentunderlow-socialconditions(p<.05). fromtheOSFdatabase(https://osf.io/bh4st/)",
+    "page_hint": 1
+   },
+   {
+    "kind": "mean",
+    "mean": "8.10",
+    "n": "26",
+    "quote": "Age(years) 8.10 (2.60) 8.12 (2.63) -0.47 .65",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "8.12",
+    "n": "26",
+    "quote": "Age(years) 8.10 (2.60) 8.12 (2.63) -0.47 .65",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.47",
+    "df1": null,
+    "df2": null,
+    "p": "= .65",
+    "quote": "Age(years) 8.10 (2.60) 8.12 (2.63) -0.47 .65",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "2.95",
+    "n": "null",
+    "quote": "SES 2.95 (1.05) 3.10 (0.91) -0.59 .56",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "3.10",
+    "n": "null",
+    "quote": "SES 2.95 (1.05) 3.10 (0.91) -0.59 .56",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-0.59",
+    "df1": null,
+    "df2": null,
+    "p": "= .56",
+    "quote": "SES 2.95 (1.05) 3.10 (0.91) -0.59 .56",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "98.35",
+    "n": "null",
+    "quote": "NVIQ 98.35 (13.07) 102.55 (15.16) -1.04 .31",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "102.55",
+    "n": "null",
+    "quote": "NVIQ 98.35 (13.07) 102.55 (15.16) -1.04 .31",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-1.04",
+    "df1": null,
+    "df2": null,
+    "p": "= .31",
+    "quote": "NVIQ 98.35 (13.07) 102.55 (15.16) -1.04 .31",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-3.71",
+    "df1": null,
+    "df2": null,
+    "p": "= .001",
+    "n": "108",
+    "quote": "BLAB(English) 23.50 (5.40) 27.65 (1.96) -3.71 .001",
+    "page_hint": 4
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-7.06",
+    "df1": "108",
+    "df2": null,
+    "p": "< .001",
+    "n": "108",
+    "quote": "BLAB(English) 23.50 (5.40) 27.65 (1.96) -3.71 .001",
+    "page_hint": 4
+   },
+   {
+    "kind": "mean",
+    "mean": "2.99",
+    "n": "465",
+    "quote": "Ourratingsstudyyieldedaninventoryof465wordswithmeanSEratingsforeachwordon ascaleof1\u20135(M=2.99,SD=0.91),representingtheextenttowhichpeopleperceivesocial engagementinwords.Therewasexcellentinterrateragreementonbothsetsofstimuli (ICC=0.97and0.89),includingstrongagreementwithineachpart-of-speechcategory (ICC=0.66to0.97).Ourinventoryoverlappedon240wordswithDiveicaetal.\u2019s[11]social- nessdatabase,andcorrelatedstrongly(r=.67,p<.001),indicatingconvergentvalidity.(Refer toS1Filefortheword-ratingsdatabase)",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "0.91",
+    "n": "465",
+    "quote": "Ourratingsstudyyieldedaninventoryof465wordswithmeanSEratingsforeachwordon ascaleof1\u20135(M=2.99,SD=0.91),representingtheextenttowhichpeopleperceivesocial engagementinwords.Therewasexcellentinterrateragreementonbothsetsofstimuli (ICC=0.97and0.89),includingstrongagreementwithineachpart-of-speechcategory (ICC=0.66to0.97).Ourinventoryoverlappedon240wordswithDiveicaetal.\u2019s[11]social- nessdatabase,andcorrelatedstrongly(r=.67,p<.001),indicatingconvergentvalidity.(Refer toS1Filefortheword-ratingsdatabase)",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "8.69",
+    "df1": "19",
+    "df2": null,
+    "p": "< .001",
+    "n": "20",
+    "df_rule": "2n - 2",
+    "quote": "PLOS ONE Shortreport:UsinglanguagetomeasuresocialprocessinginASD Groups LowSocial HighSocial LowSocial\u2013HighSocialcomparison M(SD) M(SD) (pairedt-tests,Cohen\u2019sdeffectsize) ASD(n=20) 0.97(1.14) 4.78(2.46) t(19)=8.69,p<.001,d=1.94 TD(n=20) 1.00(0.78) 7.34(2.22) t(19)=14.07,p<.001,d=3.15 https://doi.org/10.1371/journal.pone.0285972.t002 p<.001,Cohen\u2019sd=3.15.Thus,TDchildrenwerefoundtoproducemoresociallanguagein high-socialthanlow-socialpictureconditions,aspredictedinHypothesis1",
+    "page_hint": 7
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "14.07",
+    "df1": "19",
+    "df2": null,
+    "p": "< .001",
+    "n": "20",
+    "df_rule": "2n - 2",
+    "quote": "PLOS ONE Shortreport:UsinglanguagetomeasuresocialprocessinginASD Groups LowSocial HighSocial LowSocial\u2013HighSocialcomparison M(SD) M(SD) (pairedt-tests,Cohen\u2019sdeffectsize) ASD(n=20) 0.97(1.14) 4.78(2.46) t(19)=8.69,p<.001,d=1.94 TD(n=20) 1.00(0.78) 7.34(2.22) t(19)=14.07,p<.001,d=3.15 https://doi.org/10.1371/journal.pone.0285972.t002 p<.001,Cohen\u2019sd=3.15.Thus,TDchildrenwerefoundtoproducemoresociallanguagein high-socialthanlow-socialpictureconditions,aspredictedinHypothesis1",
+    "page_hint": 7
+   },
+   {
+    "kind": "test",
+    "test": "F",
+    "stat": "16.20",
+    "df1": "1",
+    "df2": "38",
+    "p": "<.001",
+    "quote": "Secondly,therewasasignificant2-wayinteractionofsocialengagement\u00d7group,F(1,38)= 16.20,p<.001,\u03b72 =0.30,andsignificantandlargemaineffectsofsocialengagementF(1,38) p =260.47,p<.001,\u03b72 =0.87,andgroupF(1,38)=7.54,p<.01,\u03b72 =0.17.Simpleeffectsanal- p p ysesrevealedasignificantdifferencebetweengroupsinthehigh-socialcondition(F(1,38)= 11.98,p<.001,\u03b72 =0.24),butnosignificantgroupdifferenceinthelow-socialcondition(p p >.05).Withinthehigh-socialcondition,theincreaseinSEscoreswasnumericallylargerfor theTDgroupthanfortheASDgroup(6.34vs3.81;seeFig3).Thus,TDchildrenproduced moresociallanguagethanchildrenwithASDinthehigh-socialbutnotinthelow-socialcon- ditions,aspredictedinHypothesis2",
+    "page_hint": 7
+   }
+  ],
+  "r08": [
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "0.16",
+    "df1": "24",
+    "df2": null,
+    "p": "= .44",
+    "quote": "PLOS ONE FatiguefollowingSARS-CoV-2infection Characteristic Overall(N=128) Non-Fatigued(N=61) Fatigued(N=67) Statistic Age(mean\u00b1SD) 49.5\u00b115 49.7\u00b116 49.3\u00b114.3 t=0.16,p=0.44 Gender,female(N,%) 69(53.9%) 24(39.3%) 45(67.2%) \u03c72=9.95,p=0.002 BodyMassIndex,kg/m2,(mean\u00b1SD) 28.7\u00b15.3 28.6\u00b14.9 28.8\u00b15.8 t=-0.09,p=0.54 ClinicalFrailtyScale(median,IQR) 2(1\u20132) 2(1\u20132) 1(1\u20132) z=-0.15,p=0.88 TotalNumberofMedicalComorbidities(median,IQR) 1(0\u20132) 1(0\u20133) 1(0\u20132) z=-1.40,p=0.16 TotalNumberofRegularMedications(median,IQR) 1(0\u20134) 1(0\u20134) 0(0\u20134) z=-1.35,p=0.18 HistoryofAnxiety/Depression 10(7.8%) 1(1.6%) 9(13.4%) \u03c72=5.18,p=0.02 IntervalfromCOVID-19SymptomstoFatigueAssessment <56days(<8weeks) 26(20.3%) 9(14.8%) 17(25.4%) 56\u201369days(8\u201310weeks) 31(24.2%) 20(32.8%) 11(16.4%) 69\u201383days(10\u201312weeks) 33(25.8%) 16(26.2%) 17(25.4%) >84days(12weeks) 38(29.7%) 16(26.2%) 22(32.8%) \u03c72=5.8,p=0.12 TotalCFQ-11Score(mean\u00b1SD)[LiekertScoring] 15.8\u00b15.9 11.2\u00b13.2 20.0\u00b14.4 t=-12.8,p<0.001 PhysicalFatigue(mean\u00b1SD)[CFQ-11items1\u20137] 11.38\u00b14.22 7.72\u00b11.87 14.54\u00b12.94 z=-9.52,p<0.001 PsychologicalFatigue(mean\u00b1SD)[CFQ-11items8\u201311] 4.72\u00b11.99 3.79\u00b10.97 5.52\u00b12.29 z=-5.91,p<0.001 TotalCFQ-11Score(mean\u00b1SD)[BimodalScoring] 4.2\u00b13.5 1\u00b11.2 7\u00b12.2 t=-18.6,p<0.001 SD:StandardDeviation,N:Number;IQR:InterquartileRange.CFQ-11:ChalderFatigueScale.Dataarepresentedasmeanswithstandarddeviationsormedianswith interquartilerangesasappropriate.Proportionsareexpressedbothasnumbersandpercentages.Statisticalanalysiswascarriedoutusingt-tests,Wilcoxonranksum testsandchi-squaretestsasappropriateinordertocomparedifferencesinthosewithoutfatigueandthosenon-fatigued/withnon-severefatigueaspertheCFQ-11 \u201ccaseness\u201ddefinitionforseverefatigue. https://doi.org/10.1371/journal.pone.0240784.t001 Themedianintervalbetweenstudyassessmentanddischargefromhospitaloratimepoint 14daysfollowingdiagnosisifmanagedasanoutpatientwas72days(IQR:62\u201387).Fifty-four patients(54/128;42.2%)reportedfeelingbacktotheirfullhealth,whilstthemajoritydidnot",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "-1.40",
+    "df1": null,
+    "df2": null,
+    "p": "= .16",
+    "quote": "PLOS ONE FatiguefollowingSARS-CoV-2infection Characteristic Overall(N=128) Non-Fatigued(N=61) Fatigued(N=67) Statistic Age(mean\u00b1SD) 49.5\u00b115 49.7\u00b116 49.3\u00b114.3 t=0.16,p=0.44 Gender,female(N,%) 69(53.9%) 24(39.3%) 45(67.2%) \u03c72=9.95,p=0.002 BodyMassIndex,kg/m2,(mean\u00b1SD) 28.7\u00b15.3 28.6\u00b14.9 28.8\u00b15.8 t=-0.09,p=0.54 ClinicalFrailtyScale(median,IQR) 2(1\u20132) 2(1\u20132) 1(1\u20132) z=-0.15,p=0.88 TotalNumberofMedicalComorbidities(median,IQR) 1(0\u20132) 1(0\u20133) 1(0\u20132) z=-1.40,p=0.16 TotalNumberofRegularMedications(median,IQR) 1(0\u20134) 1(0\u20134) 0(0\u20134) z=-1.35,p=0.18 HistoryofAnxiety/Depression 10(7.8%) 1(1.6%) 9(13.4%) \u03c72=5.18,p=0.02 IntervalfromCOVID-19SymptomstoFatigueAssessment <56days(<8weeks) 26(20.3%) 9(14.8%) 17(25.4%) 56\u201369days(8\u201310weeks) 31(24.2%) 20(32.8%) 11(16.4%) 69\u201383days(10\u201312weeks) 33(25.8%) 16(26.2%) 17(25.4%) >84days(12weeks) 38(29.7%) 16(26.2%) 22(32.8%) \u03c72=5.8,p=0.12 TotalCFQ-11Score(mean\u00b1SD)[LiekertScoring] 15.8\u00b15.9 11.2\u00b13.2 20.0\u00b14.4 t=-12.8,p<0.001 PhysicalFatigue(mean\u00b1SD)[CFQ-11items1\u20137] 11.38\u00b14.22 7.72\u00b11.87 14.54\u00b12.94 z=-9.52,p<0.001 PsychologicalFatigue(mean\u00b1SD)[CFQ-11items8\u201311] 4.72\u00b11.99 3.79\u00b10.97 5.52\u00b12.29 z=-5.91,p<0.001 TotalCFQ-11Score(mean\u00b1SD)[BimodalScoring] 4.2\u00b13.5 1\u00b11.2 7\u00b12.2 t=-18.6,p<0.001 SD:StandardDeviation,N:Number;IQR:InterquartileRange.CFQ-11:ChalderFatigueScale.Dataarepresentedasmeanswithstandarddeviationsormedianswith interquartilerangesasappropriate.Proportionsareexpressedbothasnumbersandpercentages.Statisticalanalysiswascarriedoutusingt-tests,Wilcoxonranksum testsandchi-squaretestsasappropriateinordertocomparedifferencesinthosewithoutfatigueandthosenon-fatigued/withnon-severefatigueaspertheCFQ-11 \u201ccaseness\u201ddefinitionforseverefatigue. https://doi.org/10.1371/journal.pone.0240784.t001 Themedianintervalbetweenstudyassessmentanddischargefromhospitaloratimepoint 14daysfollowingdiagnosisifmanagedasanoutpatientwas72days(IQR:62\u201387).Fifty-four patients(54/128;42.2%)reportedfeelingbacktotheirfullhealth,whilstthemajoritydidnot",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "-1.35",
+    "df1": null,
+    "df2": null,
+    "p": "= .18",
+    "quote": "PLOS ONE FatiguefollowingSARS-CoV-2infection Characteristic Overall(N=128) Non-Fatigued(N=61) Fatigued(N=67) Statistic Age(mean\u00b1SD) 49.5\u00b115 49.7\u00b116 49.3\u00b114.3 t=0.16,p=0.44 Gender,female(N,%) 69(53.9%) 24(39.3%) 45(67.2%) \u03c72=9.95,p=0.002 BodyMassIndex,kg/m2,(mean\u00b1SD) 28.7\u00b15.3 28.6\u00b14.9 28.8\u00b15.8 t=-0.09,p=0.54 ClinicalFrailtyScale(median,IQR) 2(1\u20132) 2(1\u20132) 1(1\u20132) z=-0.15,p=0.88 TotalNumberofMedicalComorbidities(median,IQR) 1(0\u20132) 1(0\u20133) 1(0\u20132) z=-1.40,p=0.16 TotalNumberofRegularMedications(median,IQR) 1(0\u20134) 1(0\u20134) 0(0\u20134) z=-1.35,p=0.18 HistoryofAnxiety/Depression 10(7.8%) 1(1.6%) 9(13.4%) \u03c72=5.18,p=0.02 IntervalfromCOVID-19SymptomstoFatigueAssessment <56days(<8weeks) 26(20.3%) 9(14.8%) 17(25.4%) 56\u201369days(8\u201310weeks) 31(24.2%) 20(32.8%) 11(16.4%) 69\u201383days(10\u201312weeks) 33(25.8%) 16(26.2%) 17(25.4%) >84days(12weeks) 38(29.7%) 16(26.2%) 22(32.8%) \u03c72=5.8,p=0.12 TotalCFQ-11Score(mean\u00b1SD)[LiekertScoring] 15.8\u00b15.9 11.2\u00b13.2 20.0\u00b14.4 t=-12.8,p<0.001 PhysicalFatigue(mean\u00b1SD)[CFQ-11items1\u20137] 11.38\u00b14.22 7.72\u00b11.87 14.54\u00b12.94 z=-9.52,p<0.001 PsychologicalFatigue(mean\u00b1SD)[CFQ-11items8\u201311] 4.72\u00b11.99 3.79\u00b10.97 5.52\u00b12.29 z=-5.91,p<0.001 TotalCFQ-11Score(mean\u00b1SD)[BimodalScoring] 4.2\u00b13.5 1\u00b11.2 7\u00b12.2 t=-18.6,p<0.001 SD:StandardDeviation,N:Number;IQR:InterquartileRange.CFQ-11:ChalderFatigueScale.Dataarepresentedasmeanswithstandarddeviationsormedianswith interquartilerangesasappropriate.Proportionsareexpressedbothasnumbersandpercentages.Statisticalanalysiswascarriedoutusingt-tests,Wilcoxonranksum testsandchi-squaretestsasappropriateinordertocomparedifferencesinthosewithoutfatigueandthosenon-fatigued/withnon-severefatigueaspertheCFQ-11 \u201ccaseness\u201ddefinitionforseverefatigue. https://doi.org/10.1371/journal.pone.0240784.t001 Themedianintervalbetweenstudyassessmentanddischargefromhospitaloratimepoint 14daysfollowingdiagnosisifmanagedasanoutpatientwas72days(IQR:62\u201387).Fifty-four patients(54/128;42.2%)reportedfeelingbacktotheirfullhealth,whilstthemajoritydidnot",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-12.8",
+    "df1": "60",
+    "df2": null,
+    "p": "< .001",
+    "quote": "PLOS ONE FatiguefollowingSARS-CoV-2infection Characteristic Overall(N=128) Non-Fatigued(N=61) Fatigued(N=67) Statistic Age(mean\u00b1SD) 49.5\u00b115 49.7\u00b116 49.3\u00b114.3 t=0.16,p=0.44 Gender,female(N,%) 69(53.9%) 24(39.3%) 45(67.2%) \u03c72=9.95,p=0.002 BodyMassIndex,kg/m2,(mean\u00b1SD) 28.7\u00b15.3 28.6\u00b14.9 28.8\u00b15.8 t=-0.09,p=0.54 ClinicalFrailtyScale(median,IQR) 2(1\u20132) 2(1\u20132) 1(1\u20132) z=-0.15,p=0.88 TotalNumberofMedicalComorbidities(median,IQR) 1(0\u20132) 1(0\u20133) 1(0\u20132) z=-1.40,p=0.16 TotalNumberofRegularMedications(median,IQR) 1(0\u20134) 1(0\u20134) 0(0\u20134) z=-1.35,p=0.18 HistoryofAnxiety/Depression 10(7.8%) 1(1.6%) 9(13.4%) \u03c72=5.18,p=0.02 IntervalfromCOVID-19SymptomstoFatigueAssessment <56days(<8weeks) 26(20.3%) 9(14.8%) 17(25.4%) 56\u201369days(8\u201310weeks) 31(24.2%) 20(32.8%) 11(16.4%) 69\u201383days(10\u201312weeks) 33(25.8%) 16(26.2%) 17(25.4%) >84days(12weeks) 38(29.7%) 16(26.2%) 22(32.8%) \u03c72=5.8,p=0.12 TotalCFQ-11Score(mean\u00b1SD)[LiekertScoring] 15.8\u00b15.9 11.2\u00b13.2 20.0\u00b14.4 t=-12.8,p<0.001 PhysicalFatigue(mean\u00b1SD)[CFQ-11items1\u20137] 11.38\u00b14.22 7.72\u00b11.87 14.54\u00b12.94 z=-9.52,p<0.001 PsychologicalFatigue(mean\u00b1SD)[CFQ-11items8\u201311] 4.72\u00b11.99 3.79\u00b10.97 5.52\u00b12.29 z=-5.91,p<0.001 TotalCFQ-11Score(mean\u00b1SD)[BimodalScoring] 4.2\u00b13.5 1\u00b11.2 7\u00b12.2 t=-18.6,p<0.001 SD:StandardDeviation,N:Number;IQR:InterquartileRange.CFQ-11:ChalderFatigueScale.Dataarepresentedasmeanswithstandarddeviationsormedianswith interquartilerangesasappropriate.Proportionsareexpressedbothasnumbersandpercentages.Statisticalanalysiswascarriedoutusingt-tests,Wilcoxonranksum testsandchi-squaretestsasappropriateinordertocomparedifferencesinthosewithoutfatigueandthosenon-fatigued/withnon-severefatigueaspertheCFQ-11 \u201ccaseness\u201ddefinitionforseverefatigue. https://doi.org/10.1371/journal.pone.0240784.t001 Themedianintervalbetweenstudyassessmentanddischargefromhospitaloratimepoint 14daysfollowingdiagnosisifmanagedasanoutpatientwas72days(IQR:62\u201387).Fifty-four patients(54/128;42.2%)reportedfeelingbacktotheirfullhealth,whilstthemajoritydidnot",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "-9.52",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "quote": "PLOS ONE FatiguefollowingSARS-CoV-2infection Characteristic Overall(N=128) Non-Fatigued(N=61) Fatigued(N=67) Statistic Age(mean\u00b1SD) 49.5\u00b115 49.7\u00b116 49.3\u00b114.3 t=0.16,p=0.44 Gender,female(N,%) 69(53.9%) 24(39.3%) 45(67.2%) \u03c72=9.95,p=0.002 BodyMassIndex,kg/m2,(mean\u00b1SD) 28.7\u00b15.3 28.6\u00b14.9 28.8\u00b15.8 t=-0.09,p=0.54 ClinicalFrailtyScale(median,IQR) 2(1\u20132) 2(1\u20132) 1(1\u20132) z=-0.15,p=0.88 TotalNumberofMedicalComorbidities(median,IQR) 1(0\u20132) 1(0\u20133) 1(0\u20132) z=-1.40,p=0.16 TotalNumberofRegularMedications(median,IQR) 1(0\u20134) 1(0\u20134) 0(0\u20134) z=-1.35,p=0.18 HistoryofAnxiety/Depression 10(7.8%) 1(1.6%) 9(13.4%) \u03c72=5.18,p=0.02 IntervalfromCOVID-19SymptomstoFatigueAssessment <56days(<8weeks) 26(20.3%) 9(14.8%) 17(25.4%) 56\u201369days(8\u201310weeks) 31(24.2%) 20(32.8%) 11(16.4%) 69\u201383days(10\u201312weeks) 33(25.8%) 16(26.2%) 17(25.4%) >84days(12weeks) 38(29.7%) 16(26.2%) 22(32.8%) \u03c72=5.8,p=0.12 TotalCFQ-11Score(mean\u00b1SD)[LiekertScoring] 15.8\u00b15.9 11.2\u00b13.2 20.0\u00b14.4 t=-12.8,p<0.001 PhysicalFatigue(mean\u00b1SD)[CFQ-11items1\u20137] 11.38\u00b14.22 7.72\u00b11.87 14.54\u00b12.94 z=-9.52,p<0.001 PsychologicalFatigue(mean\u00b1SD)[CFQ-11items8\u201311] 4.72\u00b11.99 3.79\u00b10.97 5.52\u00b12.29 z=-5.91,p<0.001 TotalCFQ-11Score(mean\u00b1SD)[BimodalScoring] 4.2\u00b13.5 1\u00b11.2 7\u00b12.2 t=-18.6,p<0.001 SD:StandardDeviation,N:Number;IQR:InterquartileRange.CFQ-11:ChalderFatigueScale.Dataarepresentedasmeanswithstandarddeviationsormedianswith interquartilerangesasappropriate.Proportionsareexpressedbothasnumbersandpercentages.Statisticalanalysiswascarriedoutusingt-tests,Wilcoxonranksum testsandchi-squaretestsasappropriateinordertocomparedifferencesinthosewithoutfatigueandthosenon-fatigued/withnon-severefatigueaspertheCFQ-11 \u201ccaseness\u201ddefinitionforseverefatigue. https://doi.org/10.1371/journal.pone.0240784.t001 Themedianintervalbetweenstudyassessmentanddischargefromhospitaloratimepoint 14daysfollowingdiagnosisifmanagedasanoutpatientwas72days(IQR:62\u201387).Fifty-four patients(54/128;42.2%)reportedfeelingbacktotheirfullhealth,whilstthemajoritydidnot",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "z",
+    "stat": "-5.91",
+    "df1": null,
+    "df2": null,
+    "p": "< .001",
+    "quote": "PLOS ONE FatiguefollowingSARS-CoV-2infection Characteristic Overall(N=128) Non-Fatigued(N=61) Fatigued(N=67) Statistic Age(mean\u00b1SD) 49.5\u00b115 49.7\u00b116 49.3\u00b114.3 t=0.16,p=0.44 Gender,female(N,%) 69(53.9%) 24(39.3%) 45(67.2%) \u03c72=9.95,p=0.002 BodyMassIndex,kg/m2,(mean\u00b1SD) 28.7\u00b15.3 28.6\u00b14.9 28.8\u00b15.8 t=-0.09,p=0.54 ClinicalFrailtyScale(median,IQR) 2(1\u20132) 2(1\u20132) 1(1\u20132) z=-0.15,p=0.88 TotalNumberofMedicalComorbidities(median,IQR) 1(0\u20132) 1(0\u20133) 1(0\u20132) z=-1.40,p=0.16 TotalNumberofRegularMedications(median,IQR) 1(0\u20134) 1(0\u20134) 0(0\u20134) z=-1.35,p=0.18 HistoryofAnxiety/Depression 10(7.8%) 1(1.6%) 9(13.4%) \u03c72=5.18,p=0.02 IntervalfromCOVID-19SymptomstoFatigueAssessment <56days(<8weeks) 26(20.3%) 9(14.8%) 17(25.4%) 56\u201369days(8\u201310weeks) 31(24.2%) 20(32.8%) 11(16.4%) 69\u201383days(10\u201312weeks) 33(25.8%) 16(26.2%) 17(25.4%) >84days(12weeks) 38(29.7%) 16(26.2%) 22(32.8%) \u03c72=5.8,p=0.12 TotalCFQ-11Score(mean\u00b1SD)[LiekertScoring] 15.8\u00b15.9 11.2\u00b13.2 20.0\u00b14.4 t=-12.8,p<0.001 PhysicalFatigue(mean\u00b1SD)[CFQ-11items1\u20137] 11.38\u00b14.22 7.72\u00b11.87 14.54\u00b12.94 z=-9.52,p<0.001 PsychologicalFatigue(mean\u00b1SD)[CFQ-11items8\u201311] 4.72\u00b11.99 3.79\u00b10.97 5.52\u00b12.29 z=-5.91,p<0.001 TotalCFQ-11Score(mean\u00b1SD)[BimodalScoring] 4.2\u00b13.5 1\u00b11.2 7\u00b12.2 t=-18.6,p<0.001 SD:StandardDeviation,N:Number;IQR:InterquartileRange.CFQ-11:ChalderFatigueScale.Dataarepresentedasmeanswithstandarddeviationsormedianswith interquartilerangesasappropriate.Proportionsareexpressedbothasnumbersandpercentages.Statisticalanalysiswascarriedoutusingt-tests,Wilcoxonranksum testsandchi-squaretestsasappropriateinordertocomparedifferencesinthosewithoutfatigueandthosenon-fatigued/withnon-severefatigueaspertheCFQ-11 \u201ccaseness\u201ddefinitionforseverefatigue. https://doi.org/10.1371/journal.pone.0240784.t001 Themedianintervalbetweenstudyassessmentanddischargefromhospitaloratimepoint 14daysfollowingdiagnosisifmanagedasanoutpatientwas72days(IQR:62\u201387).Fifty-four patients(54/128;42.2%)reportedfeelingbacktotheirfullhealth,whilstthemajoritydidnot",
+    "page_hint": 5
+   },
+   {
+    "kind": "test",
+    "test": "t",
+    "stat": "-18.6",
+    "df1": "60",
+    "df2": null,
+    "p": "< .001",
+    "quote": "PLOS ONE FatiguefollowingSARS-CoV-2infection Characteristic Overall(N=128) Non-Fatigued(N=61) Fatigued(N=67) Statistic Age(mean\u00b1SD) 49.5\u00b115 49.7\u00b116 49.3\u00b114.3 t=0.16,p=0.44 Gender,female(N,%) 69(53.9%) 24(39.3%) 45(67.2%) \u03c72=9.95,p=0.002 BodyMassIndex,kg/m2,(mean\u00b1SD) 28.7\u00b15.3 28.6\u00b14.9 28.8\u00b15.8 t=-0.09,p=0.54 ClinicalFrailtyScale(median,IQR) 2(1\u20132) 2(1\u20132) 1(1\u20132) z=-0.15,p=0.88 TotalNumberofMedicalComorbidities(median,IQR) 1(0\u20132) 1(0\u20133) 1(0\u20132) z=-1.40,p=0.16 TotalNumberofRegularMedications(median,IQR) 1(0\u20134) 1(0\u20134) 0(0\u20134) z=-1.35,p=0.18 HistoryofAnxiety/Depression 10(7.8%) 1(1.6%) 9(13.4%) \u03c72=5.18,p=0.02 IntervalfromCOVID-19SymptomstoFatigueAssessment <56days(<8weeks) 26(20.3%) 9(14.8%) 17(25.4%) 56\u201369days(8\u201310weeks) 31(24.2%) 20(32.8%) 11(16.4%) 69\u201383days(10\u201312weeks) 33(25.8%) 16(26.2%) 17(25.4%) >84days(12weeks) 38(29.7%) 16(26.2%) 22(32.8%) \u03c72=5.8,p=0.12 TotalCFQ-11Score(mean\u00b1SD)[LiekertScoring] 15.8\u00b15.9 11.2\u00b13.2 20.0\u00b14.4 t=-12.8,p<0.001 PhysicalFatigue(mean\u00b1SD)[CFQ-11items1\u20137] 11.38\u00b14.22 7.72\u00b11.87 14.54\u00b12.94 z=-9.52,p<0.001 PsychologicalFatigue(mean\u00b1SD)[CFQ-11items8\u201311] 4.72\u00b11.99 3.79\u00b10.97 5.52\u00b12.29 z=-5.91,p<0.001 TotalCFQ-11Score(mean\u00b1SD)[BimodalScoring] 4.2\u00b13.5 1\u00b11.2 7\u00b12.2 t=-18.6,p<0.001 SD:StandardDeviation,N:Number;IQR:InterquartileRange.CFQ-11:ChalderFatigueScale.Dataarepresentedasmeanswithstandarddeviationsormedianswith interquartilerangesasappropriate.Proportionsareexpressedbothasnumbersandpercentages.Statisticalanalysiswascarriedoutusingt-tests,Wilcoxonranksum testsandchi-squaretestsasappropriateinordertocomparedifferencesinthosewithoutfatigueandthosenon-fatigued/withnon-severefatigueaspertheCFQ-11 \u201ccaseness\u201ddefinitionforseverefatigue. https://doi.org/10.1371/journal.pone.0240784.t001 Themedianintervalbetweenstudyassessmentanddischargefromhospitaloratimepoint 14daysfollowingdiagnosisifmanagedasanoutpatientwas72days(IQR:62\u201387).Fifty-four patients(54/128;42.2%)reportedfeelingbacktotheirfullhealth,whilstthemajoritydidnot",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "15.8",
+    "n": "128",
+    "quote": "Prevalenceofpost-COVIDfatigue FatiguewasassessedusingtheCFQ-11inallparticipantsandthemean(\u00b1SD)scorewas 15.8\u00b15.9acrossthestudypopulation.Themeanphysicalfatiguescore(\u00b1SD)was 11.38\u00b14.22,whilethemeanpsychologicalfatiguescore(\u00b1SD)was4.72\u00b11.99.Basedonthe CFQ-11casedefinition,52.3%(67/128)metthecriteriaforfatigue,withthemean(\u00b1SD) CFQ-11scoreinthisgroupbeing20\u00b14.4.Onunivariateanalysisofdifferencesinthosewith andwithoutfatigue,therewasagreaternumberoffemalesinadditiontoagreaternumberof participantswithahistoryofanxiety/depressionoranti-depressantuseintheseverefatigue group(\u03c72=9.95,p=0.002,\u03c72=5.18,p=0.02respectively),butnodifferencesinothercharac- teristics(Table1).Therewasnoassociationwithbeingahealthcareworkerandmeetingthe casedefinitionforfatigue",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "11.38",
+    "n": "128",
+    "quote": "Prevalenceofpost-COVIDfatigue FatiguewasassessedusingtheCFQ-11inallparticipantsandthemean(\u00b1SD)scorewas 15.8\u00b15.9acrossthestudypopulation.Themeanphysicalfatiguescore(\u00b1SD)was 11.38\u00b14.22,whilethemeanpsychologicalfatiguescore(\u00b1SD)was4.72\u00b11.99.Basedonthe CFQ-11casedefinition,52.3%(67/128)metthecriteriaforfatigue,withthemean(\u00b1SD) CFQ-11scoreinthisgroupbeing20\u00b14.4.Onunivariateanalysisofdifferencesinthosewith andwithoutfatigue,therewasagreaternumberoffemalesinadditiontoagreaternumberof participantswithahistoryofanxiety/depressionoranti-depressantuseintheseverefatigue group(\u03c72=9.95,p=0.002,\u03c72=5.18,p=0.02respectively),butnodifferencesinothercharac- teristics(Table1).Therewasnoassociationwithbeingahealthcareworkerandmeetingthe casedefinitionforfatigue",
+    "page_hint": 5
+   },
+   {
+    "kind": "mean",
+    "mean": "4.72",
+    "n": "128",
+    "quote": "Prevalenceofpost-COVIDfatigue FatiguewasassessedusingtheCFQ-11inallparticipantsandthemean(\u00b1SD)scorewas 15.8\u00b15.9acrossthestudypopulation.Themeanphysicalfatiguescore(\u00b1SD)was 11.38\u00b14.22,whilethemeanpsychologicalfatiguescore(\u00b1SD)was4.72\u00b11.99.Basedonthe CFQ-11casedefinition,52.3%(67/128)metthecriteriaforfatigue,withthemean(\u00b1SD) CFQ-11scoreinthisgroupbeing20\u00b14.4.Onunivariateanalysisofdifferencesinthosewith andwithoutfatigue,therewasagreaternumberoffemalesinadditiontoagreaternumberof participantswithahistoryofanxiety/depressionoranti-depressantuseintheseverefatigue group(\u03c72=9.95,p=0.002,\u03c72=5.18,p=0.02respectively),butnodifferencesinothercharac- teristics(Table1).Therewasnoassociationwithbeingahealthcareworkerandmeetingthe casedefinitionforfatigue",
+    "page_hint": 5
+   }
+  ]
+ }
+}

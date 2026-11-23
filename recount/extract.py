@@ -51,8 +51,11 @@ def normalize(item: dict) -> dict | None:
     """Turn the model's strings into the numbers the checker needs."""
     try:
         if item.get("kind") == "mean":
+            n = int(float(item["n"]))
+            if n <= 0:   # found on a real paper: the model copied "n = 0"; nothing to check
+                return None
             return {"kind": "mean", "mean": float(item["mean"]), "mean_text": _clean(item["mean"]),
-                    "n": int(float(item["n"])), "quote": item.get("quote", "")}
+                    "n": n, "quote": item.get("quote", "")}
         out = {"kind": "test", "test": item["test"], "quote": item.get("quote", "")}
         stat_text = _clean(item["stat"]).lstrip("=")
         out["stat"] = float(stat_text)

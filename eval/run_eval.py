@@ -155,6 +155,25 @@ def main():
                          f"{r['true_positive']}/{r['true_positive'] + r['false_negative']} | "
                          f"{r['false_positive']} | {r['decision_errors_caught']} |")
         lines.append("")
+    if (ROOT / "data" / "replay" / "extract_real.json").exists():
+        from eval import score_real
+        real = {s: score_real.run(s) for s in ("recount", "rules")}
+        pure = real["recount"]["total"]
+        out["real_papers"] = {
+            "note": "8 real open-access papers (CC BY), hand-made answer key in data/real/key.json; run once.",
+            "papers": [{k: r[k] for k in ("id", "doi", "licence", "field")} for r in real["recount"]["rows"]],
+            "systems": {s: {"total": v["total"], "rows": v["rows"]} for s, v in real.items()},
+            "pure_model": {"claims": pure.get("pure_claims", 0), "real_errors_among_claims": pure.get("pure_right", 0)}}
+        t = {s: v["total"] for s, v in real.items()}
+        lines += ["### real papers: 8 open-access articles (CC BY), "
+                  f"{t['recount']['key']} checkable results, {t['recount']['errors']} real inconsistency", "",
+                  "| System | Read and checked | Missed | Real errors flagged | False alarms |", "|---|---|---|---|---|"]
+        for s, name in (("recount", NAMES["recount"]), ("rules", NAMES["rules"])):
+            lines.append(f"| {name} | {t[s].get('read', 0)}/{t[s]['key']} | {t[s].get('missed', 0)} | "
+                         f"{t[s].get('caught', 0)}/{t[s]['errors']} | {t[s].get('false_alarm', 0)} |")
+        lines.append(f"| {NAMES['pure']} | n/a | n/a | {pure.get('pure_right', 0)}/{t['recount']['errors']} | "
+                     f"{pure.get('pure_claims', 0) - pure.get('pure_right', 0)} |")
+        lines += ["", "Per paper (Recount):", ""] + score_real.table(real["recount"]) + [""]
     (ROOT / "results.md").write_text("\n".join(lines), encoding="utf8")
     print("\n".join(lines))
 

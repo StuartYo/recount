@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "endpoint": "llama.cpp llama-server (local)",
+  "temperature": 0,
+  "seed": 7,
+  "recorded": "2026-11-24 03:59",
+  "seconds": 153.9
+ },
+ "docs": {
+  "r01": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "3.39",
+     "n": "30",
+     "reason": "The mean of 3.39 with a sample size of 30 is not possible according to the GRIM test."
+    }
+   ],
+   "raw": "{\n  \"errors\": [\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"3.39\",\n      \"n\": \"30\",\n      \"reason\": \"The mean of 3.39 with a sample size of 30 is not possible according to the GRIM test.\"\n    }\n  ]\n}"
+  },
+  "r02": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "3.39",
+     "n": "30",
+     "reason": "The mean of 3.39 for a sample size of 30 is not consistent with the GRIM test. The maximum possible mean for a sample size of 30 is 30."
+    }
+   ],
+   "raw": "{\n  \"errors\": [\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"3.39\",\n      \"n\": \"30\",\n      \"reason\": \"The mean of 3.39 for a sample size of 30 is not consistent with the GRIM test. The maximum possible mean for a sample size of 30 is 30.\"\n    }\n  ]\n}"
+  },
+  "r03": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "3.39",
+     "n": "30",
+     "reason": "3.39 is not possible for a mean of 30 observations"
+    }
+   ],
+   "raw": "{\n  \"errors\": [\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"3.39\",\n      \"n\": \"30\",\n      \"reason\": \"3.39 is not possible for a mean of 30 observations\"\n    }\n  ]\n}"
+  },
+  "r04": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "3.39",
+     "n": "30",
+     "reason": "The mean of 3.39 with a sample size of 30 is not consistent with the GRIM test."
+    },
+    {
+     "kind": "test",
+     "stat": "2.11",
+     "p": ".017",
+     "reason": "The p-value of .017 is not consistent with the test statistic of 2.11 and degrees of freedom for a two-tailed test."
+    }
+   ],
+   "raw": "{\n\"errors\": [\n{\n\"kind\": \"mean\",\n\"mean\": \"3.39\",\n\"n\": \"30\",\n\"reason\": \"The mean of 3.39 with a sample size of 30 is not consistent with the GRIM test.\"\n},\n{\n\"kind\": \"test\",\n\"stat\": \"2.11\",\n\"p\": \".017\",\n\"reason\": \"The p-value of .017 is not consistent with the test statistic of 2.11 and degrees of freedom for a two-tailed test.\"\n}\n]}"
+  },
+  "r05": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "3.39",
+     "n": "30",
+     "reason": "The mean of 3.39 with a sample size of 30 is not possible (GRIM test)"
+    }
+   ],
+   "raw": "{\n  \"errors\": [\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"3.39\",\n      \"n\": \"30\",\n      \"reason\": \"The mean of 3.39 with a sample size of 30 is not possible (GRIM test)\"\n    }\n  ]\n}"
+  },
+  "r06": {
+   "errors": [
+    {
+     "kind": "test",
+     "stat": "2.11",
+     "p": ".017",
+     "reason": "2.11 > 1.96 (two-tailed)"
+    },
+    {
+     "kind": "test",
+     "stat": "8.12",
+     "p": ".006",
+     "reason": "8.12 > 1.96 (two-tailed)"
+    },
+    {
+     "kind": "mean",
+     "mean": "7.58",
+     "n": "82",
+     "reason": "7.58 > 2.21 + 12.96 (two-tailed)"
+    },
+    {
+     "kind": "mean",
+     "mean": "4.52",
+     "n": "82",
+     "reason": "4.52 > 0.19 + 10.35 (two-tailed)"
+    }
+   ],
+   "raw": "{\n\"errors\": [\n{\n\"kind\": \"test\",\n\"stat\": \"2.11\",\n\"p\": \".017\",\n\"reason\": \"2.11 > 1.96 (two-tailed)\"\n},\n{\n\"kind\": \"test\",\n\"stat\": \"8.12\",\n\"p\": \".006\",\n\"reason\": \"8.12 > 1.96 (two-tailed)\"\n},\n{\n\"kind\": \"mean\",\n\"mean\": \"7.58\",\n\"n\": \"82\",\n\"reason\": \"7.58 > 2.21 + 12.96 (two-tailed)\"\n},\n{\n\"kind\": \"mean\",\n\"mean\": \"4.52\",\n\"n\": \"82\",\n\"reason\": \"4.52 > 0.19 + 10.35 (two-tailed)\"\n}\n]}"
+  },
+  "r07": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "3.39",
+     "n": "30",
+     "reason": "GRIM test fails (mean is not possible given the sample size)"
+    }
+   ],
+   "raw": "{\n  \"errors\": [\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"3.39\",\n      \"n\": \"30\",\n      \"reason\": \"GRIM test fails (mean is not possible given the sample size)\"\n    }\n  ]\n}"
+  },
+  "r08": {
+   "errors": [
+    {
+     "kind": "mean",
+     "mean": "3.39",
+     "n": "30",
+     "reason": "The mean of 3.39 is not consistent with the sample size of 30. The mean should be a value between 0 and 30, but 3.39 is not possible given the sample size."
+    }
+   ],
+   "raw": "{\n  \"errors\": [\n    {\n      \"kind\": \"mean\",\n      \"mean\": \"3.39\",\n      \"n\": \"30\",\n      \"reason\": \"The mean of 3.39 is not consistent with the sample size of 30. The mean should be a value between 0 and 30, but 3.39 is not possible given the sample size.\"\n    }\n  ]\n}"
+  }
+ }
+}

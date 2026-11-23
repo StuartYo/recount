@@ -1,0 +1,168 @@
+"""Score Recount on the 8 real open-access papers (data/real) against the hand-made key.
+
+The key's labels are computed here with scipy, separately from Recount's checker: exact
+(decimal) degrees of freedom, two-sided p, and the rounding of both printed numbers.
+
+Counts per paper:
+  key results     results with statistic, df and p printed together (data/real/key.json)
+  read            key results Recount copied correctly and checked
+  missed          key results Recount did not copy (or copied with wrong numbers)
+  real errors     key results whose printed p does not fit the statistic (by the key)
+  caught          real errors Recount flagged
+  false alarms    results Recount flagged that the key says are fine, or that are not results
+  extra           items Recount read that are not in the key (and how they were judged)
+
+  python eval/score_real.py       (prints the per-paper table and every flag and miss)
+"""
+import json, math, pathlib, sys
+from collections import Counter
+from scipy import stats as sp
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from recount import analyze as an, extract as ex
+from recount.pdf import read_pages
+
+REAL = ROOT / "data" / "real"
+REPLAY = ROOT / "data" / "replay"
+
+
+def _dec(s):
+    s = str(s).strip().lstrip("-−")
+    return len(s.split(".")[1]) if "." in s else 0
+
+
+def _p(test, x, d1, d2):
+    x = abs(x)
+    if test == "t":
+        return 2 * sp.t.sf(x, d1)
+    if test == "F":
+        return sp.f.sf(x, d1, d2)
+    if test == "chi2":
+        return sp.chi2.sf(x, d1)
+    if test == "z":
+        return 2 * sp.norm.sf(x)
+    raise ValueError(test)
+
+
+def label(k):
+    """ok / inconsistent / decision_error for one key entry, by hand rule with scipy."""
+    x = float(k["stat"].replace("−", "-"))
+    d1 = float(k["df1"]) if k["df1"] else None
+    d2 = float(k["df2"]) if k["df2"] else None
+    h = 0.5 * 10 ** -_dec(k["stat"])
+    ps = [_p(k["test"], abs(x) + e, d1, d2) for e in (-h, 0, h)]
+    lo, hi, pc = min(ps), max(ps), ps[1]
+    pr = float(k["p"])
+    if k["p_rel"] == "<":
+        ok = lo < pr
+        sig_rep = pr <= 0.05
+    else:
+        u = 0.5 * 10 ** -_dec(k["p"])
+        ok = pr - u <= hi and pr + u >= lo
+        sig_rep = pr <= 0.05 if pr != 0.05 else True
+    if ok:
+        return "ok", pc
+    return ("decision_error" if sig_rep != (pc < 0.05) else "inconsistent"), pc
+
+
+def _num(x):
+    try:
+        return round(abs(float(str(x).replace("−", "-").strip().lstrip("=<> "))), 3)
+    except (TypeError, ValueError):
+        return None
+
+
+def kkey(k):
+    return (_num(k["stat"]), _num(k["p"]))
+
+
+def rkey(r):
+    return (_num(r.get("stat")), _num(r.get("p_reported")))
+
+
+def run(system="recount"):
+    """system: recount (saved model output) or rules (APA-only regex, statcheck-like)."""
+    man = json.loads((REAL / "manifest.json").read_text(encoding="utf8"))
+    key = json.loads((REAL / "key.json").read_text(encoding="utf8"))
+    rp = json.loads((REPLAY / "extract_real.json").read_text(encoding="utf8"))
+    pure = json.loads((REPLAY / "pure_real.json").read_text(encoding="utf8"))
+    rows, details, tot = [], [], Counter()
+    for m in man:
+        d = m["id"]
+        ks = [k for k in key["results"] if k["doc"] == d]
+        for k in ks:
+            k["label"], k["p_computed"] = label(k)
+        pages = read_pages(str(REAL / f"{d}.pdf"))
+        raw = rp["docs"].get(d, []) if system == "recount" else ex.extract_rules(pages)
+        res = an.analyze(raw, pages)
+        checked = [r for r in res if r["status"] not in ("unreadable", "unverified_quote") and r.get("kind") == "test"]
+        pool = Counter(rkey(r) for r in checked)
+        flagged = Counter(rkey(r) for r in checked if r["status"] in an.FLAGS)
+        c = Counter(key=len(ks), errors=sum(k["label"] != "ok" for k in ks))
+        used = Counter()
+        for k in ks:
+            kk = kkey(k)
+            if used[kk] < pool[kk]:
+                used[kk] += 1
+                c["read"] += 1
+                hit = used[kk] <= flagged[kk]
+                if k["label"] != "ok":
+                    c["caught"] += hit
+                    if not hit:
+                        details.append(f"{d} not flagged (real error): {k['quote']} [{k['label']}, p = {k['p_computed']:.4f}]")
+                elif hit:
+                    c["false_alarm"] += 1
+                    r = next(r for r in checked if rkey(r) == kk and r["status"] in an.FLAGS)
+                    details.append(f"{d} FALSE ALARM: {k['quote']} -> read as {r['test']}({r.get('df1')}"
+                                   f"{', ' + str(r['df2']) if r.get('df2') is not None else ''}) = {r['stat_text']}, "
+                                   f"p {r['p_relation']} {r['p_text']}; {r['status']}")
+            else:
+                c["missed"] += 1
+                if k["label"] != "ok":
+                    details.append(f"{d} MISSED a real error: {k['quote']}")
+                else:
+                    details.append(f"{d} missed: {k['quote']}")
+        keyset = Counter(kkey(k) for k in ks)
+        for r in checked:
+            kk = rkey(r)
+            if keyset[kk] > 0:
+                keyset[kk] -= 1
+                continue
+            c["extra"] += 1
+            c["extra_" + r["status"]] += 1
+            if r["status"] in an.FLAGS:
+                c["false_alarm"] += 1
+            details.append(f"{d} extra ({r['status']}): {r['quote'][:110]!r} read as {r['test']} {r['stat_text']}, "
+                           f"df {r.get('df1')}/{r.get('df2')}, p {r['p_relation']} {r['p_text']}")
+        c["dropped"] = sum(r["status"] in ("unreadable", "unverified_quote") for r in res)
+        c["pure_claims"] = len(pure["docs"].get(d, {}).get("errors", []))
+        c["pure_right"] = sum(1 for e in pure["docs"].get(d, {}).get("errors", [])
+                              if any(kkey(k) == (_num(e.get("stat")), _num(e.get("p"))) and k["label"] != "ok" for k in ks))
+        tot.update(c)
+        rows.append({"id": d, "doi": m["doi"], "licence": m["licence"], "field": m["field"], **dict(c)})
+    return {"papers": len(man), "meta": rp["meta"], "rows": rows, "total": dict(tot), "details": details,
+            "key": [dict(k) for k in key["results"]], "not_checkable": key["not_checkable_as_printed"]}
+
+
+COLS = [("key", "Results in key"), ("read", "Read and checked"), ("missed", "Missed"), ("errors", "Real errors"),
+        ("caught", "Errors flagged"), ("false_alarm", "False alarms"), ("extra", "Other items read")]
+
+
+def table(out):
+    lines = ["| Paper | DOI | Licence | " + " | ".join(c[1] for c in COLS) + " |",
+             "|---|---|---|" + "---|" * len(COLS)]
+    for r in out["rows"]:
+        lines.append(f"| {r['id']} | {r['doi']} | {r['licence']} | " + " | ".join(str(r.get(c[0], 0)) for c in COLS) + " |")
+    t = out["total"]
+    lines.append("| **Total** | | | " + " | ".join(f"**{t.get(c[0], 0)}**" for c in COLS) + " |")
+    return lines
+
+
+if __name__ == "__main__":
+    for name in ("recount", "rules"):
+        out = run(name)
+        print(f"## {name}")
+        print("\n".join(table(out)))
+        print()
+        print("\n".join(out["details"]))
+        print(out["total"])

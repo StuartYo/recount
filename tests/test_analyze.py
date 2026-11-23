@@ -37,6 +37,12 @@ def test_unreadable_item():
     assert res[0]["status"] == "unreadable"
 
 
+def test_mean_with_zero_n_is_unreadable_not_a_crash():
+    """Real paper r02: the model copied a mean with n = 0. That must not stop the whole report."""
+    res = an.analyze([{"kind": "mean", "mean": "3.10", "n": "0", "quote": "x"}], PAGES)
+    assert res[0]["status"] == "unreadable"
+
+
 def test_results_json_matches_results_md():
     """Every number shown in results.md must come from results.json."""
     data = json.loads((ROOT / "results.json").read_text(encoding="utf8"))
