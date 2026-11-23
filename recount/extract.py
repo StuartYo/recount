@@ -40,11 +40,23 @@ FEW_SHOT = [
      {"items": [{"kind": "mean", "mean": "4.20", "n": "30"}]}),
 ]
 
+# Minus signs that PDFs and journals print instead of the ASCII hyphen-minus "-":
+# U+2212 minus, U+2012 figure dash, U+2013 en dash, U+2014 em dash, U+2010/2011 hyphens,
+# U+FE63 small hyphen-minus, U+FF0D full-width hyphen-minus.
+MINUS_SIGNS = "\u2212\u2012\u2013\u2014\u2010\u2011\ufe63\uff0d"
+_MINUS_TABLE = str.maketrans({c: "-" for c in MINUS_SIGNS})
+
+
+def unify_minus(s):
+    """Write every minus-like dash as "-" so float() and the number checks can read it."""
+    return s if s is None else str(s).translate(_MINUS_TABLE)
+
+
 _DF_RULES = {"2n-2": lambda n: 2 * n - 2, "n-1": lambda n: n - 1, "n-2": lambda n: n - 2}
 
 
 def _clean(s):
-    return None if s is None else str(s).strip()
+    return None if s is None else unify_minus(s).strip()
 
 
 def normalize(item: dict) -> dict | None:
@@ -54,7 +66,7 @@ def normalize(item: dict) -> dict | None:
             n = int(float(item["n"]))
             if n <= 0:   # found on a real paper: the model copied "n = 0"; nothing to check
                 return None
-            return {"kind": "mean", "mean": float(item["mean"]), "mean_text": _clean(item["mean"]),
+            return {"kind": "mean", "mean": float(_clean(item["mean"])), "mean_text": _clean(item["mean"]),
                     "n": n, "quote": item.get("quote", "")}
         out = {"kind": "test", "test": item["test"], "quote": item.get("quote", "")}
         stat_text = _clean(item["stat"]).lstrip("=")
@@ -96,7 +108,7 @@ RULES = [
 
 def extract_rules(pages: list[str]) -> list[dict]:
     items = []
-    text = "\n".join(pages)
+    text = unify_minus("\n".join(pages))
     for test, rx in RULES:
         for m in rx.finditer(text):
             g = m.groups()
@@ -147,7 +159,7 @@ def parse_items(txt: str) -> list[dict]:
 # ---- snippets: code cuts the page, the model reads one snippet at a time ----------
 _P_RX = re.compile(r"\bp\s*[<>=≤≥]\s*0?\.\d")
 _MEAN_RX = re.compile(r"\bM\s*=\s*\d")
-_NUMTOK = re.compile(r"^-?\d*\.?\d+$")
+_NUMTOK = re.compile(r"^[-" + MINUS_SIGNS + r"]?\d*\.?\d+$")
 
 
 def _is_row(line: str) -> bool:

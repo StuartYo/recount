@@ -53,3 +53,47 @@ def test_results_json_matches_results_md():
             row = (f"| {s['name']} | {f(s['precision'])} | {f(s['recall'])} | "
                    f"{s['true_positive']}/{s['true_positive'] + s['false_negative']} | {s['false_positive']} |")
             assert row in md, row
+
+
+# ---- Unicode minus sign (second holdout set: 3 of the 4 missed errors) ----------------
+
+MINUS_PAGES = ["Groups did not differ, t(82) = \u22120.62, p = .950, d = 0.14."]
+
+
+def test_unicode_minus_in_copied_statistic_is_read():
+    """The model copies the sign as printed (U+2212). It must still be checked."""
+    res = an.analyze([raw(stat="\u22120.62", df1="82", p="= .950",
+                          quote=MINUS_PAGES[0])], MINUS_PAGES)
+    assert res[0]["status"] == "inconsistent"
+    assert res[0]["stat"] == -0.62
+
+
+def test_ascii_minus_copied_from_unicode_minus_quote_is_trusted():
+    """The model may write "-1.36" where the page prints "\u22121.36". Same number."""
+    page = ["The change was small, t (18) = \u22121.36, p = 0.667."]
+    res = an.analyze([raw(stat="-1.36", df1="18", p="= 0.667", quote=page[0])], page)
+    assert res[0]["status"] == "inconsistent"
+
+
+def test_other_dashes_used_as_minus():
+    for dash in ("\u2013", "\u2012", "\ufe63", "\uff0d"):
+        page = [f"t(82) = {dash}0.62, p = .950"]
+        res = an.analyze([raw(stat=f"{dash}0.62", df1="82", p="= .950", quote=page[0])], page)
+        assert res[0]["status"] == "inconsistent", dash
+
+
+def test_unicode_minus_does_not_let_a_wrong_number_through():
+    res = an.analyze([raw(stat="-0.63", df1="82", p="= .950", quote=MINUS_PAGES[0])], MINUS_PAGES)
+    assert res[0]["status"] == "unverified_quote"
+
+
+def test_regex_baseline_reads_unicode_minus_too():
+    from recount import extract as ex
+    items = ex.extract_rules(MINUS_PAGES)
+    assert len(items) == 1 and items[0]["stat"] == "-0.62"
+    assert an.analyze(items, MINUS_PAGES)[0]["status"] == "inconsistent"
+
+
+def test_table_row_with_unicode_minus_is_a_row():
+    from recount import extract as ex
+    assert ex._is_row("Age 8.10 8.12 \u22120.47 .65")

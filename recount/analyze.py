@@ -6,7 +6,7 @@ from .stats import check_p, grim_possible, p_value, decimals
 
 
 def _squash(s: str) -> str:
-    return re.sub(r"\s+", "", s or "").lower()
+    return re.sub(r"\s+", "", ex.unify_minus(s or "")).lower()
 
 
 def locate(quote: str, pages: list[str]) -> int | None:
@@ -33,8 +33,9 @@ def numbers_of(it: dict) -> list[str]:
 
 def _has_number(quote: str, num: str) -> bool:
     """True if `num` appears in the quote as a whole number token (".045" matches "0.045")."""
-    n = num.strip().lstrip("0") if num.strip().startswith("0.") else num.strip()
-    return re.search(r"(?<![\d.])0?" + re.escape(n) + r"(?![\d])", quote or "") is not None
+    num, quote = ex.unify_minus(num).strip(), ex.unify_minus(quote or "")
+    n = num.lstrip("0") if num.startswith("0.") else num
+    return re.search(r"(?<![\d.])0?" + re.escape(n) + r"(?![\d])", quote) is not None
 
 
 def analyze(raw_items: list[dict], pages: list[str], alpha: float = 0.05) -> list[dict]:

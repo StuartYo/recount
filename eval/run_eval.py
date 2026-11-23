@@ -1,4 +1,5 @@
-"""Score every system on the SYNTHETIC evaluation sets. Writes results.json and results.md.
+"""Score every system on the SYNTHETIC evaluation sets (and the real papers, via score_real).
+Writes results_posthoc.json / .md by default; results.json / .md are the frozen first-run scores (see main()).
 
 Systems (the first three share the same recomputation code):
   oracle   perfect extraction typed from the answer key: tests the checker alone
@@ -149,10 +150,37 @@ def fmt(x):
     return "n/a" if x is None else f"{x:.2f}"
 
 
-def main():
+POSTHOC_NOTE = ("POST-HOC FIX, AFTER THE HOLDOUT WAS SCORED. Same saved model outputs as the frozen run "
+                "(data/replay), scored with code changed after that run. The frozen scores stay in "
+                "results.json and results.md and are not replaced by these.")
+
+
+def _commit():
+    import subprocess
+    try:
+        return subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True,
+                              text=True, check=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        return "unknown"
+
+
+def main(argv=None):
+    """Writes <out>.json and <out>.md (default results_posthoc). results.json / results.md hold the
+    frozen scores from the first run of each set; they are only written with --out results --frozen."""
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default="results_posthoc")
+    ap.add_argument("--fix", default="", help="what changed since the frozen run (written into the file)")
+    ap.add_argument("--frozen", action="store_true", help="allow writing results.json / results.md")
+    a = ap.parse_args(argv)
+    if a.out == "results" and not a.frozen:
+        raise SystemExit("results.json / results.md hold the frozen scores. Use another --out name.")
     out = {"note": "All documents are SYNTHETIC reports written for testing, with known injected errors.",
            "sets": {w: run(w) for w in SETS if (SETS[w] / "manifest.json").exists()}}
     lines = []
+    if a.out != "results":
+        out["posthoc"] = {"note": POSTHOC_NOTE, "fix": a.fix, "code_commit": _commit()}
+        lines += [f"> **{POSTHOC_NOTE}**", ">", f"> Fix: {a.fix or '(not given)'}. Code at commit `{_commit()}`.", ""]
     for w, s in out["sets"].items():
         lines += [f"### {w} set: {s['documents']} synthetic reports, {s['results']} results, "
                   f"{s['injected_errors']} injected errors", "",
@@ -182,8 +210,8 @@ def main():
         lines.append(f"| {NAMES['pure']} | n/a | n/a | {pure.get('pure_right', 0)}/{t['recount']['errors']} | "
                      f"{pure.get('pure_claims', 0) - pure.get('pure_right', 0)} |")
         lines += ["", "Per paper (Recount):", ""] + score_real.table(real["recount"]) + [""]
-    (ROOT / "results.json").write_text(json.dumps(out, indent=1), encoding="utf8")
-    (ROOT / "results.md").write_text("\n".join(lines), encoding="utf8")
+    (ROOT / f"{a.out}.json").write_text(json.dumps(out, indent=1), encoding="utf8")
+    (ROOT / f"{a.out}.md").write_text("\n".join(lines), encoding="utf8")
     print("\n".join(lines))
 
 
