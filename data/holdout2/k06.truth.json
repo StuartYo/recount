@@ -1,0 +1,93 @@
+[
+ {
+  "test": "F",
+  "stat": 9.307,
+  "stat_text": "9.307",
+  "df1": 1,
+  "df2": 81,
+  "p_reported": 0.003,
+  "p_rel": "=",
+  "p_text": "0.003",
+  "p_true": 0.00309,
+  "label": "ok",
+  "quote": "F [1,81] = 9.307, p = 0.003"
+ },
+ {
+  "test": "F",
+  "stat": 1.17,
+  "stat_text": "1.17",
+  "df1": 1,
+  "df2": 81,
+  "p_reported": 0.735,
+  "p_rel": "=",
+  "p_text": "0.735",
+  "p_true": 0.28261,
+  "label": "inconsistent",
+  "quote": "F(1, 81) = 1.17, p = 0.735"
+ },
+ {
+  "test": "t",
+  "stat": 3.618,
+  "stat_text": "3.618",
+  "df1": 40,
+  "df2": null,
+  "p_reported": 0.01,
+  "p_rel": "<",
+  "p_text": ".01",
+  "p_true": 0.00082,
+  "label": "ok",
+  "quote": "t (40) = 3.618, p < .01"
+ },
+ {
+  "test": "t",
+  "stat": 3.64,
+  "stat_text": "3.64",
+  "df1": 119,
+  "df2": null,
+  "p_reported": 0.001,
+  "p_rel": "<",
+  "p_text": ".001",
+  "p_true": 0.0004,
+  "label": "ok",
+  "quote": "t[119] = 3.64, p < .001, ηp2 = 0.34"
+ },
+ {
+  "test": "chi2",
+  "stat": 1.04,
+  "stat_text": "1.04",
+  "df1": 1,
+  "df2": null,
+  "p_reported": 0.8,
+  "p_rel": "=",
+  "p_text": ".800",
+  "p_true": 0.30782,
+  "label": "inconsistent",
+  "quote": "χ2[1] = 1.04, p = .800"
+ },
+ {
+  "test": "z",
+  "stat": -2.33,
+  "stat_text": "-2.33",
+  "df1": null,
+  "df2": null,
+  "p_reported": 0.02,
+  "p_rel": "=",
+  "p_text": "0.020",
+  "p_true": 0.01981,
+  "label": "ok",
+  "quote": "z = −2.33, p = 0.020"
+ },
+ {
+  "test": "t",
+  "stat": -1.66,
+  "stat_text": "-1.66",
+  "df1": 18,
+  "df2": null,
+  "p_reported": 0.114,
+  "p_rel": "=",
+  "p_text": ".114",
+  "p_true": 0.11423,
+  "label": "ok",
+  "quote": "t(18) = −1.66, p = .114"
+ }
+]

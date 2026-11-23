@@ -7,7 +7,9 @@ Systems (the first three share the same recomputation code):
   pure     the same language model asked to find the errors by itself, no checker (control)
 
 A result counts as flagged when the system marks it inconsistent, decision error or GRIM error.
-Sets: dev (data/corpus, used while building) and holdout (data/holdout, run once after freeze).
+Sets: dev (data/corpus, used while building), holdout (data/holdout, run once after freeze) and
+holdout2 (data/holdout2, made by a separate script after the real-paper test, run once after freeze).
+Statistics are matched without their sign (a model may copy "-0.62" or "0.62").
 """
 import json, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -15,7 +17,7 @@ sys.path.insert(0, str(ROOT))
 from recount import extract as ex, analyze as an
 from recount.pdf import read_pages
 
-SETS = {"dev": ROOT / "data" / "corpus", "holdout": ROOT / "data" / "holdout"}
+SETS = {"dev": ROOT / "data" / "corpus", "holdout": ROOT / "data" / "holdout", "holdout2": ROOT / "data" / "holdout2"}
 REPLAY = ROOT / "data" / "replay"
 FLAG = an.FLAGS
 NAMES = {"oracle": "Checker alone, perfect extraction (upper bound)",
@@ -34,13 +36,14 @@ def num(x):
 def key_truth(t):
     if t["test"] == "grim":
         return ("mean", num(t["mean"]), int(t["n"]))
-    return ("test", num(t["stat"]), num(t["p_reported"]))
+    return ("test", abs(num(t["stat"])), num(t["p_reported"]))
 
 
 def key_res(r):
     if r.get("kind") == "mean":
         return ("mean", num(r.get("mean")), int(r.get("n") or 0))
-    return ("test", num(r.get("stat")), num(r.get("p_reported")))
+    st = num(r.get("stat"))
+    return ("test", None if st is None else abs(st), num(r.get("p_reported")))
 
 
 def oracle_raw(truth):
@@ -48,6 +51,12 @@ def oracle_raw(truth):
     for t in truth:
         if t["test"] == "grim":
             raw.append({"kind": "mean", "mean": f"{t['mean']:.2f}", "n": str(t["n"]), "quote": t["quote"]})
+            continue
+        if "stat_text" in t:   # second holdout set: numbers kept exactly as printed
+            raw.append({"kind": "test", "test": t["test"], "stat": t["stat_text"].lstrip("-"),
+                        "df1": None if t["df1"] is None else str(t["df1"]),
+                        "df2": None if t["df2"] is None else str(t["df2"]),
+                        "p": f"{t['p_rel']} {t['p_text']}", "quote": t["quote"]})
             continue
         stat = f"{t['stat']:.2f}".lstrip("0") if t["test"] == "r" else f"{t['stat']:.2f}"
         if t.get("style") == "table_mt":   # df is not printed in the row; the caption gives df = 2n - 2

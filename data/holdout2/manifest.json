@@ -1,0 +1,50 @@
+[
+ {
+  "id": "k01",
+  "title": "Standing desks and afternoon recall",
+  "results": 10,
+  "errors": 2
+ },
+ {
+  "id": "k02",
+  "title": "Plant cover in classrooms and stress ratings",
+  "results": 9,
+  "errors": 2
+ },
+ {
+  "id": "k03",
+  "title": "Typing versus handwriting and quiz scores",
+  "results": 7,
+  "errors": 2
+ },
+ {
+  "id": "k04",
+  "title": "Morning light exposure and reaction time",
+  "results": 8,
+  "errors": 1
+ },
+ {
+  "id": "k05",
+  "title": "Short walks between lectures and focus",
+  "results": 8,
+  "errors": 1
+ },
+ {
+  "id": "k06",
+  "title": "Font size on slides and comprehension",
+  "results": 7,
+  "errors": 2
+ },
+ {
+  "id": "k07",
+  "title": "Group size in tutorials and participation",
+  "results": 8,
+  "errors": 1
+ },
+ {
+  "id": "k08",
+  "title": "Background noise and proofreading accuracy",
+  "results": 7,
+  "errors": 2
+ }
+]
