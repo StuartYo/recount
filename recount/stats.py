@@ -27,8 +27,17 @@ def p_value(test: str, stat: float, df1=None, df2=None, tails: int = 2) -> float
 
 
 def decimals(text: str) -> int:
-    s = str(text).strip().lower().lstrip("<>=≤≥ ")
+    s = str(text).strip().lower().lstrip("<>=≤≥ ").split("e")[0]
     return len(s.split(".")[1]) if "." in s else 0
+
+
+def exponent(text: str) -> int:
+    """Power of ten of a number printed in scientific notation ("2.87e-9" -> -9), else 0."""
+    s = str(text).strip().lower()
+    try:
+        return int(s.split("e")[1]) if "e" in s else 0
+    except ValueError:
+        return 0
 
 
 @dataclass
@@ -73,7 +82,7 @@ def check_p(item: dict, alpha: float = 0.05) -> Check:
         return Check("unchecked", None, None, None, str(e))
     p_comp = ps[1]
     lo, hi = min(ps), max(ps)
-    u = 0.5 * 10 ** (-pdec)
+    u = 0.5 * 10 ** (-pdec + exponent(item.get("p_text", "")))
     if rel == "=":
         ok = (p_rep - u) <= hi and (p_rep + u) >= lo
     elif rel == "<":

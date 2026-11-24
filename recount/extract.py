@@ -84,7 +84,7 @@ def normalize(item: dict) -> dict | None:
             out["df1"] = _DF_RULES[rule](int(float(item["n"])))   # arithmetic done here, not by the model
             out["df_from_rule"] = rule
         ptxt = _clean(item["p"]).replace("p", "").strip()
-        m = re.match(r"^(<=|>=|=|<|>|≤|≥)?\s*([0-9]*\.?[0-9]+)$", ptxt)
+        m = re.match(r"^(<=|>=|=|<|>|≤|≥)?\s*([0-9]*\.?[0-9]+(?:[eE]-?[0-9]+)?)$", ptxt)
         if not m:
             return None
         rel = m.group(1) or "="
@@ -100,7 +100,9 @@ def normalize(item: dict) -> dict | None:
 
 # ---- rules baseline: one APA style only ------------------------------------
 _NUM = r"-?\d*\.?\d+"
-_P = r"p\s*([<>=])\s*(\d*\.\d+)"
+# p in scientific notation ("p = 9.977e-112") is read whole; before, the rules cut it to "9.977"
+# (found on real2 paper s02 in its one scored run: a post-hoc fix).
+_P = r"p\s*([<>=])\s*(\d*\.\d+(?:[eE]-?\d+)?|\d+[eE]-?\d+)"
 RULES = [
     ("t", re.compile(rf"\bt\s*\(\s*(\d+)\s*\)\s*=\s*({_NUM})\s*,\s*{_P}")),
     ("F", re.compile(rf"\bF\s*\(\s*(\d+)\s*,\s*(\d+)\s*\)\s*=\s*({_NUM})\s*,\s*{_P}")),

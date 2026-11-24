@@ -130,3 +130,14 @@ def test_key_label_reads_one_sided_both_ways_and_scientific_p():
     assert label(sci)[0] == "ok"
     assert label(dict(sci, p="2.87e-9"))[0] == "inconsistent"
     assert label(dict(test="r", stat=".36", df1="28", df2=None, p_rel="=", p=".051"))[0] == "ok"
+
+
+def test_p_in_scientific_notation_is_read_whole():
+    """real2 paper s02 (post-hoc): the rules cut "p = 2.87e-9" to "p = 2.87", a false decision error."""
+    page = ["lower than chance [t(5201) = 5.94, p = 3.04e-9; and so on]"]
+    items = ex.extract_rules(page)
+    assert len(items) == 1 and items[0]["p"].endswith("3.04e-9")
+    from recount import analyze as an
+    assert an.analyze(items, page)[0]["status"] == "ok"
+    bad = ["lower than chance [t(5201) = 5.94, p = 2.87e-9; and so on]"]
+    assert an.analyze(ex.extract_rules(bad), bad)[0]["status"] == "inconsistent"

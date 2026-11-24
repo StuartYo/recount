@@ -198,7 +198,7 @@ SYSTEMS = (("recount", "Recount: model copies numbers, code recomputes"),
            ("union", "Union: regex first, model reads only what the regex missed"))
 
 
-def report(which, out_name):
+def report(which, out_name, posthoc=""):
     """Score the three systems on one set of real papers and write <out_name>.json / .md.
     For real2 this is the one scored run: the file is written once and never overwritten."""
     jf, mf = ROOT / f"{out_name}.json", ROOT / f"{out_name}.md"
@@ -211,8 +211,10 @@ def report(which, out_name):
     t = {s: v["total"] for s, v in res.items()}
     pure = t["recount"]
     data = {"set": which, "code_commit": commit, "model": res["recount"]["meta"],
-            "note": "One scored run. The answer key was committed (git tag real2-freeze) before any system "
-                    "was run on these papers; the code was committed before this run and not changed for it.",
+            "note": ("POST-HOC, AFTER THE ONE SCORED RUN: " + posthoc + " Same saved model output, scored again; "
+                     "the scored run stays in results_real2.json.") if posthoc else
+                    ("One scored run. The answer key was committed (git tag real2-freeze) before any system "
+                     "was run on these papers; the code was committed before this run and not changed for it."),
             "systems": {s: {"total": v["total"], "rows": v["rows"], "details": v["details"]} for s, v in res.items()},
             "pure_model": {"claims": pure.get("pure_claims", 0), "real_errors_among_claims": pure.get("pure_right", 0)},
             "key_labels": [{k: e[k] for k in ("doc", "test", "stat", "df1", "df2", "p_rel", "p", "label")}
@@ -239,9 +241,10 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--which", default="real")
     ap.add_argument("--out", default="", help="write <out>.json/.md once (used for the real2 scored run)")
+    ap.add_argument("--posthoc", default="", help="what was changed after the scored run (marks the file post-hoc)")
     a = ap.parse_args()
     if a.out:
-        report(a.which, a.out)
+        report(a.which, a.out, a.posthoc)
     else:
         for name, _ in SYSTEMS:
             out = run(name, a.which)

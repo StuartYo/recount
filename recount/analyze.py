@@ -138,6 +138,7 @@ def analyze(raw_items: list[dict], pages: list[str], alpha: float = 0.05) -> lis
         page = locate(it["quote"], pages)
         rec = dict(it)
         rec["page"] = page
+        rec["source"] = raw.get("source")   # union mode: "rules" or "model"
         if page is None:
             rec["status"] = "unverified_quote"
             rec["note"] = "the quoted text is not in the document"
