@@ -128,7 +128,7 @@ def check_sample(doc_id):
     return {"source": "sample", "doc": s, "pages": pages, "results": res, "summary": an.summary(res), "cover": cover,
             "reader": f"APA rules first, then the saved output of {rp['extract']['meta'].get('model', 'the model')} "
                       "(replay) for what they missed",
-            "pure": pure, "synthetic": s["set"] not in REAL, "real": s["set"] in REAL,
+            "pure": pure, "key_errors": sum(t["label"] != "ok" for t in truth), "synthetic": s["set"] not in REAL, "real": s["set"] in REAL,
             "pdf": f"samples/{s['set']}/{doc_id}.pdf"}
 
 

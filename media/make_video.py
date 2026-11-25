@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw, ImageFont
 from kokoro_onnx import Kokoro
 
 HERE = pathlib.Path(__file__).resolve().parent
-STILLS = HERE / "work" / "stills"
+STILLS = HERE / "work" / "stills_v8"
 WORK = HERE / "work" / "seg"
 OUT = HERE / "recount_demo.mp4"
 KDIR = pathlib.Path(os.environ.get("KOKORO_DIR", "E:/_tmp_claude/kokoro_model"))
@@ -22,65 +22,57 @@ W, H, BAND = 1920, 1080, 120
 
 # (still, subtitle, what the voice says)
 SCRIPT = [
-    ("02_h07_row", "This synthetic report says t(38) = 2.58, p = .006. Recomputed, that p is .014.",
-     "This synthetic report says t, thirty-eight, equals 2.58, p equals point zero zero six. Recomputed, that p is point zero one four."),
-    ("01_h07", "Recount also found a mean that is impossible with 20 people.",
-     "Recount also found a mean that is impossible with twenty people."),
-    ("03_h07_side", "We asked the same model to find the errors by itself.",
-     "We asked the same model to find the errors by itself."),
-    ("03_h07_side", "It called a correct mean impossible, and missed both real errors.",
-     "It called a correct mean impossible, and missed both real errors."),
     ("card_problem", "In eight psychology journals, about half of the papers with significance tests had a p-value that did not match its own numbers.",
      "In eight psychology journals, about half of the papers with significance tests had a p-value that did not match its own numbers."),
-    ("card_how", "In Recount, a small open model only copies the numbers out of each sentence or table row.",
-     "In Recount, a small open model only copies the numbers out of each sentence or table row."),
-    ("card_how", "Code checks that every number is really in the text, then recomputes each p-value.",
-     "Code checks that every number is really in the text, then recomputes each p-value."),
-    ("06_h07_detail", "Click a row to see the arithmetic, including the range allowed by rounding.",
-     "Click a row to see the arithmetic, including the range allowed by rounding."),
-    ("card_results", "On a held-out set, run once, Recount caught 12 of 14 planted errors, with one false alarm.",
-     "On a held-out set, run once, Recount caught twelve of fourteen planted errors, with one false alarm."),
-    ("card_results", "The same model on its own caught 4, with 7 false alarms.",
-     "The same model on its own caught four, with seven false alarms."),
-    ("08_h04_fail", "It still makes mistakes. Here the model read a correlation as a t test.",
-     "It still makes mistakes. Here the model read a correlation as a t test."),
-    ("08_h04_fail", "The page shows what it read, so you can catch it.",
-     "The page shows what it read, so you can catch it."),
-    ("09_h08_clean", "On a report with no planted errors, there is nothing to fix.",
-     "On a report with no planted errors, there is nothing to fix."),
-    ("11_own_form", "To check your own report, upload a PDF or paste text. Here, a real open-access paper.",
-     "To check your own report, upload a PDF or paste text. Here, a real open-access paper."),
-    ("12_own_pdf", "With the local model on, this paper took about 15 seconds. 13 of the 14 checked results add up.",
-     "With the local model on, this paper took about fifteen seconds. Thirteen of the fourteen checked results add up."),
-    ("12b_own_pdf_flag", "The one flagged is a false alarm: a regression coefficient and its standard error were read as a t test.",
-     "The one flagged is a false alarm. A regression coefficient and its standard error were read as a t test."),
-    ("13_own_paste", "Text you paste, in any wording, works too. Here the t test does not add up.",
-     "Text you paste, in any wording, works too. Here, the t test does not add up."),
-    ("card_holdout2", "A second held-out set, made by a different script, was harder. In its one scored run, 9 of 13 errors were caught, with 6 false alarms.",
-     "A second held-out set, made by a different script, was harder. In its one scored run, nine of thirteen errors were caught, with six false alarms."),
-    ("card_holdout2", "Three of the misses used the Unicode minus sign. It was fixed after scoring, so this result is post-hoc: 12 of 13, still with 6 false alarms.",
-     "Three of the misses used the Unicode minus sign. It was fixed after scoring, so this result is post-hoc. Twelve of thirteen, still with six false alarms."),
-    ("card_real", "In its one scored run on 8 real open-access papers, Recount read 47 of 77 results and missed the one real error.",
-     "In its one scored run on eight real open-access papers, Recount read forty-seven of seventy-seven results, and missed the one real error."),
-    ("card_real", "A plain regular expression caught it. Real papers are where Recount still needs work.",
-     "A plain regular expression caught it. Real papers are where Recount still needs work."),
-    ("14_real_r02", "Here the model read a regression table as chi-square tests. Those are false alarms.",
-     "Here, the model read a regression table as chi-square tests. Those are false alarms."),
+    ("card_problem", "About one in eight had an error big enough to change a conclusion.",
+     "About one in eight had an error big enough to change a conclusion."),
+    ("04_win_s05_bar", "Recount recomputes every statistic in a paper. In this real open-access paper, the standard APA pattern read none of the results.",
+     "Recount recomputes every statistic in a paper. In this real open-access paper, the standard A.P.A. pattern read none of the results."),
+    ("04_win_s05_bar", "The PDF text lost its spaces. A small open model copied the numbers instead: 9 results.",
+     "The PDF text lost its spaces. A small open model copied the numbers instead. Nine results."),
+    ("05_win_s05", "Here F(1, 69) = 16.96 gives p = .0001, not below .0001 as printed.",
+     "Here, F, one and sixty-nine, equals 16.96. That gives p equals point zero zero zero one, not below point zero zero zero one, as printed."),
+    ("05_win_s05", "A small error that does not change the conclusion, but one the rules could not see.",
+     "A small error that does not change the conclusion, but one the rules could not see."),
+    ("card_how", "The model never computes. APA rules read first, the model copies what they miss, and code recomputes each p-value.",
+     "The model never computes. A P A rules read first, the model copies what they miss, and code recomputes each p-value."),
+    ("card_how", "Code also drops any number the model copied that is not really in the text.",
+     "Code also drops any number the model copied that is not really in the text."),
+    ("06_h07_detail", "You can click a row to see what the model copied and the arithmetic, with the range allowed by rounding.",
+     "You can click a row to see what the model copied, and the arithmetic, with the range allowed by rounding."),
+    ("03_h07_side", "On this synthetic report, Recount caught the planted error. The same model, asked to find errors itself, caught none.",
+     "On this synthetic report, Recount caught the planted error. The same model, asked to find errors itself, caught none."),
+    ("card_real", "On six new real papers, with the answer key committed before one run, Recount read 79 of 152 results and flagged 5 of 16 real errors.",
+     "On six new real papers, with the answer key committed before one run, Recount read seventy-nine of a hundred and fifty-two results, and flagged five of sixteen real errors."),
+    ("card_real", "The APA rules alone read 50 and flagged 3. But Recount also raised 32 false alarms.",
+     "The A P A rules alone read fifty, and flagged three. But Recount also raised thirty-two false alarms."),
+    ("16_fail_s03", "Most came from p-values in scientific notation, and from one-sided tests like this one, checked as two-sided.",
+     "Most came from p-values in scientific notation, and from one-sided tests like this one, checked as two-sided."),
+    ("card_real", "Fixes made after that run are scored again on the same saved output and kept apart: 17 false alarms.",
+     "Fixes made after that run are scored again on the same saved output, and kept apart. Seventeen false alarms."),
+    ("card_synth", "On synthetic held-out sets, each scored once, Recount caught 12 of 14 planted errors, and 9 of 13 on a harder set.",
+     "On synthetic held-out sets, each scored once, Recount caught twelve of fourteen planted errors, and nine of thirteen on a harder set."),
+    ("11_own_form", "To check your own paper, run Recount on your computer and upload a PDF.",
+     "To check your own paper, run Recount on your computer, and upload a PDF."),
+    ("12_own_pdf", "With the local model on a laptop GPU, this paper took about two minutes. All 13 checked results add up.",
+     "With the local model on a laptop GPU, this paper took about two minutes. All thirteen checked results add up."),
     ("card_end", "Recount is open source and runs on your own computer.",
      "Recount is open source, and runs on your own computer."),
 ]
 
 
 def wrap(draw, text, width):
-    words, lines, cur = text.split(), [], ""
-    for w in words:
-        t = (cur + " " + w).strip()
-        if draw.textlength(t, font=FONT) > width and cur:
-            lines.append(cur)
-            cur = w
-        else:
-            cur = t
-    return lines + [cur]
+    """One line if it fits; otherwise two lines split where the longer line is shortest (no lone last word)."""
+    if draw.textlength(text, font=FONT) <= width:
+        return [text]
+    words = text.split()
+    best = None
+    for i in range(1, len(words)):
+        a, b = " ".join(words[:i]), " ".join(words[i:])
+        m = max(draw.textlength(a, font=FONT), draw.textlength(b, font=FONT))
+        if m <= width and (best is None or m < best[0]):
+            best = (m, [a, b])
+    return best[1] if best else [text, "", ""]
 
 
 def frame(still, sub, path):

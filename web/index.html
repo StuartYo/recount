@@ -11,7 +11,7 @@
 <header class="top">
   <div class="brand"><span class="mark" aria-hidden="true"></span>Recount</div>
   <p class="what">Reads a report, recomputes every reported p-value and mean, and marks the ones that do not add up.</p>
-  <span class="tag" title="Synthetic reports are invented for testing; the 8 real papers are open-access articles under CC BY">Synthetic samples + 8 real CC BY papers</span>
+  <span class="tag" title="Synthetic reports are invented for testing; the 14 real papers are open-access articles under CC BY">Synthetic samples + 14 real CC BY papers</span>
 </header>
 
 <div class="layout">
@@ -30,11 +30,16 @@
       <p id="ownnote" class="hint"></p>
     </form>
 
-    <h2 class="rail-h samples-h">Sample reports <span class="muted">synthetic ones have planted errors</span></h2>
+    <h2 class="rail-h samples-h">Sample documents <span class="muted">saved runs, no model or key needed</span></h2>
     <label class="mobile-pick">Sample report
       <select id="pick"></select>
     </label>
-    <ul id="samples" class="samples"></ul>
+    <div id="samples" class="samples"></div>
+    <details id="ownstatic" class="ownstatic" hidden>
+      <summary>Check your own PDF</summary>
+      <p>This hosted copy plays back saved runs, so every sample shows exactly what the model copied and what the code recomputed.</p>
+      <p>To check your own PDF, run Recount on your computer: <code>pip install -r requirements.txt</code>, then <code>python app.py</code>. The README has the steps, including the local model.</p>
+    </details>
 
   </nav>
 
@@ -74,6 +79,7 @@
   <aside class="side" id="side">
     <h2 id="sidehead">Same model, asked to find the errors itself</h2>
     <p class="muted" id="sidenote">We gave the whole report to the same model and asked it to list the wrong results. Each claim is checked against the sample's answer key.</p>
+    <div id="score"></div>
     <ul id="claims" class="claims"></ul>
     <p id="missed" class="missed"></p>
     <div id="ownside" hidden></div>

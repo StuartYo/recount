@@ -1,185 +1,145 @@
 [
  {
   "i": 0,
-  "still": "02_h07_row",
-  "start": 0.0,
-  "end": 11.1,
-  "sub": "This synthetic report says t(38) = 2.58, p = .006. Recomputed, that p is .014.",
-  "say": "This synthetic report says t, thirty-eight, equals 2.58, p equals point zero zero six. Recomputed, that p is point zero one four."
- },
- {
-  "i": 1,
-  "still": "01_h07",
-  "start": 11.1,
-  "end": 15.2,
-  "sub": "Recount also found a mean that is impossible with 20 people.",
-  "say": "Recount also found a mean that is impossible with twenty people."
- },
- {
-  "i": 2,
-  "still": "03_h07_side",
-  "start": 15.2,
-  "end": 18.77,
-  "sub": "We asked the same model to find the errors by itself.",
-  "say": "We asked the same model to find the errors by itself."
- },
- {
-  "i": 3,
-  "still": "03_h07_side",
-  "start": 18.77,
-  "end": 22.98,
-  "sub": "It called a correct mean impossible, and missed both real errors.",
-  "say": "It called a correct mean impossible, and missed both real errors."
- },
- {
-  "i": 4,
   "still": "card_problem",
-  "start": 22.98,
-  "end": 30.76,
+  "start": 0.0,
+  "end": 8.17,
   "sub": "In eight psychology journals, about half of the papers with significance tests had a p-value that did not match its own numbers.",
   "say": "In eight psychology journals, about half of the papers with significance tests had a p-value that did not match its own numbers."
  },
  {
+  "i": 1,
+  "still": "card_problem",
+  "start": 8.17,
+  "end": 12.11,
+  "sub": "About one in eight had an error big enough to change a conclusion.",
+  "say": "About one in eight had an error big enough to change a conclusion."
+ },
+ {
+  "i": 2,
+  "still": "04_win_s05_bar",
+  "start": 12.11,
+  "end": 21.16,
+  "sub": "Recount recomputes every statistic in a paper. In this real open-access paper, the standard APA pattern read none of the results.",
+  "say": "Recount recomputes every statistic in a paper. In this real open-access paper, the standard A.P.A. pattern read none of the results."
+ },
+ {
+  "i": 3,
+  "still": "04_win_s05_bar",
+  "start": 21.16,
+  "end": 28.17,
+  "sub": "The PDF text lost its spaces. A small open model copied the numbers instead: 9 results.",
+  "say": "The PDF text lost its spaces. A small open model copied the numbers instead. Nine results."
+ },
+ {
+  "i": 4,
+  "still": "05_win_s05",
+  "start": 28.17,
+  "end": 39.59,
+  "sub": "Here F(1, 69) = 16.96 gives p = .0001, not below .0001 as printed.",
+  "say": "Here, F, one and sixty-nine, equals 16.96. That gives p equals point zero zero zero one, not below point zero zero zero one, as printed."
+ },
+ {
   "i": 5,
-  "still": "card_how",
-  "start": 30.76,
-  "end": 37.12,
-  "sub": "In Recount, a small open model only copies the numbers out of each sentence or table row.",
-  "say": "In Recount, a small open model only copies the numbers out of each sentence or table row."
+  "still": "05_win_s05",
+  "start": 39.59,
+  "end": 44.7,
+  "sub": "A small error that does not change the conclusion, but one the rules could not see.",
+  "say": "A small error that does not change the conclusion, but one the rules could not see."
  },
  {
   "i": 6,
   "still": "card_how",
-  "start": 37.12,
-  "end": 42.4,
-  "sub": "Code checks that every number is really in the text, then recomputes each p-value.",
-  "say": "Code checks that every number is really in the text, then recomputes each p-value."
+  "start": 44.7,
+  "end": 52.81,
+  "sub": "The model never computes. APA rules read first, the model copies what they miss, and code recomputes each p-value.",
+  "say": "The model never computes. A P A rules read first, the model copies what they miss, and code recomputes each p-value."
  },
  {
   "i": 7,
-  "still": "06_h07_detail",
-  "start": 42.4,
-  "end": 47.1,
-  "sub": "Click a row to see the arithmetic, including the range allowed by rounding.",
-  "say": "Click a row to see the arithmetic, including the range allowed by rounding."
+  "still": "card_how",
+  "start": 52.81,
+  "end": 57.66,
+  "sub": "Code also drops any number the model copied that is not really in the text.",
+  "say": "Code also drops any number the model copied that is not really in the text."
  },
  {
   "i": 8,
-  "still": "card_results",
-  "start": 47.1,
-  "end": 53.7,
-  "sub": "On a held-out set, run once, Recount caught 12 of 14 planted errors, with one false alarm.",
-  "say": "On a held-out set, run once, Recount caught twelve of fourteen planted errors, with one false alarm."
+  "still": "06_h07_detail",
+  "start": 57.66,
+  "end": 63.92,
+  "sub": "You can click a row to see what the model copied and the arithmetic, with the range allowed by rounding.",
+  "say": "You can click a row to see what the model copied, and the arithmetic, with the range allowed by rounding."
  },
  {
   "i": 9,
-  "still": "card_results",
-  "start": 53.7,
-  "end": 57.94,
-  "sub": "The same model on its own caught 4, with 7 false alarms.",
-  "say": "The same model on its own caught four, with seven false alarms."
+  "still": "03_h07_side",
+  "start": 63.92,
+  "end": 71.23,
+  "sub": "On this synthetic report, Recount caught the planted error. The same model, asked to find errors itself, caught none.",
+  "say": "On this synthetic report, Recount caught the planted error. The same model, asked to find errors itself, caught none."
  },
  {
   "i": 10,
-  "still": "08_h04_fail",
-  "start": 57.94,
-  "end": 62.58,
-  "sub": "It still makes mistakes. Here the model read a correlation as a t test.",
-  "say": "It still makes mistakes. Here the model read a correlation as a t test."
+  "still": "card_real",
+  "start": 71.23,
+  "end": 82.84,
+  "sub": "On six new real papers, with the answer key committed before one run, Recount read 79 of 152 results and flagged 5 of 16 real errors.",
+  "say": "On six new real papers, with the answer key committed before one run, Recount read seventy-nine of a hundred and fifty-two results, and flagged five of sixteen real errors."
  },
  {
   "i": 11,
-  "still": "08_h04_fail",
-  "start": 62.58,
-  "end": 65.83,
-  "sub": "The page shows what it read, so you can catch it.",
-  "say": "The page shows what it read, so you can catch it."
+  "still": "card_real",
+  "start": 82.84,
+  "end": 89.91,
+  "sub": "The APA rules alone read 50 and flagged 3. But Recount also raised 32 false alarms.",
+  "say": "The A P A rules alone read fifty, and flagged three. But Recount also raised thirty-two false alarms."
  },
  {
   "i": 12,
-  "still": "09_h08_clean",
-  "start": 65.83,
-  "end": 69.87,
-  "sub": "On a report with no planted errors, there is nothing to fix.",
-  "say": "On a report with no planted errors, there is nothing to fix."
+  "still": "16_fail_s03",
+  "start": 89.91,
+  "end": 97.54,
+  "sub": "Most came from p-values in scientific notation, and from one-sided tests like this one, checked as two-sided.",
+  "say": "Most came from p-values in scientific notation, and from one-sided tests like this one, checked as two-sided."
  },
  {
   "i": 13,
-  "still": "11_own_form",
-  "start": 69.87,
-  "end": 76.17,
-  "sub": "To check your own report, upload a PDF or paste text. Here, a real open-access paper.",
-  "say": "To check your own report, upload a PDF or paste text. Here, a real open-access paper."
+  "still": "card_real",
+  "start": 97.54,
+  "end": 105.2,
+  "sub": "Fixes made after that run are scored again on the same saved output and kept apart: 17 false alarms.",
+  "say": "Fixes made after that run are scored again on the same saved output, and kept apart. Seventeen false alarms."
  },
  {
   "i": 14,
-  "still": "12_own_pdf",
-  "start": 76.17,
-  "end": 83.07,
-  "sub": "With the local model on, this paper took about 15 seconds. 13 of the 14 checked results add up.",
-  "say": "With the local model on, this paper took about fifteen seconds. Thirteen of the fourteen checked results add up."
+  "still": "card_synth",
+  "start": 105.2,
+  "end": 113.79,
+  "sub": "On synthetic held-out sets, each scored once, Recount caught 12 of 14 planted errors, and 9 of 13 on a harder set.",
+  "say": "On synthetic held-out sets, each scored once, Recount caught twelve of fourteen planted errors, and nine of thirteen on a harder set."
  },
  {
   "i": 15,
-  "still": "12b_own_pdf_flag",
-  "start": 83.07,
-  "end": 89.84,
-  "sub": "The one flagged is a false alarm: a regression coefficient and its standard error were read as a t test.",
-  "say": "The one flagged is a false alarm. A regression coefficient and its standard error were read as a t test."
+  "still": "11_own_form",
+  "start": 113.79,
+  "end": 118.7,
+  "sub": "To check your own paper, run Recount on your computer and upload a PDF.",
+  "say": "To check your own paper, run Recount on your computer, and upload a PDF."
  },
  {
   "i": 16,
-  "still": "13_own_paste",
-  "start": 89.84,
-  "end": 94.78,
-  "sub": "Text you paste, in any wording, works too. Here the t test does not add up.",
-  "say": "Text you paste, in any wording, works too. Here, the t test does not add up."
+  "still": "12_own_pdf",
+  "start": 118.7,
+  "end": 126.05,
+  "sub": "With the local model on a laptop GPU, this paper took about two minutes. All 13 checked results add up.",
+  "say": "With the local model on a laptop GPU, this paper took about two minutes. All thirteen checked results add up."
  },
  {
   "i": 17,
-  "still": "card_holdout2",
-  "start": 94.78,
-  "end": 103.77,
-  "sub": "A second held-out set, made by a different script, was harder. In its one scored run, 9 of 13 errors were caught, with 6 false alarms.",
-  "say": "A second held-out set, made by a different script, was harder. In its one scored run, nine of thirteen errors were caught, with six false alarms."
- },
- {
-  "i": 18,
-  "still": "card_holdout2",
-  "start": 103.77,
-  "end": 113.72,
-  "sub": "Three of the misses used the Unicode minus sign. It was fixed after scoring, so this result is post-hoc: 12 of 13, still with 6 false alarms.",
-  "say": "Three of the misses used the Unicode minus sign. It was fixed after scoring, so this result is post-hoc. Twelve of thirteen, still with six false alarms."
- },
- {
-  "i": 19,
-  "still": "card_real",
-  "start": 113.72,
-  "end": 123.05,
-  "sub": "In its one scored run on 8 real open-access papers, Recount read 47 of 77 results and missed the one real error.",
-  "say": "In its one scored run on eight real open-access papers, Recount read forty-seven of seventy-seven results, and missed the one real error."
- },
- {
-  "i": 20,
-  "still": "card_real",
-  "start": 123.05,
-  "end": 128.56,
-  "sub": "A plain regular expression caught it. Real papers are where Recount still needs work.",
-  "say": "A plain regular expression caught it. Real papers are where Recount still needs work."
- },
- {
-  "i": 21,
-  "still": "14_real_r02",
-  "start": 128.56,
-  "end": 134.12,
-  "sub": "Here the model read a regression table as chi-square tests. Those are false alarms.",
-  "say": "Here, the model read a regression table as chi-square tests. Those are false alarms."
- },
- {
-  "i": 22,
   "still": "card_end",
-  "start": 134.12,
-  "end": 137.82,
+  "start": 126.05,
+  "end": 129.75,
   "sub": "Recount is open source and runs on your own computer.",
   "say": "Recount is open source, and runs on your own computer."
  }

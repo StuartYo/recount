@@ -20,7 +20,7 @@ h1 { font-size: 44px; font-weight: 600; margin: 0 0 24px; line-height: 1.2; max-
 table { border-collapse: collapse; margin-top: 32px; font-size: 24px; background: #fff; border: 1px solid #DAD6CC; }
 th, td { padding: 14px 22px; border-bottom: 1px solid #ECE9E1; text-align: left; }
 th { font-size: 18px; color: #6B6F7A; font-weight: 400; }
-td.n { font-family: "Plex Mono"; text-align: right; }
+td.n { font-family: "Plex Mono"; text-align: right; white-space: nowrap; }
 tr.us td { font-weight: 600; background: #FBEDEB; }
 tr.post td { color: #4A4F5C; background: #F7F5F0; }
 tr.post td:first-child { font-style: italic; }
@@ -38,59 +38,44 @@ tr.post td:first-child { font-style: italic; }
 </section>
 
 <section class="card" id="how">
-  <h1>The model copies. Code does the arithmetic.</h1>
+  <h1>Rules read first. The model copies what they miss. Code does the arithmetic.</h1>
   <div class="flow">
-    <div class="step"><div class="who">Code</div><p>Cuts each page into sentences and table rows that may hold a result.</p></div>
-    <div class="step model"><div class="who">Language model</div><p>Copies the numbers as printed into JSON. Never computes.</p><p><code>"stat":"2.58","df1":"38"</code></p></div>
-    <div class="step"><div class="who">Code</div><p>Drops any number that is not really in the snippet.</p></div>
-    <div class="step"><div class="who">Code</div><p>Recomputes p with scipy, allowing for rounding. GRIM test for means.</p></div>
+    <div class="step"><div class="who">Code</div><p>Cuts each page into sentences and table rows.</p></div>
+    <div class="step"><div class="who">Rules</div><p>Read results in the standard APA form.</p></div>
+    <div class="step model"><div class="who">Language model</div><p>Copies the numbers the rules could not read, as printed. Never computes.</p><p><code>"stat":"2.58","df1":"38"</code></p></div>
+    <div class="step"><div class="who">Code</div><p>Drops any number not really in the text. Recomputes p with scipy, allowing for rounding.</p></div>
   </div>
   <p class="note">Model: Qwen2.5-3B-Instruct, open weights, running locally through llama.cpp on a laptop GPU. No paid service.</p>
 </section>
 
-<section class="card" id="results">
-  <h1>Held-out set, run once after the code was frozen</h1>
-  <p class="note" style="margin-top:0">8 synthetic reports, 77 results, 14 planted errors.</p>
-  <table>
-    <tr><th>System</th><th>Errors caught</th><th>False alarms</th><th>Precision</th><th>Recall</th></tr>
-    <tr class="us"><td>Recount: model copies, code recomputes</td><td class="n">12 / 14</td><td class="n">1</td><td class="n">0.92</td><td class="n">0.86</td></tr>
-    <tr><td>Same model, asked to find the errors itself</td><td class="n">4 / 14</td><td class="n">7</td><td class="n">0.36</td><td class="n">0.29</td></tr>
-    <tr><td>APA-only regex, same checker (statcheck-like)</td><td class="n">3 / 14</td><td class="n">0</td><td class="n">1.00</td><td class="n">0.21</td></tr>
-  </table>
-  <p class="note">Numbers from results.json in the repository.</p>
-</section>
-
-<section class="card" id="holdout2">
-  <h1>Second held-out set: harder, and built by a different script</h1>
-  <p class="note" style="margin-top:0">8 synthetic two-column reports, 64 results, 13 planted errors. Wording taken from published papers. Scored once.</p>
-  <table>
-    <tr><th>System</th><th>Errors caught</th><th>False alarms</th><th>Precision</th><th>Recall</th></tr>
-    <tr class="us"><td>Recount, the one scored run</td><td class="n">9 / 13</td><td class="n">6</td><td class="n">0.60</td><td class="n">0.69</td></tr>
-    <tr class="post"><td>Recount, post-hoc: minus sign fixed after scoring</td><td class="n">12 / 13</td><td class="n">6</td><td class="n">0.67</td><td class="n">0.92</td></tr>
-    <tr><td>Same model, asked to find the errors itself</td><td class="n">0 / 13</td><td class="n">15</td><td class="n">0.00</td><td class="n">0.00</td></tr>
-    <tr><td>APA-only regex, same checker (statcheck-like)</td><td class="n">2 / 13</td><td class="n">1</td><td class="n">0.67</td><td class="n">0.15</td></tr>
-  </table>
-  <p class="note">3 of the 4 missed errors used the Unicode minus sign (−). It is read now, but that fix came after this set was scored; the same saved model output was scored again. The regex got the same fix: 4 / 13.</p>
-</section>
-
 <section class="card" id="real">
-  <h1>8 real open-access papers (CC BY), checked by hand</h1>
-  <p class="note" style="margin-top:0">77 results printed with statistic, df and p. One of them does not add up: F(1, 38) = 11.98 gives p = .0013, printed p &lt; .001.</p>
+  <h1>6 new real papers, answer key frozen before one run</h1>
+  <p class="note" style="margin-top:0">Open access, CC BY. 152 results printed with statistic, df and p; 16 real inconsistencies.</p>
   <table>
-    <tr><th>System</th><th>Read and checked</th><th>Real error flagged</th><th>False alarms</th></tr>
-    <tr class="us"><td>Recount, the one scored run</td><td class="n">47 / 77</td><td class="n">0 / 1</td><td class="n">9</td></tr>
-    <tr><td>APA-only regex, same checker (statcheck-like)</td><td class="n">44 / 77</td><td class="n">1 / 1</td><td class="n">0</td></tr>
-    <tr><td>Same model, asked to find the errors itself</td><td class="n">n/a</td><td class="n">0 / 1</td><td class="n">12</td></tr>
-    <tr class="post"><td>Recount, post-hoc: minus sign and table text fixed after scoring</td><td class="n">61 / 77</td><td class="n">0 / 1</td><td class="n">11</td></tr>
+    <tr><th>System</th><th>Read and checked</th><th>Real errors flagged</th><th>False alarms</th></tr>
+    <tr class="us"><td>Recount: APA rules first, model for the rest</td><td class="n">79 / 152</td><td class="n">5 / 16</td><td class="n">32</td></tr>
+    <tr><td>APA rules alone (statcheck-like regex)</td><td class="n">50 / 152</td><td class="n">3 / 16</td><td class="n">28</td></tr>
+    <tr><td>Same model, asked to find the errors itself</td><td class="n">n/a</td><td class="n">0 / 16</td><td class="n">8</td></tr>
+    <tr class="post"><td>Recount after fixes made post-hoc, same saved output</td><td class="n">94 / 152</td><td class="n">10 / 16</td><td class="n">17</td></tr>
   </table>
-  <p class="note">On real papers Recount is not better than the plain regex yet. Two-column text and regression tables cause most failures.</p>
+  <p class="note">False alarms in the scored run: p in scientific notation cut short (15), one-sided tests (13). Not compared with statcheck itself.</p>
+</section>
+
+<section class="card" id="synth">
+  <h1>Synthetic reports with planted errors, each set scored once</h1>
+  <table>
+    <tr><th>Set</th><th>Recount: caught, false alarms</th><th>APA rules alone</th><th>Model finding errors itself</th></tr>
+    <tr class="us"><td>Held-out set, 14 errors</td><td class="n">12 / 14, 1</td><td class="n">3 / 14, 0</td><td class="n">4 / 14, 7</td></tr>
+    <tr class="us"><td>Harder set: two columns, real-paper wording, 13 errors</td><td class="n">9 / 13, 6</td><td class="n">2 / 13, 1</td><td class="n">0 / 13, 15</td></tr>
+  </table>
+  <p class="note">Each set was committed before its one run. Numbers from results.json in the repository.</p>
 </section>
 
 <section class="card end" id="end">
   <h1>Recount</h1>
   <p>Recomputes the statistics in a report.</p>
   <p>Open source, MIT licence. Runs locally.</p>
-  <p>Samples: synthetic reports and 8 real CC BY papers, with DOIs.</p>
+  <p>Samples: synthetic reports and 14 real CC BY papers, with DOIs.</p>
 </section>
 <script>document.getElementById(location.hash.slice(1)).classList.add("on");</script>
 </body></html>

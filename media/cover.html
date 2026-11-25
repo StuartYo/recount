@@ -26,18 +26,18 @@ h1 { font-size: 112px; font-weight: 600; margin: 0; letter-spacing: -.01em; line
   <p class="tag">Recomputes every p-value and mean in a report and marks the ones that do not add up.</p>
 </div>
 <div class="flow">
-  <div class="step"><div class="k">INPUT</div><div class="t">Upload a PDF or paste the results text</div></div>
-  <div class="step m"><div class="k">SMALL OPEN MODEL</div><div class="t">Copies each statistic as printed. Computes nothing.</div></div>
+  <div class="step"><div class="k">APA RULES</div><div class="t">Read results in the standard form</div></div>
+  <div class="step m"><div class="k">SMALL OPEN MODEL</div><div class="t">Copies what the rules cannot read. Computes nothing.</div></div>
   <div class="step"><div class="k">CODE</div><div class="t">Keeps only numbers that are really in the text</div></div>
-  <div class="step"><div class="k">SCIPY</div><div class="t">Recomputes every <span style="white-space:nowrap">p-value</span> and tests each mean (GRIM)</div></div>
+  <div class="step"><div class="k">SCIPY</div><div class="t">Recomputes every <span style="white-space:nowrap">p-value</span> and tests means (GRIM)</div></div>
 </div>
 <div>
   <div class="row">
-    <div class="q">t statistic of <b>2.58</b> on <b>38</b> degrees of freedom (p = <b>.006</b>)</div>
+    <div class="q">F(<b>1</b>, <b>69</b>) = <b>16.96</b>, η<sub>p</sub><sup>2</sup> = 0.20, p &lt; <b>.0001</b></div>
     <div class="v">Does not add up</div>
-    <div class="n">reported .006 · recomputed .0139</div>
+    <div class="n">reported &lt; .0001 · recomputed .000104</div>
     <div></div>
   </div>
-  <p class="syn">Example from a synthetic test report, not a real study.</p>
+  <p class="syn">The APA rules could not read this; the model did. Real open-access paper: Lee and Kim (2024), PLOS ONE, CC BY 4.0. A small error that does not change the conclusion.</p>
 </div>
 </body></html>
