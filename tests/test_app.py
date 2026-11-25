@@ -60,3 +60,8 @@ def test_http_endpoints():
             assert e.code == 404
     finally:
         srv.shutdown()
+
+
+def test_json_for_the_browser_has_no_nan():
+    s = app.to_json({"p": float("nan"), "rows": [float("inf"), 1.5]})
+    assert "NaN" not in s and "Infinity" not in s and json.loads(s) == {"p": None, "rows": [None, 1.5]}

@@ -17,7 +17,7 @@ html = (DIST / "index.html").read_text(encoding="utf8")
 samples = app.samples()
 (DIST / "api" / "samples.json").write_text(json.dumps({"samples": samples}), encoding="utf8")
 for s in samples:
-    (DIST / "api" / "check" / f"{s['id']}.json").write_text(json.dumps(app.check_sample(s["id"])), encoding="utf8")
+    (DIST / "api" / "check" / f"{s['id']}.json").write_text(app.to_json(app.check_sample(s["id"])), encoding="utf8")
     d = DIST / "samples" / s["set"]
     d.mkdir(parents=True, exist_ok=True)
     shutil.copy(app.SETS[s["set"]] / f"{s['id']}.pdf", d)

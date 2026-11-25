@@ -75,11 +75,15 @@ def check_p(item: dict, alpha: float = 0.05) -> Check:
         return Check("unchecked", None, None, None, "degrees of freedom missing")
     if test == "F" and (df1 is None or df2 is None):
         return Check("unchecked", None, None, None, "degrees of freedom missing")
+    if any(d is not None and d < 1 for d in (df1, df2)):
+        return Check("unchecked", None, None, None, "degrees of freedom below 1: probably another number was copied as df")
     h = 0.5 * 10 ** (-sdec)
     try:
         ps = [p_value(test, stat + d, df1, df2, tails) for d in (-h, 0.0, h)]
     except ValueError as e:
         return Check("unchecked", None, None, None, str(e))
+    if any(math.isnan(x) for x in ps):
+        return Check("unchecked", None, None, None, "p could not be computed from these numbers")
     p_comp = ps[1]
     lo, hi = min(ps), max(ps)
     u = 0.5 * 10 ** (-pdec + exponent(item.get("p_text", "")))

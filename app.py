@@ -18,6 +18,19 @@ from recount import extract as ex, analyze as an
 from recount.pdf import read_pages
 from eval import score_real
 
+
+def to_json(obj) -> str:
+    """JSON the browser can parse: NaN and infinity become null (json.dumps would write bare NaN)."""
+    def clean(o):
+        if isinstance(o, float) and (o != o or o in (float("inf"), float("-inf"))):
+            return None
+        if isinstance(o, dict):
+            return {k: clean(v) for k, v in o.items()}
+        if isinstance(o, (list, tuple)):
+            return [clean(v) for v in o]
+        return o
+    return json.dumps(clean(obj), allow_nan=False)
+
 WEB = ROOT / "web"
 SETS = {"dev": ROOT / "data" / "corpus", "holdout": ROOT / "data" / "holdout", "real": ROOT / "data" / "real",
         "real2": ROOT / "data" / "real2"}
@@ -140,7 +153,7 @@ class Handler(BaseHTTPRequestHandler):
         pass
 
     def _send(self, code, body, ctype="application/json"):
-        data = body if isinstance(body, bytes) else json.dumps(body).encode()
+        data = body if isinstance(body, bytes) else to_json(body).encode()
         self.send_response(code)
         self.send_header("Content-Type", ctype)
         self.send_header("Content-Length", str(len(data)))

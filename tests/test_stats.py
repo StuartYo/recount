@@ -141,3 +141,10 @@ def test_p_in_scientific_notation_is_read_whole():
     assert an.analyze(items, page)[0]["status"] == "ok"
     bad = ["lower than chance [t(5201) = 5.94, p = 2.87e-9; and so on]"]
     assert an.analyze(ex.extract_rules(bad), bad)[0]["status"] == "inconsistent"
+
+
+def test_df_below_one_is_not_checked():
+    # s05 (real2): an effect size d = 0.65 was copied as df and cut to 0; that gave p = NaN and a false flag
+    c = check_p({"test": "t", "stat": 2.74, "stat_text": "2.74", "df1": 0, "p_reported": 0.008,
+                 "p_text": ".008", "p_relation": "="})
+    assert c.status == "unchecked" and c.p_computed is None
